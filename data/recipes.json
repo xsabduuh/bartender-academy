@@ -1,0 +1,3707 @@
+[
+  {
+    "id": "mojito",
+    "name_ar": "موهيتو",
+    "name_en": "Mojito",
+    "category": "cocktail",
+    "level": "beginner",
+    "difficulty": 1,
+    "time_min": 7,
+    "glass": "Highball",
+    "ice": "ثلج مجروش",
+    "flavor": "منعش، نعناع وليمون",
+    "method": "Muddled",
+    "ingredients": [
+      {
+        "name": "روم أبيض",
+        "amount": 50,
+        "unit": "ml",
+        "note": ""
+      },
+      {
+        "name": "عصير ليمون أخضر طازج",
+        "amount": 30,
+        "unit": "ml",
+        "note": ""
+      },
+      {
+        "name": "شراب سكر",
+        "amount": 20,
+        "unit": "ml",
+        "note": "1:1"
+      },
+      {
+        "name": "أوراق نعناع طازجة",
+        "amount": 10,
+        "unit": "ورقة",
+        "note": ""
+      },
+      {
+        "name": "ماء صودا",
+        "amount": 60,
+        "unit": "ml",
+        "note": "للتكملة"
+      },
+      {
+        "name": "ليمون أخضر مقطع",
+        "amount": 4,
+        "unit": "قطعة",
+        "note": ""
+      }
+    ],
+    "tools": [
+      "كأس Highball",
+      "مدق Muddler",
+      "ملعقة بار",
+      "جيجر Jigger"
+    ],
+    "garnish": "غصن نعناع وشريحة ليمون أخضر",
+    "tips": [
+      "اضغط النعناع بلطف ولا تسحقه حتى لا يصبح مراً.",
+      "استخدم ليموناً طازجاً فقط، العصير المعلب يفسد التوازن.",
+      "أضف الصودا في النهاية وحرك مرة واحدة."
+    ],
+    "mistakes": [
+      "سحق النعناع بقوة.",
+      "استخدام سكر حبيبي بدل الشراب فيترك حبيبات.",
+      "ملء الكأس بالثلج قبل الخلط."
+    ],
+    "substitutes": [
+      "الروم الأبيض ← فودكا (يصبح Vodka Mojito).",
+      "شراب السكر ← عسل مخفف."
+    ],
+    "history": "مشروب كوبي كلاسيكي، تعود جذوره إلى هافانا في القرن السادس عشر، وانتشر عالمياً كرمز للانتعاش الصيفي.",
+    "popular": true,
+    "image": "https://images.unsplash.com/photo-1514362545857-3bc16c4c7d1b?auto=format&fit=crop&w=900&q=80",
+    "image_note": "صورة توضيحية لمشروب من نفس الفئة — الصورة ليست بالضرورة للمشروب نفسه."
+  },
+  {
+    "id": "margarita",
+    "name_ar": "مارغاريتا",
+    "name_en": "Margarita",
+    "category": "cocktail",
+    "level": "beginner",
+    "difficulty": 1,
+    "time_min": 6,
+    "glass": "Margarita / Coupe",
+    "ice": "ثلج مكعبات",
+    "flavor": "حامض، مالح، حمضيات",
+    "method": "Shaken",
+    "ingredients": [
+      {
+        "name": "تيكيلا بلانكو",
+        "amount": 50,
+        "unit": "ml",
+        "note": "100% أغاف"
+      },
+      {
+        "name": "ليكيور برتقال Triple Sec",
+        "amount": 20,
+        "unit": "ml",
+        "note": ""
+      },
+      {
+        "name": "عصير ليمون أخضر طازج",
+        "amount": 30,
+        "unit": "ml",
+        "note": ""
+      },
+      {
+        "name": "شراب أغاف (اختياري)",
+        "amount": 5,
+        "unit": "ml",
+        "note": ""
+      },
+      {
+        "name": "ملح خشن",
+        "amount": 2,
+        "unit": "g",
+        "note": "لحافة الكأس"
+      }
+    ],
+    "tools": [
+      "شيكر Shaker",
+      "جيجر",
+      "مصفاة Hawthorne",
+      "كأس مارغاريتا"
+    ],
+    "garnish": "حافة ملح وشريحة ليمون أخضر",
+    "tips": [
+      "برّد الكأس قبل التقديم.",
+      "موازنة الملح مع الحموضة أساسية — لا تكثر الملح.",
+      "رجّ بقوة 12-15 ثانية."
+    ],
+    "mistakes": [
+      "استخدام خليط مارغاريتا جاهز.",
+      "ملح على كامل الحافة بدل نصفها."
+    ],
+    "substitutes": [
+      "Triple Sec ← Cointreau.",
+      "عصير الليمون الأخضر ← ليمون أصفر (يتغير الطعم)."
+    ],
+    "history": "من أشهر كوكتيلات التيكيلا، ظهرت في المكسيك/الولايات المتحدة في ثلاثينيات وأربعينيات القرن العشرين، وأصلها الدقيق متنازع عليه.",
+    "popular": true,
+    "image": "https://images.pexels.com/photos/2912108/pexels-photo-2912108.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "image_note": "صورة توضيحية لمشروب من نفس الفئة — الصورة ليست بالضرورة للمشروب نفسه."
+  },
+  {
+    "id": "daiquiri",
+    "name_ar": "دايكيري",
+    "name_en": "Daiquiri",
+    "category": "cocktail",
+    "level": "beginner",
+    "difficulty": 1,
+    "time_min": 5,
+    "glass": "Coupe",
+    "ice": "بدون ثلج (مبرد)",
+    "flavor": "حامض، نظيف، متوازن",
+    "method": "Shaken",
+    "ingredients": [
+      {
+        "name": "روم أبيض",
+        "amount": 60,
+        "unit": "ml",
+        "note": ""
+      },
+      {
+        "name": "عصير ليمون أخضر طازج",
+        "amount": 25,
+        "unit": "ml",
+        "note": ""
+      },
+      {
+        "name": "شراب سكر",
+        "amount": 15,
+        "unit": "ml",
+        "note": "1:1"
+      }
+    ],
+    "tools": [
+      "شيكر",
+      "جيجر",
+      "مصفاة Hawthorne",
+      "كأس Coupe مبرد"
+    ],
+    "garnish": "قشرة ليمون أخضر معصورة فوق المشروب",
+    "tips": [
+      "النسبة الكلاسيكية 2:1:0.5 تقريباً (روم:ليمون:سكر) — ابدأ بها ثم عدّل.",
+      "قدّم فوراً بعد الرج."
+    ],
+    "mistakes": [
+      "إضافة ثلج مجروش (هذا نسخة Frozen مختلفة).",
+      "سكر زائد يخفي الروم."
+    ],
+    "substitutes": [
+      "روم أبيض ← روم ذهبي خفيف."
+    ],
+    "history": "سُمّي على شاطئ دايكيري في كوبا، وابتُكر أوائل القرن العشرين، وكان من مشروبات إرنست همنغواي المفضلة.",
+    "popular": true,
+    "image": "https://images.pexels.com/photos/1123260/pexels-photo-1123260.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "image_note": "صورة توضيحية لمشروب من نفس الفئة — الصورة ليست بالضرورة للمشروب نفسه."
+  },
+  {
+    "id": "whiskey-sour",
+    "name_ar": "ويسكي ساور",
+    "name_en": "Whiskey Sour",
+    "category": "cocktail",
+    "level": "beginner",
+    "difficulty": 1,
+    "time_min": 6,
+    "glass": "Old Fashioned / Coupe",
+    "ice": "ثلج مكعب كبير",
+    "flavor": "حامض، غني، رغوي",
+    "method": "Shaken",
+    "ingredients": [
+      {
+        "name": "بوربون ويسكي",
+        "amount": 60,
+        "unit": "ml",
+        "note": ""
+      },
+      {
+        "name": "عصير ليمون طازج",
+        "amount": 30,
+        "unit": "ml",
+        "note": ""
+      },
+      {
+        "name": "شراب سكر",
+        "amount": 20,
+        "unit": "ml",
+        "note": ""
+      },
+      {
+        "name": "بياض بيضة (اختياري)",
+        "amount": 1,
+        "unit": "قطعة",
+        "note": "لرغوة"
+      },
+      {
+        "name": "أنجوستورا بيترز",
+        "amount": 2,
+        "unit": "قطرة",
+        "note": "للتزيين"
+      }
+    ],
+    "tools": [
+      "شيكر",
+      "جيجر",
+      "مصفاة",
+      "كأس Old Fashioned"
+    ],
+    "garnish": "شريحة ليمون أو كرز ماراشينو + قطرات بيترز على الرغوة",
+    "tips": [
+      "رجّ جافاً أولاً بدون ثلج إذا استخدمت بياض البيض، ثم رجّ بالثلج.",
+      "استخدم مكعب ثلج كبير يذوب ببطء."
+    ],
+    "mistakes": [
+      "عصير ليمون معلب.",
+      "رجّ ضعيف يترك بياض البيض سائلاً."
+    ],
+    "substitutes": [
+      "بوربون ← راي ويسكي (أكثر توابلاً).",
+      "بياض البيض ← Aquafaba (خيار نباتي)."
+    ],
+    "history": "من كوكتيلات الويسكي الكلاسيكية في القرن التاسع عشر، ويُذكر في كتب البار الأولى.",
+    "popular": false,
+    "image": "https://images.pexels.com/photos/1123260/pexels-photo-1123260.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "image_note": "صورة توضيحية لمشروب من نفس الفئة — الصورة ليست بالضرورة للمشروب نفسه."
+  },
+  {
+    "id": "gin-tonic",
+    "name_ar": "جين وتونيك",
+    "name_en": "Gin & Tonic",
+    "category": "cocktail",
+    "level": "beginner",
+    "difficulty": 1,
+    "time_min": 4,
+    "glass": "Highball",
+    "ice": "ثلج مكعبات كبيرة",
+    "flavor": "مرّ، حمضيات، منعش",
+    "method": "Built",
+    "ingredients": [
+      {
+        "name": "جين لندن دراي",
+        "amount": 50,
+        "unit": "ml",
+        "note": ""
+      },
+      {
+        "name": "ماء تونيك",
+        "amount": 150,
+        "unit": "ml",
+        "note": "مبرد"
+      },
+      {
+        "name": "ليمون أخضر",
+        "amount": 1,
+        "unit": "شريحة",
+        "note": ""
+      }
+    ],
+    "tools": [
+      "كأس Highball",
+      "جيجر",
+      "ملعقة بار"
+    ],
+    "garnish": "شريحة ليمون أخضر أو خيار",
+    "tips": [
+      "التونيك البارد والمكعبات الكبيرة يحافظان على الفقاعات.",
+      "صبّ التونيك ببطء على جانب الكأس."
+    ],
+    "mistakes": [
+      "تحريك قوي يقتل الفقاعات.",
+      "تونيك دافئ."
+    ],
+    "substitutes": [
+      "جين ← فودكا (Vodka Tonic).",
+      "ليمون أخضر ← خيار أو روزماري."
+    ],
+    "history": "نشأ في الهند البريطانية في القرن التاسع عشر، حيث كان التونيك (الكينين) يُستخدم ضد الملاريا ويُخلط بالجين.",
+    "popular": true,
+    "image": "https://images.unsplash.com/photo-1541544181051-e46607bc22a4?auto=format&fit=crop&w=900&q=80",
+    "image_note": "صورة توضيحية لمشروب من نفس الفئة — الصورة ليست بالضرورة للمشروب نفسه."
+  },
+  {
+    "id": "cuba-libre",
+    "name_ar": "كوبا ليبره",
+    "name_en": "Cuba Libre",
+    "category": "cocktail",
+    "level": "beginner",
+    "difficulty": 1,
+    "time_min": 4,
+    "glass": "Highball",
+    "ice": "ثلج مكعبات",
+    "flavor": "حلو، كولا، ليمون",
+    "method": "Built",
+    "ingredients": [
+      {
+        "name": "روم أبيض",
+        "amount": 50,
+        "unit": "ml",
+        "note": ""
+      },
+      {
+        "name": "كولا",
+        "amount": 120,
+        "unit": "ml",
+        "note": "مبردة"
+      },
+      {
+        "name": "عصير ليمون أخضر",
+        "amount": 10,
+        "unit": "ml",
+        "note": ""
+      }
+    ],
+    "tools": [
+      "كأس Highball",
+      "جيجر",
+      "ملعقة بار"
+    ],
+    "garnish": "شريحة ليمون أخضر",
+    "tips": [
+      "اعصر الليمون ثم ضع القطعة داخل الكأس.",
+      "كولا باردة جداً تحافظ على الفقاعات."
+    ],
+    "mistakes": [
+      "كولا دافئة أو بدون غاز.",
+      "إهمال الليمون يجعله Rum & Coke فقط."
+    ],
+    "substitutes": [
+      "روم أبيض ← روم ذهبي."
+    ],
+    "history": "ظهر في كوبا بعد حرب الاستقلال (حوالي 1900) مع وصول الكولا الأمريكية، واسمُه يعني «كوبا حرة».",
+    "popular": false,
+    "image": "https://images.unsplash.com/photo-1572116469696-31de0f17cc34?auto=format&fit=crop&w=900&q=80",
+    "image_note": "صورة توضيحية لمشروب من نفس الفئة — الصورة ليست بالضرورة للمشروب نفسه."
+  },
+  {
+    "id": "tequila-sunrise",
+    "name_ar": "تيكيلا صن رايز",
+    "name_en": "Tequila Sunrise",
+    "category": "cocktail",
+    "level": "beginner",
+    "difficulty": 1,
+    "time_min": 5,
+    "glass": "Highball",
+    "ice": "ثلج مكعبات",
+    "flavor": "فواكه، حلو، متدرج",
+    "method": "Built",
+    "ingredients": [
+      {
+        "name": "تيكيلا بلانكو",
+        "amount": 45,
+        "unit": "ml",
+        "note": ""
+      },
+      {
+        "name": "عصير برتقال طازج",
+        "amount": 90,
+        "unit": "ml",
+        "note": ""
+      },
+      {
+        "name": "غرينادين",
+        "amount": 15,
+        "unit": "ml",
+        "note": ""
+      }
+    ],
+    "tools": [
+      "كأس Highball",
+      "جيجر",
+      "ملعقة بار"
+    ],
+    "garnish": "شريحة برتقال وكرز",
+    "tips": [
+      "صبّ الغرينادين ببطء على الجانب ليستقر في القاع ويعطي تدرج الشروق.",
+      "لا تحرك بعد إضافة الغرينادين."
+    ],
+    "mistakes": [
+      "تحريك المشروب بعد الغرينادين فيختفي التدرج.",
+      "عصير برتقال معلب قديم."
+    ],
+    "substitutes": [
+      "غرينادين ← شراب رمان طبيعي."
+    ],
+    "history": "النسخة الحديثة المتدرجة انتشرت في سبعينيات القرن العشرين في كاليفورنيا.",
+    "popular": false,
+    "image": "https://images.pexels.com/photos/1283219/pexels-photo-1283219.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "image_note": "صورة توضيحية لمشروب من نفس الفئة — الصورة ليست بالضرورة للمشروب نفسه."
+  },
+  {
+    "id": "screwdriver",
+    "name_ar": "سكرو درايفر",
+    "name_en": "Screwdriver",
+    "category": "cocktail",
+    "level": "beginner",
+    "difficulty": 1,
+    "time_min": 3,
+    "glass": "Highball",
+    "ice": "ثلج مكعبات",
+    "flavor": "برتقال، بسيط",
+    "method": "Built",
+    "ingredients": [
+      {
+        "name": "فودكا",
+        "amount": 50,
+        "unit": "ml",
+        "note": ""
+      },
+      {
+        "name": "عصير برتقال طازج",
+        "amount": 100,
+        "unit": "ml",
+        "note": ""
+      }
+    ],
+    "tools": [
+      "كأس Highball",
+      "جيجر",
+      "ملعقة بار"
+    ],
+    "garnish": "شريحة برتقال",
+    "tips": [
+      "عصير طازج يصنع كل الفرق.",
+      "قدّم بارداً جداً."
+    ],
+    "mistakes": [
+      "عصير محلى صناعياً."
+    ],
+    "substitutes": [
+      "فودكا ← جين."
+    ],
+    "history": "كوكتيل بسيط من منتصف القرن العشرين، يُقال إن عمال النفط كانوا يحركونه بمفك براغي.",
+    "popular": false,
+    "image": "https://images.pexels.com/photos/338713/pexels-photo-338713.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "image_note": "صورة توضيحية لمشروب من نفس الفئة — الصورة ليست بالضرورة للمشروب نفسه."
+  },
+  {
+    "id": "tom-collins",
+    "name_ar": "توم كولينز",
+    "name_en": "Tom Collins",
+    "category": "cocktail",
+    "level": "beginner",
+    "difficulty": 1,
+    "time_min": 5,
+    "glass": "Collins",
+    "ice": "ثلج مكعبات",
+    "flavor": "ليمون، منعش، فوار",
+    "method": "Built",
+    "ingredients": [
+      {
+        "name": "جين",
+        "amount": 45,
+        "unit": "ml",
+        "note": ""
+      },
+      {
+        "name": "عصير ليمون طازج",
+        "amount": 30,
+        "unit": "ml",
+        "note": ""
+      },
+      {
+        "name": "شراب سكر",
+        "amount": 15,
+        "unit": "ml",
+        "note": ""
+      },
+      {
+        "name": "ماء صودا",
+        "amount": 60,
+        "unit": "ml",
+        "note": ""
+      }
+    ],
+    "tools": [
+      "كأس Collins",
+      "شيكر",
+      "جيجر"
+    ],
+    "garnish": "شريحة ليمون وكرز",
+    "tips": [
+      "رجّ الجين والليمون والسكر أولاً ثم أضف الصودا.",
+      "برّد الصودا جيداً."
+    ],
+    "mistakes": [
+      "إضافة الصودا إلى الشيكر."
+    ],
+    "substitutes": [
+      "جين ← فودكا (Vodka Collins)."
+    ],
+    "history": "من عائلة Collins في القرن التاسع عشر، وسُمّي على مزحة شعبية انتشرت في سبعينيات القرن التاسع عشر.",
+    "popular": false,
+    "image": "https://images.unsplash.com/photo-1437418747212-8d9709afab22?auto=format&fit=crop&w=900&q=80",
+    "image_note": "صورة توضيحية لمشروب من نفس الفئة — الصورة ليست بالضرورة للمشروب نفسه."
+  },
+  {
+    "id": "moscow-mule",
+    "name_ar": "موسكو ميول",
+    "name_en": "Moscow Mule",
+    "category": "cocktail",
+    "level": "beginner",
+    "difficulty": 1,
+    "time_min": 5,
+    "glass": "Copper Mug / Highball",
+    "ice": "ثلج مجروش",
+    "flavor": "زنجبيل حار، ليمون",
+    "method": "Built",
+    "ingredients": [
+      {
+        "name": "فودكا",
+        "amount": 45,
+        "unit": "ml",
+        "note": ""
+      },
+      {
+        "name": "عصير ليمون أخضر",
+        "amount": 15,
+        "unit": "ml",
+        "note": ""
+      },
+      {
+        "name": "بيرة زنجبيل Ginger Beer",
+        "amount": 120,
+        "unit": "ml",
+        "note": "حارة"
+      }
+    ],
+    "tools": [
+      "كوب نحاسي أو Highball",
+      "جيجر",
+      "ملعقة بار"
+    ],
+    "garnish": "شريحة ليمون أخضر وغصن نعناع",
+    "tips": [
+      "الكوب النحاسي يحافظ على البرودة — برّده مسبقاً.",
+      "بيرة زنجبيل حقيقية لا مشروب غازي خفيف."
+    ],
+    "mistakes": [
+      "استخدام Ginger Ale بدل Ginger Beer فيفقد الحدة."
+    ],
+    "substitutes": [
+      "فودكا ← بوربون (Kentucky Mule)."
+    ],
+    "history": "ابتُكر في لوس أنجلوس عام 1941 وساعد على انتشار الفودكا في أمريكا.",
+    "popular": true,
+    "image": "https://images.unsplash.com/photo-1536935338788-846bb9981813?auto=format&fit=crop&w=900&q=80",
+    "image_note": "صورة توضيحية لمشروب من نفس الفئة — الصورة ليست بالضرورة للمشروب نفسه."
+  },
+  {
+    "id": "virgin-mojito",
+    "name_ar": "فيرجن موهيتو",
+    "name_en": "Virgin Mojito",
+    "category": "mocktail",
+    "level": "beginner",
+    "difficulty": 1,
+    "time_min": 7,
+    "glass": "Highball",
+    "ice": "ثلج مجروش",
+    "flavor": "نعناع، ليمون، منعش",
+    "method": "Muddled",
+    "ingredients": [
+      {
+        "name": "عصير ليمون أخضر",
+        "amount": 30,
+        "unit": "ml",
+        "note": ""
+      },
+      {
+        "name": "شراب سكر",
+        "amount": 20,
+        "unit": "ml",
+        "note": ""
+      },
+      {
+        "name": "أوراق نعناع",
+        "amount": 10,
+        "unit": "ورقة",
+        "note": ""
+      },
+      {
+        "name": "ماء صودا",
+        "amount": 120,
+        "unit": "ml",
+        "note": ""
+      },
+      {
+        "name": "ليمون أخضر مقطع",
+        "amount": 4,
+        "unit": "قطعة",
+        "note": ""
+      }
+    ],
+    "tools": [
+      "كأس Highball",
+      "مدق",
+      "ملعقة بار"
+    ],
+    "garnish": "غصن نعناع وشريحة ليمون أخضر",
+    "tips": [
+      "نفس تقنية الموهيتو لكن بدون روم — اضغط النعناع بلطف."
+    ],
+    "mistakes": [
+      "سحق النعناع بقوة."
+    ],
+    "substitutes": [
+      "صودا ← ماء فوار بنكهة الليمون."
+    ],
+    "history": "",
+    "popular": true,
+    "image": "https://images.unsplash.com/photo-1437418747212-8d9709afab22?auto=format&fit=crop&w=900&q=80",
+    "image_note": "صورة توضيحية لمشروب من نفس الفئة — الصورة ليست بالضرورة للمشروب نفسه."
+  },
+  {
+    "id": "shirley-temple",
+    "name_ar": "شيرلي تمبل",
+    "name_en": "Shirley Temple",
+    "category": "mocktail",
+    "level": "beginner",
+    "difficulty": 1,
+    "time_min": 4,
+    "glass": "Highball",
+    "ice": "ثلج مكعبات",
+    "flavor": "كرز، زنجبيل، حلو",
+    "method": "Built",
+    "ingredients": [
+      {
+        "name": "مشروب زنجبيل Ginger Ale",
+        "amount": 120,
+        "unit": "ml",
+        "note": ""
+      },
+      {
+        "name": "غرينادين",
+        "amount": 15,
+        "unit": "ml",
+        "note": ""
+      },
+      {
+        "name": "عصير ليمون",
+        "amount": 10,
+        "unit": "ml",
+        "note": ""
+      },
+      {
+        "name": "كرز ماراشينو",
+        "amount": 2,
+        "unit": "حبة",
+        "note": ""
+      }
+    ],
+    "tools": [
+      "كأس Highball",
+      "ملعقة بار"
+    ],
+    "garnish": "كرز ماراشينو وشريحة برتقال",
+    "tips": [
+      "صبّ الغرينادين أخيراً للحصول على لون متدرج."
+    ],
+    "mistakes": [
+      "تحريك قوي يفقد الغاز."
+    ],
+    "substitutes": [
+      "Ginger Ale ← ليموناضة غازية."
+    ],
+    "history": "سُمّي على الممثلة الطفلة شيرلي تمبل في ثلاثينيات القرن العشرين.",
+    "popular": true,
+    "image": "https://images.pexels.com/photos/2912108/pexels-photo-2912108.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "image_note": "صورة توضيحية لمشروب من نفس الفئة — الصورة ليست بالضرورة للمشروب نفسه."
+  },
+  {
+    "id": "cinderella",
+    "name_ar": "سندريلا",
+    "name_en": "Cinderella",
+    "category": "mocktail",
+    "level": "beginner",
+    "difficulty": 1,
+    "time_min": 6,
+    "glass": "Highball",
+    "ice": "ثلج مكعبات",
+    "flavor": "فواكه استوائية",
+    "method": "Shaken",
+    "ingredients": [
+      {
+        "name": "عصير برتقال",
+        "amount": 60,
+        "unit": "ml",
+        "note": ""
+      },
+      {
+        "name": "عصير أناناس",
+        "amount": 60,
+        "unit": "ml",
+        "note": ""
+      },
+      {
+        "name": "عصير ليمون",
+        "amount": 15,
+        "unit": "ml",
+        "note": ""
+      },
+      {
+        "name": "غرينادين",
+        "amount": 10,
+        "unit": "ml",
+        "note": ""
+      },
+      {
+        "name": "ماء صودا",
+        "amount": 30,
+        "unit": "ml",
+        "note": ""
+      }
+    ],
+    "tools": [
+      "شيكر",
+      "جيجر"
+    ],
+    "garnish": "شريحة أناناس وكرز",
+    "tips": [
+      "رجّ العصائر جيداً ثم أضف الصودا في الكأس."
+    ],
+    "mistakes": [
+      "رجّ الصودا في الشيكر."
+    ],
+    "substitutes": [
+      "أناناس ← مانجو."
+    ],
+    "history": "",
+    "popular": false,
+    "image": "https://images.pexels.com/photos/1123260/pexels-photo-1123260.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "image_note": "صورة توضيحية لمشروب من نفس الفئة — الصورة ليست بالضرورة للمشروب نفسه."
+  },
+  {
+    "id": "virgin-pina-colada",
+    "name_ar": "فيرجن بينا كولادا",
+    "name_en": "Virgin Piña Colada",
+    "category": "mocktail",
+    "level": "beginner",
+    "difficulty": 1,
+    "time_min": 6,
+    "glass": "Hurricane",
+    "ice": "ثلج مجروش",
+    "flavor": "أناناس، جوز هند، كريمي",
+    "method": "Blended",
+    "ingredients": [
+      {
+        "name": "عصير أناناس",
+        "amount": 90,
+        "unit": "ml",
+        "note": ""
+      },
+      {
+        "name": "حليب جوز الهند",
+        "amount": 60,
+        "unit": "ml",
+        "note": ""
+      },
+      {
+        "name": "كريمة جوز الهند",
+        "amount": 30,
+        "unit": "ml",
+        "note": ""
+      },
+      {
+        "name": "ثلج مجروش",
+        "amount": 150,
+        "unit": "g",
+        "note": ""
+      }
+    ],
+    "tools": [
+      "خلاط Blender",
+      "كأس Hurricane"
+    ],
+    "garnish": "قطعة أناناس وكرز",
+    "tips": [
+      "اخلط حتى يصبح القوام ناعماً وكريمياً."
+    ],
+    "mistakes": [
+      "ثلج قليل يجعله سائلاً."
+    ],
+    "substitutes": [
+      "كريمة جوز الهند ← حليب جوز الهند + سكر."
+    ],
+    "history": "",
+    "popular": true,
+    "image": "https://images.pexels.com/photos/1123260/pexels-photo-1123260.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "image_note": "صورة توضيحية لمشروب من نفس الفئة — الصورة ليست بالضرورة للمشروب نفسه."
+  },
+  {
+    "id": "fruit-punch",
+    "name_ar": "فروت بانش",
+    "name_en": "Fruit Punch",
+    "category": "mocktail",
+    "level": "beginner",
+    "difficulty": 1,
+    "time_min": 8,
+    "glass": "Punch Bowl / Highball",
+    "ice": "ثلج مكعبات",
+    "flavor": "فواكه مشكلة، حلو",
+    "method": "Built",
+    "ingredients": [
+      {
+        "name": "عصير برتقال",
+        "amount": 120,
+        "unit": "ml",
+        "note": ""
+      },
+      {
+        "name": "عصير أناناس",
+        "amount": 120,
+        "unit": "ml",
+        "note": ""
+      },
+      {
+        "name": "عصير توت بري",
+        "amount": 60,
+        "unit": "ml",
+        "note": ""
+      },
+      {
+        "name": "ليموناضة",
+        "amount": 120,
+        "unit": "ml",
+        "note": ""
+      },
+      {
+        "name": "فواكه مقطعة",
+        "amount": 100,
+        "unit": "g",
+        "note": ""
+      }
+    ],
+    "tools": [
+      "وعاء بانش",
+      "ملعقة طويلة"
+    ],
+    "garnish": "شرائح فواكه مشكلة",
+    "tips": [
+      "برّد كل العصائر قبل الخلط.",
+      "أضف الفواكه قبل التقديم بساعة لتتشرب النكهة."
+    ],
+    "mistakes": [
+      "إضافة المشروب الغازي مبكراً فيفقد فقاعاته."
+    ],
+    "substitutes": [
+      "توت بري ← رمان."
+    ],
+    "history": "",
+    "popular": false,
+    "image": "https://images.unsplash.com/photo-1560508180-03f285f67ded?auto=format&fit=crop&w=900&q=80",
+    "image_note": "صورة توضيحية لمشروب من نفس الفئة — الصورة ليست بالضرورة للمشروب نفسه."
+  },
+  {
+    "id": "lemonade",
+    "name_ar": "ليموناضة كلاسيكية",
+    "name_en": "Lemonade",
+    "category": "mocktail",
+    "level": "beginner",
+    "difficulty": 1,
+    "time_min": 5,
+    "glass": "Highball",
+    "ice": "ثلج مكعبات",
+    "flavor": "ليمون، منعش",
+    "method": "Built",
+    "ingredients": [
+      {
+        "name": "عصير ليمون طازج",
+        "amount": 60,
+        "unit": "ml",
+        "note": ""
+      },
+      {
+        "name": "شراب سكر",
+        "amount": 40,
+        "unit": "ml",
+        "note": ""
+      },
+      {
+        "name": "ماء بارد",
+        "amount": 180,
+        "unit": "ml",
+        "note": ""
+      },
+      {
+        "name": "ماء صودا (اختياري)",
+        "amount": 60,
+        "unit": "ml",
+        "note": ""
+      }
+    ],
+    "tools": [
+      "إبريق",
+      "ملعقة طويلة"
+    ],
+    "garnish": "شريحة ليمون وغصن نعناع",
+    "tips": [
+      "النسبة الذهبية: 1 ليمون : 1 سكر : 4 ماء — عدّل حسب ذوقك."
+    ],
+    "mistakes": [
+      "سكر غير ذائب."
+    ],
+    "substitutes": [
+      "شراب سكر ← عسل."
+    ],
+    "history": "",
+    "popular": true,
+    "image": "https://images.unsplash.com/photo-1600271886742-f049cd451bba?auto=format&fit=crop&w=900&q=80",
+    "image_note": "صورة توضيحية لمشروب من نفس الفئة — الصورة ليست بالضرورة للمشروب نفسه."
+  },
+  {
+    "id": "watermelon-cooler",
+    "name_ar": "بطيخ كولر",
+    "name_en": "Watermelon Cooler",
+    "category": "mocktail",
+    "level": "beginner",
+    "difficulty": 1,
+    "time_min": 6,
+    "glass": "Highball",
+    "ice": "ثلج مجروش",
+    "flavor": "بطيخ، نعناع",
+    "method": "Blended",
+    "ingredients": [
+      {
+        "name": "بطيخ مقطع بدون بذور",
+        "amount": 200,
+        "unit": "g",
+        "note": ""
+      },
+      {
+        "name": "عصير ليمون أخضر",
+        "amount": 15,
+        "unit": "ml",
+        "note": ""
+      },
+      {
+        "name": "شراب سكر",
+        "amount": 10,
+        "unit": "ml",
+        "note": ""
+      },
+      {
+        "name": "ماء صودا",
+        "amount": 60,
+        "unit": "ml",
+        "note": ""
+      },
+      {
+        "name": "أوراق نعناع",
+        "amount": 6,
+        "unit": "ورقة",
+        "note": ""
+      }
+    ],
+    "tools": [
+      "خلاط",
+      "مصفاة ناعمة"
+    ],
+    "garnish": "مثلث بطيخ ونعناع",
+    "tips": [
+      "صفِّ البطيخ بعد الخلط لقوام ناعم."
+    ],
+    "mistakes": [
+      "بذور في المشروب."
+    ],
+    "substitutes": [
+      "بطيخ ← شمام."
+    ],
+    "history": "",
+    "popular": false,
+    "image": "https://images.unsplash.com/photo-1626200419199-391ae4be7a41?auto=format&fit=crop&w=900&q=80",
+    "image_note": "صورة توضيحية لمشروب من نفس الفئة — الصورة ليست بالضرورة للمشروب نفسه."
+  },
+  {
+    "id": "strawberry-mojito",
+    "name_ar": "ستروبيري موهيتو",
+    "name_en": "Strawberry Mojito",
+    "category": "mocktail",
+    "level": "beginner",
+    "difficulty": 1,
+    "time_min": 7,
+    "glass": "Highball",
+    "ice": "ثلج مجروش",
+    "flavor": "فراولة، نعناع",
+    "method": "Muddled",
+    "ingredients": [
+      {
+        "name": "فراولة طازجة",
+        "amount": 4,
+        "unit": "حبة",
+        "note": ""
+      },
+      {
+        "name": "عصير ليمون أخضر",
+        "amount": 25,
+        "unit": "ml",
+        "note": ""
+      },
+      {
+        "name": "شراب سكر",
+        "amount": 15,
+        "unit": "ml",
+        "note": ""
+      },
+      {
+        "name": "أوراق نعناع",
+        "amount": 8,
+        "unit": "ورقة",
+        "note": ""
+      },
+      {
+        "name": "ماء صودا",
+        "amount": 100,
+        "unit": "ml",
+        "note": ""
+      }
+    ],
+    "tools": [
+      "كأس Highball",
+      "مدق"
+    ],
+    "garnish": "حبة فراولة ونعناع",
+    "tips": [
+      "اهرس الفراولة مع النعناع بلطف."
+    ],
+    "mistakes": [
+      "فراولة غير ناضجة."
+    ],
+    "substitutes": [
+      "فراولة ← توت."
+    ],
+    "history": "",
+    "popular": false,
+    "image": "https://images.unsplash.com/photo-1556855810-ac404aa91e85?auto=format&fit=crop&w=900&q=80",
+    "image_note": "صورة توضيحية لمشروب من نفس الفئة — الصورة ليست بالضرورة للمشروب نفسه."
+  },
+  {
+    "id": "tropical-sunrise",
+    "name_ar": "تروبيكال صن رايز",
+    "name_en": "Tropical Sunrise",
+    "category": "mocktail",
+    "level": "beginner",
+    "difficulty": 1,
+    "time_min": 5,
+    "glass": "Highball",
+    "ice": "ثلج مكعبات",
+    "flavor": "برتقال، رمان، متدرج",
+    "method": "Built",
+    "ingredients": [
+      {
+        "name": "عصير برتقال",
+        "amount": 90,
+        "unit": "ml",
+        "note": ""
+      },
+      {
+        "name": "عصير أناناس",
+        "amount": 60,
+        "unit": "ml",
+        "note": ""
+      },
+      {
+        "name": "غرينادين",
+        "amount": 15,
+        "unit": "ml",
+        "note": ""
+      }
+    ],
+    "tools": [
+      "كأس Highball",
+      "ملعقة بار"
+    ],
+    "garnish": "شريحة برتقال",
+    "tips": [
+      "صبّ الغرينادين ببطء ليستقر في القاع."
+    ],
+    "mistakes": [
+      "التحريك بعد الغرينادين."
+    ],
+    "substitutes": [
+      "أناناس ← مانجو."
+    ],
+    "history": "",
+    "popular": false,
+    "image": "https://images.pexels.com/photos/302899/pexels-photo-302899.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "image_note": "صورة توضيحية لمشروب من نفس الفئة — الصورة ليست بالضرورة للمشروب نفسه."
+  },
+  {
+    "id": "berry-lemonade",
+    "name_ar": "بيري ليموناضة",
+    "name_en": "Berry Lemonade",
+    "category": "mocktail",
+    "level": "beginner",
+    "difficulty": 1,
+    "time_min": 6,
+    "glass": "Highball",
+    "ice": "ثلج مكعبات",
+    "flavor": "توت، ليمون",
+    "method": "Muddled",
+    "ingredients": [
+      {
+        "name": "توت مشكل",
+        "amount": 60,
+        "unit": "g",
+        "note": ""
+      },
+      {
+        "name": "عصير ليمون",
+        "amount": 30,
+        "unit": "ml",
+        "note": ""
+      },
+      {
+        "name": "شراب سكر",
+        "amount": 20,
+        "unit": "ml",
+        "note": ""
+      },
+      {
+        "name": "ماء بارد",
+        "amount": 150,
+        "unit": "ml",
+        "note": ""
+      }
+    ],
+    "tools": [
+      "كأس Highball",
+      "مدق"
+    ],
+    "garnish": "حبات توت وليمون",
+    "tips": [
+      "اهرس نصف التوت واترك النصف الآخر للتزيين."
+    ],
+    "mistakes": [
+      "توت مجمد غير مذاب."
+    ],
+    "substitutes": [
+      "توت ← فراولة."
+    ],
+    "history": "",
+    "popular": false,
+    "image": "https://images.pexels.com/photos/302899/pexels-photo-302899.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "image_note": "صورة توضيحية لمشروب من نفس الفئة — الصورة ليست بالضرورة للمشروب نفسه."
+  },
+  {
+    "id": "cosmopolitan",
+    "name_ar": "كوزموبوليتان",
+    "name_en": "Cosmopolitan",
+    "category": "cocktail",
+    "level": "intermediate",
+    "difficulty": 2,
+    "time_min": 6,
+    "glass": "Coupe / Martini",
+    "ice": "بدون ثلج",
+    "flavor": "توت بري، حمضيات، أنيق",
+    "method": "Shaken",
+    "ingredients": [
+      {
+        "name": "فودكا حمضيات",
+        "amount": 40,
+        "unit": "ml",
+        "note": ""
+      },
+      {
+        "name": "ليكيور برتقال Cointreau",
+        "amount": 15,
+        "unit": "ml",
+        "note": ""
+      },
+      {
+        "name": "عصير ليمون أخضر",
+        "amount": 15,
+        "unit": "ml",
+        "note": ""
+      },
+      {
+        "name": "عصير توت بري",
+        "amount": 30,
+        "unit": "ml",
+        "note": ""
+      }
+    ],
+    "tools": [
+      "شيكر",
+      "جيجر",
+      "مصفاة"
+    ],
+    "garnish": "قشرة ليمون أخضر معصورة",
+    "tips": [
+      "اللون الوردي الفاتح علامة نجاح — لا تكثر عصير التوت."
+    ],
+    "mistakes": [
+      "عصير توت محلى زائد."
+    ],
+    "substitutes": [
+      "فودكا حمضيات ← فودكا عادية + قشر ليمون."
+    ],
+    "history": "اشتهر في تسعينيات القرن العشرين وأصبح رمزاً لثقافة الكوكتيل الحديثة.",
+    "popular": true,
+    "image": "https://images.unsplash.com/photo-1560508180-03f285f67ded?auto=format&fit=crop&w=900&q=80",
+    "image_note": "صورة توضيحية لمشروب من نفس الفئة — الصورة ليست بالضرورة للمشروب نفسه."
+  },
+  {
+    "id": "espresso-martini",
+    "name_ar": "إسبريسو مارتيني",
+    "name_en": "Espresso Martini",
+    "category": "cocktail",
+    "level": "intermediate",
+    "difficulty": 2,
+    "time_min": 7,
+    "glass": "Coupe / Martini",
+    "ice": "بدون ثلج",
+    "flavor": "قهوة، غني، رغوي",
+    "method": "Shaken",
+    "ingredients": [
+      {
+        "name": "فودكا",
+        "amount": 50,
+        "unit": "ml",
+        "note": ""
+      },
+      {
+        "name": "ليكيور قهوة Kahlúa",
+        "amount": 20,
+        "unit": "ml",
+        "note": ""
+      },
+      {
+        "name": "إسبريسو طازج",
+        "amount": 30,
+        "unit": "ml",
+        "note": "ساخن طازج"
+      },
+      {
+        "name": "شراب سكر",
+        "amount": 10,
+        "unit": "ml",
+        "note": ""
+      }
+    ],
+    "tools": [
+      "شيكر",
+      "جيجر",
+      "مصفاة"
+    ],
+    "garnish": "3 حبات قهوة على الرغوة",
+    "tips": [
+      "الإسبريسو يجب أن يكون طازجاً وساخناً ليعطي رغوة ذهبية.",
+      "رجّ بقوة 15 ثانية."
+    ],
+    "mistakes": [
+      "قهوة باردة قديمة — لا رغوة."
+    ],
+    "substitutes": [
+      "ليكيور قهوة ← إسبريسو + سكر."
+    ],
+    "history": "ابتكره ديك برادسيل في لندن في ثمانينيات القرن العشرين.",
+    "popular": true,
+    "image": "https://images.unsplash.com/photo-1626200419199-391ae4be7a41?auto=format&fit=crop&w=900&q=80",
+    "image_note": "صورة توضيحية لمشروب من نفس الفئة — الصورة ليست بالضرورة للمشروب نفسه."
+  },
+  {
+    "id": "pina-colada",
+    "name_ar": "بينا كولادا",
+    "name_en": "Piña Colada",
+    "category": "cocktail",
+    "level": "intermediate",
+    "difficulty": 2,
+    "time_min": 7,
+    "glass": "Hurricane",
+    "ice": "ثلج مجروش",
+    "flavor": "أناناس، جوز هند، كريمي",
+    "method": "Blended",
+    "ingredients": [
+      {
+        "name": "روم أبيض",
+        "amount": 50,
+        "unit": "ml",
+        "note": ""
+      },
+      {
+        "name": "عصير أناناس",
+        "amount": 90,
+        "unit": "ml",
+        "note": ""
+      },
+      {
+        "name": "كريمة جوز الهند",
+        "amount": 30,
+        "unit": "ml",
+        "note": ""
+      },
+      {
+        "name": "ثلج مجروش",
+        "amount": 150,
+        "unit": "g",
+        "note": ""
+      }
+    ],
+    "tools": [
+      "خلاط",
+      "كأس Hurricane"
+    ],
+    "garnish": "قطعة أناناس وكرز",
+    "tips": [
+      "اخلط حتى يصبح ناعماً تماماً."
+    ],
+    "mistakes": [
+      "روم زائد يفسد التوازن الكريمي."
+    ],
+    "substitutes": [
+      "كريمة جوز الهند ← حليب جوز الهند."
+    ],
+    "history": "المشروب الوطني غير الرسمي لبورتوريكو، وُلد في سان خوان في خمسينيات القرن العشرين.",
+    "popular": true,
+    "image": "https://images.pexels.com/photos/96974/pexels-photo-96974.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "image_note": "صورة توضيحية لمشروب من نفس الفئة — الصورة ليست بالضرورة للمشروب نفسه."
+  },
+  {
+    "id": "mai-tai",
+    "name_ar": "ماي تاي",
+    "name_en": "Mai Tai",
+    "category": "cocktail",
+    "level": "intermediate",
+    "difficulty": 2,
+    "time_min": 7,
+    "glass": "Old Fashioned",
+    "ice": "ثلج مجروش",
+    "flavor": "لوز، ليمون، روم",
+    "method": "Shaken",
+    "ingredients": [
+      {
+        "name": "روم أبيض",
+        "amount": 30,
+        "unit": "ml",
+        "note": ""
+      },
+      {
+        "name": "روم ذهبي/داكن",
+        "amount": 30,
+        "unit": "ml",
+        "note": ""
+      },
+      {
+        "name": "ليكيور برتقال",
+        "amount": 15,
+        "unit": "ml",
+        "note": ""
+      },
+      {
+        "name": "شراب أورجيت (لوز)",
+        "amount": 15,
+        "unit": "ml",
+        "note": ""
+      },
+      {
+        "name": "عصير ليمون أخضر",
+        "amount": 30,
+        "unit": "ml",
+        "note": ""
+      }
+    ],
+    "tools": [
+      "شيكر",
+      "جيجر"
+    ],
+    "garnish": "غصن نعناع وقشرة ليمون أخضر",
+    "tips": [
+      "الأورجيت هو سر النكهة — لا تستبدله بشراب سكر عادي."
+    ],
+    "mistakes": [
+      "استخدام عصير أناناس (هذا نسخة سياحية)."
+    ],
+    "substitutes": [
+      "أورجيت ← شراب لوز منزلي."
+    ],
+    "history": "ابتُكر في كاليفورنيا عام 1944 على يد فيكتور بيرجيرون (Trader Vic).",
+    "popular": false,
+    "image": "https://images.unsplash.com/photo-1513558161293-cdaf765ed2fd?auto=format&fit=crop&w=900&q=80",
+    "image_note": "صورة توضيحية لمشروب من نفس الفئة — الصورة ليست بالضرورة للمشروب نفسه."
+  },
+  {
+    "id": "negroni",
+    "name_ar": "نيغروني",
+    "name_en": "Negroni",
+    "category": "cocktail",
+    "level": "intermediate",
+    "difficulty": 2,
+    "time_min": 5,
+    "glass": "Old Fashioned",
+    "ice": "ثلج مكعب كبير",
+    "flavor": "مرّ، أعشاب، برتقال",
+    "method": "Stirred",
+    "ingredients": [
+      {
+        "name": "جين",
+        "amount": 30,
+        "unit": "ml",
+        "note": ""
+      },
+      {
+        "name": "كامباري",
+        "amount": 30,
+        "unit": "ml",
+        "note": ""
+      },
+      {
+        "name": "فيرموث أحمر حلو",
+        "amount": 30,
+        "unit": "ml",
+        "note": ""
+      }
+    ],
+    "tools": [
+      "كأس خلط Mixing Glass",
+      "ملعقة بار",
+      "مصفاة Julep"
+    ],
+    "garnish": "قشرة برتقال معصورة",
+    "tips": [
+      "النسبة 1:1:1 الكلاسيكية — تحريك 30 ثانية للتبريد والتخفيف المثالي."
+    ],
+    "mistakes": [
+      "الرج بدل التحريك يجعله عكراً."
+    ],
+    "substitutes": [
+      "كامباري ← Aperol (أخف وأحلى)."
+    ],
+    "history": "سُمّي على الكونت كاميلو نيغروني في فلورنسا حوالي 1919.",
+    "popular": true,
+    "image": "https://images.pexels.com/photos/2912108/pexels-photo-2912108.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "image_note": "صورة توضيحية لمشروب من نفس الفئة — الصورة ليست بالضرورة للمشروب نفسه."
+  },
+  {
+    "id": "aperol-spritz",
+    "name_ar": "أبيرول سبريتز",
+    "name_en": "Aperol Spritz",
+    "category": "cocktail",
+    "level": "intermediate",
+    "difficulty": 2,
+    "time_min": 4,
+    "glass": "Wine Glass",
+    "ice": "ثلج مكعبات",
+    "flavor": "مرّ خفيف، برتقال، فوار",
+    "method": "Built",
+    "ingredients": [
+      {
+        "name": "أبيرول",
+        "amount": 60,
+        "unit": "ml",
+        "note": ""
+      },
+      {
+        "name": "بروسيكو",
+        "amount": 90,
+        "unit": "ml",
+        "note": ""
+      },
+      {
+        "name": "ماء صودا",
+        "amount": 30,
+        "unit": "ml",
+        "note": ""
+      }
+    ],
+    "tools": [
+      "كأس نبيذ كبير",
+      "ملعقة بار"
+    ],
+    "garnish": "شريحة برتقال",
+    "tips": [
+      "النسبة 3:2:1 (بروسيكو:أبيرول:صودا).",
+      "قدّم بارداً جداً."
+    ],
+    "mistakes": [
+      "بروسيكو دافئ."
+    ],
+    "substitutes": [
+      "بروسيكو ← نبيذ فوار آخر."
+    ],
+    "history": "مشروب إيطالي من منطقة فينيتو، انتشر عالمياً في العقدين الأخيرين.",
+    "popular": true,
+    "image": "https://images.pexels.com/photos/1283219/pexels-photo-1283219.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "image_note": "صورة توضيحية لمشروب من نفس الفئة — الصورة ليست بالضرورة للمشروب نفسه."
+  },
+  {
+    "id": "manhattan",
+    "name_ar": "مانهاتن",
+    "name_en": "Manhattan",
+    "category": "cocktail",
+    "level": "intermediate",
+    "difficulty": 2,
+    "time_min": 6,
+    "glass": "Coupe",
+    "ice": "بدون ثلج",
+    "flavor": "ويسكي، حلو، أعشاب",
+    "method": "Stirred",
+    "ingredients": [
+      {
+        "name": "راي ويسكي أو بوربون",
+        "amount": 60,
+        "unit": "ml",
+        "note": ""
+      },
+      {
+        "name": "فيرموث أحمر حلو",
+        "amount": 30,
+        "unit": "ml",
+        "note": ""
+      },
+      {
+        "name": "أنجوستورا بيترز",
+        "amount": 2,
+        "unit": "قطرة",
+        "note": ""
+      }
+    ],
+    "tools": [
+      "كأس خلط",
+      "ملعقة بار",
+      "مصفاة Julep"
+    ],
+    "garnish": "كرز ماراشينو",
+    "tips": [
+      "تحريك لا رجّ — مشروب صافٍ وأنيق."
+    ],
+    "mistakes": [
+      "رجّ المشروب."
+    ],
+    "substitutes": [
+      "راي ← بوربون (أحلى)."
+    ],
+    "history": "من أقدم كوكتيلات الويسكي، ظهر في نيويورك في سبعينيات القرن التاسع عشر.",
+    "popular": false,
+    "image": "https://images.pexels.com/photos/96974/pexels-photo-96974.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "image_note": "صورة توضيحية لمشروب من نفس الفئة — الصورة ليست بالضرورة للمشروب نفسه."
+  },
+  {
+    "id": "old-fashioned",
+    "name_ar": "أولد فاشن",
+    "name_en": "Old Fashioned",
+    "category": "cocktail",
+    "level": "intermediate",
+    "difficulty": 2,
+    "time_min": 6,
+    "glass": "Old Fashioned",
+    "ice": "ثلج مكعب كبير",
+    "flavor": "ويسكي، سكر، مرّ",
+    "method": "Stirred / Built",
+    "ingredients": [
+      {
+        "name": "بوربون أو راي ويسكي",
+        "amount": 60,
+        "unit": "ml",
+        "note": ""
+      },
+      {
+        "name": "مكعب سكر أو شراب سكر",
+        "amount": 1,
+        "unit": "ملعقة صغيرة",
+        "note": ""
+      },
+      {
+        "name": "أنجوستورا بيترز",
+        "amount": 2,
+        "unit": "قطرة",
+        "note": ""
+      },
+      {
+        "name": "ماء",
+        "amount": 5,
+        "unit": "ml",
+        "note": ""
+      }
+    ],
+    "tools": [
+      "كأس Old Fashioned",
+      "ملعقة بار",
+      "مدق"
+    ],
+    "garnish": "قشرة برتقال معصورة",
+    "tips": [
+      "ذوّب السكر مع البيترز والماء أولاً.",
+      "قشرة البرتقال تُعصر فوق الكأس لتطلق زيوتها."
+    ],
+    "mistakes": [
+      "هرس الفاكهة داخل الكأس.",
+      "سكر غير ذائب."
+    ],
+    "substitutes": [
+      "بوربون ← راي."
+    ],
+    "history": "يُعتبر من أقدم تعريفات كلمة «كوكتيل» نفسها في القرن التاسع عشر.",
+    "popular": true,
+    "image": "https://images.unsplash.com/photo-1497534446932-c925b458314e?auto=format&fit=crop&w=900&q=80",
+    "image_note": "صورة توضيحية لمشروب من نفس الفئة — الصورة ليست بالضرورة للمشروب نفسه."
+  },
+  {
+    "id": "long-island",
+    "name_ar": "لونغ آيلاند آيسد تي",
+    "name_en": "Long Island Iced Tea",
+    "category": "cocktail",
+    "level": "intermediate",
+    "difficulty": 2,
+    "time_min": 7,
+    "glass": "Highball",
+    "ice": "ثلج مكعبات",
+    "flavor": "قوي، حمضيات، كولا",
+    "method": "Shaken / Built",
+    "ingredients": [
+      {
+        "name": "فودكا",
+        "amount": 15,
+        "unit": "ml",
+        "note": ""
+      },
+      {
+        "name": "جين",
+        "amount": 15,
+        "unit": "ml",
+        "note": ""
+      },
+      {
+        "name": "روم أبيض",
+        "amount": 15,
+        "unit": "ml",
+        "note": ""
+      },
+      {
+        "name": "تيكيلا",
+        "amount": 15,
+        "unit": "ml",
+        "note": ""
+      },
+      {
+        "name": "ليكيور برتقال",
+        "amount": 15,
+        "unit": "ml",
+        "note": ""
+      },
+      {
+        "name": "عصير ليمون",
+        "amount": 25,
+        "unit": "ml",
+        "note": ""
+      },
+      {
+        "name": "شراب سكر",
+        "amount": 15,
+        "unit": "ml",
+        "note": ""
+      },
+      {
+        "name": "كولا",
+        "amount": 30,
+        "unit": "ml",
+        "note": "للتكملة"
+      }
+    ],
+    "tools": [
+      "شيكر",
+      "جيجر",
+      "كأس Highball"
+    ],
+    "garnish": "شريحة ليمون",
+    "tips": [
+      "رغم تعدد المشروبات الكحولية، التوازن يأتي من الليمون والسكر — قس بدقة."
+    ],
+    "mistakes": [
+      "تقدير المقادير بالعين يفسد التوازن ويجعله قوياً جداً."
+    ],
+    "substitutes": [
+      "لا بديل آمن — قلل الكميات بنفس النسب."
+    ],
+    "history": "ظهر في لونغ آيلاند، نيويورك، في سبعينيات القرن العشرين.",
+    "popular": false,
+    "image": "https://images.pexels.com/photos/1123260/pexels-photo-1123260.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "image_note": "صورة توضيحية لمشروب من نفس الفئة — الصورة ليست بالضرورة للمشروب نفسه."
+  },
+  {
+    "id": "french-75",
+    "name_ar": "فرنش 75",
+    "name_en": "French 75",
+    "category": "cocktail",
+    "level": "intermediate",
+    "difficulty": 2,
+    "time_min": 6,
+    "glass": "Flute",
+    "ice": "بدون ثلج",
+    "flavor": "ليمون، فوار، أنيق",
+    "method": "Shaken",
+    "ingredients": [
+      {
+        "name": "جين",
+        "amount": 30,
+        "unit": "ml",
+        "note": ""
+      },
+      {
+        "name": "عصير ليمون",
+        "amount": 15,
+        "unit": "ml",
+        "note": ""
+      },
+      {
+        "name": "شراب سكر",
+        "amount": 15,
+        "unit": "ml",
+        "note": ""
+      },
+      {
+        "name": "شمبانيا/نبيذ فوار",
+        "amount": 60,
+        "unit": "ml",
+        "note": ""
+      }
+    ],
+    "tools": [
+      "شيكر",
+      "كأس Flute"
+    ],
+    "garnish": "قشرة ليمون حلزونية",
+    "tips": [
+      "رجّ الجين والليمون والسكر، ثم أضف الفوار في الكأس."
+    ],
+    "mistakes": [
+      "رجّ الفوار في الشيكر."
+    ],
+    "substitutes": [
+      "جين ← كونياك (النسخة الأصلية)."
+    ],
+    "history": "سُمّي على مدفع فرنسي من الحرب العالمية الأولى لقوته.",
+    "popular": false,
+    "image": "https://images.unsplash.com/photo-1590874103328-eac38a683ce7?auto=format&fit=crop&w=900&q=80",
+    "image_note": "صورة توضيحية لمشروب من نفس الفئة — الصورة ليست بالضرورة للمشروب نفسه."
+  },
+  {
+    "id": "passion-mojito",
+    "name_ar": "باشن فروت موهيتو",
+    "name_en": "Passion Fruit Mojito",
+    "category": "mocktail",
+    "level": "intermediate",
+    "difficulty": 2,
+    "time_min": 7,
+    "glass": "Highball",
+    "ice": "ثلج مجروش",
+    "flavor": "باشن فروت، نعناع",
+    "method": "Muddled",
+    "ingredients": [
+      {
+        "name": "لب باشن فروت",
+        "amount": 40,
+        "unit": "ml",
+        "note": ""
+      },
+      {
+        "name": "عصير ليمون أخضر",
+        "amount": 25,
+        "unit": "ml",
+        "note": ""
+      },
+      {
+        "name": "شراب سكر",
+        "amount": 15,
+        "unit": "ml",
+        "note": ""
+      },
+      {
+        "name": "أوراق نعناع",
+        "amount": 8,
+        "unit": "ورقة",
+        "note": ""
+      },
+      {
+        "name": "ماء صودا",
+        "amount": 100,
+        "unit": "ml",
+        "note": ""
+      }
+    ],
+    "tools": [
+      "كأس Highball",
+      "مدق"
+    ],
+    "garnish": "نصف باشن فروت ونعناع",
+    "tips": [
+      "استخدم لباً طازجاً مع البذور للنكهة والقوام."
+    ],
+    "mistakes": [
+      "لب معلب محلى زائد."
+    ],
+    "substitutes": [
+      "باشن فروت ← مانجو + ليمون."
+    ],
+    "history": "",
+    "popular": false,
+    "image": "https://images.unsplash.com/photo-1560508180-03f285f67ded?auto=format&fit=crop&w=900&q=80",
+    "image_note": "صورة توضيحية لمشروب من نفس الفئة — الصورة ليست بالضرورة للمشروب نفسه."
+  },
+  {
+    "id": "blue-lagoon-mock",
+    "name_ar": "بلو لاغون موكتيل",
+    "name_en": "Blue Lagoon Mocktail",
+    "category": "mocktail",
+    "level": "intermediate",
+    "difficulty": 2,
+    "time_min": 5,
+    "glass": "Highball",
+    "ice": "ثلج مكعبات",
+    "flavor": "حمضيات، أزرق",
+    "method": "Built",
+    "ingredients": [
+      {
+        "name": "شراب بلو كوراساو بدون كحول",
+        "amount": 30,
+        "unit": "ml",
+        "note": ""
+      },
+      {
+        "name": "عصير ليمون",
+        "amount": 20,
+        "unit": "ml",
+        "note": ""
+      },
+      {
+        "name": "ليموناضة غازية",
+        "amount": 120,
+        "unit": "ml",
+        "note": ""
+      }
+    ],
+    "tools": [
+      "كأس Highball",
+      "ملعقة بار"
+    ],
+    "garnish": "شريحة ليمون وكرز",
+    "tips": [
+      "اللون الأزرق يأتي من الشراب — لا تضف ملونات إضافية."
+    ],
+    "mistakes": [
+      "تحريك قوي يفقد الغاز."
+    ],
+    "substitutes": [
+      "بلو كوراساو ← شراب توت أزرق."
+    ],
+    "history": "",
+    "popular": true,
+    "image": "https://images.unsplash.com/photo-1600271886742-f049cd451bba?auto=format&fit=crop&w=900&q=80",
+    "image_note": "صورة توضيحية لمشروب من نفس الفئة — الصورة ليست بالضرورة للمشروب نفسه."
+  },
+  {
+    "id": "cucumber-cooler",
+    "name_ar": "خيار كولر",
+    "name_en": "Cucumber Cooler",
+    "category": "mocktail",
+    "level": "intermediate",
+    "difficulty": 2,
+    "time_min": 6,
+    "glass": "Highball",
+    "ice": "ثلج مكعبات",
+    "flavor": "خيار، نعناع، منعش",
+    "method": "Muddled",
+    "ingredients": [
+      {
+        "name": "خيار مقطع",
+        "amount": 60,
+        "unit": "g",
+        "note": ""
+      },
+      {
+        "name": "عصير ليمون أخضر",
+        "amount": 20,
+        "unit": "ml",
+        "note": ""
+      },
+      {
+        "name": "شراب سكر",
+        "amount": 15,
+        "unit": "ml",
+        "note": ""
+      },
+      {
+        "name": "أوراق نعناع",
+        "amount": 6,
+        "unit": "ورقة",
+        "note": ""
+      },
+      {
+        "name": "ماء صودا",
+        "amount": 120,
+        "unit": "ml",
+        "note": ""
+      }
+    ],
+    "tools": [
+      "كأس Highball",
+      "مدق"
+    ],
+    "garnish": "شريحة خيار ونعناع",
+    "tips": [
+      "اهرس الخيار بلطف لاستخراج العصير دون مرارة القشر."
+    ],
+    "mistakes": [
+      "هرس القشر بقوة."
+    ],
+    "substitutes": [
+      "خيار ← كرفس."
+    ],
+    "history": "",
+    "popular": false,
+    "image": "https://images.pexels.com/photos/2912108/pexels-photo-2912108.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "image_note": "صورة توضيحية لمشروب من نفس الفئة — الصورة ليست بالضرورة للمشروب نفسه."
+  },
+  {
+    "id": "ginger-lemonade",
+    "name_ar": "جنجر ليموناضة",
+    "name_en": "Ginger Lemonade",
+    "category": "mocktail",
+    "level": "intermediate",
+    "difficulty": 2,
+    "time_min": 6,
+    "glass": "Highball",
+    "ice": "ثلج مكعبات",
+    "flavor": "زنجبيل حار، ليمون",
+    "method": "Built",
+    "ingredients": [
+      {
+        "name": "عصير ليمون",
+        "amount": 40,
+        "unit": "ml",
+        "note": ""
+      },
+      {
+        "name": "شراب زنجبيل",
+        "amount": 20,
+        "unit": "ml",
+        "note": ""
+      },
+      {
+        "name": "شراب سكر",
+        "amount": 15,
+        "unit": "ml",
+        "note": ""
+      },
+      {
+        "name": "ماء صودا",
+        "amount": 120,
+        "unit": "ml",
+        "note": ""
+      },
+      {
+        "name": "زنجبيل طازج مبشور",
+        "amount": 5,
+        "unit": "g",
+        "note": ""
+      }
+    ],
+    "tools": [
+      "كأس Highball",
+      "ملعقة بار"
+    ],
+    "garnish": "شريحة زنجبيل وليمون",
+    "tips": [
+      "انقع الزنجبيل المبشور 5 دقائق ثم صفِّه."
+    ],
+    "mistakes": [
+      "زنجبيل بودرة بدل الطازج."
+    ],
+    "substitutes": [
+      "شراب زنجبيل ← بيرة زنجبيل."
+    ],
+    "history": "",
+    "popular": false,
+    "image": "https://images.unsplash.com/photo-1600271886742-f049cd451bba?auto=format&fit=crop&w=900&q=80",
+    "image_note": "صورة توضيحية لمشروب من نفس الفئة — الصورة ليست بالضرورة للمشروب نفسه."
+  },
+  {
+    "id": "mango-mojito",
+    "name_ar": "مانجو موهيتو",
+    "name_en": "Mango Mojito",
+    "category": "mocktail",
+    "level": "intermediate",
+    "difficulty": 2,
+    "time_min": 7,
+    "glass": "Highball",
+    "ice": "ثلج مجروش",
+    "flavor": "مانجو، نعناع",
+    "method": "Muddled",
+    "ingredients": [
+      {
+        "name": "مانجو مهروسة",
+        "amount": 50,
+        "unit": "ml",
+        "note": ""
+      },
+      {
+        "name": "عصير ليمون أخضر",
+        "amount": 25,
+        "unit": "ml",
+        "note": ""
+      },
+      {
+        "name": "شراب سكر",
+        "amount": 10,
+        "unit": "ml",
+        "note": ""
+      },
+      {
+        "name": "أوراق نعناع",
+        "amount": 8,
+        "unit": "ورقة",
+        "note": ""
+      },
+      {
+        "name": "ماء صودا",
+        "amount": 100,
+        "unit": "ml",
+        "note": ""
+      }
+    ],
+    "tools": [
+      "كأس Highball",
+      "مدق"
+    ],
+    "garnish": "مكعب مانجو ونعناع",
+    "tips": [
+      "مانجو ناضجة تماماً تعطي حلاوة طبيعية — قلل السكر."
+    ],
+    "mistakes": [
+      "مانجو غير ناضجة."
+    ],
+    "substitutes": [
+      "مانجو ← خوخ."
+    ],
+    "history": "",
+    "popular": true,
+    "image": "https://images.unsplash.com/photo-1541544181051-e46607bc22a4?auto=format&fit=crop&w=900&q=80",
+    "image_note": "صورة توضيحية لمشروب من نفس الفئة — الصورة ليست بالضرورة للمشروب نفسه."
+  },
+  {
+    "id": "blueberry-fizz",
+    "name_ar": "بلوبيري فيز",
+    "name_en": "Blueberry Fizz",
+    "category": "mocktail",
+    "level": "intermediate",
+    "difficulty": 2,
+    "time_min": 6,
+    "glass": "Highball",
+    "ice": "ثلج مكعبات",
+    "flavor": "توت أزرق، فوار",
+    "method": "Muddled",
+    "ingredients": [
+      {
+        "name": "توت أزرق",
+        "amount": 50,
+        "unit": "g",
+        "note": ""
+      },
+      {
+        "name": "عصير ليمون",
+        "amount": 20,
+        "unit": "ml",
+        "note": ""
+      },
+      {
+        "name": "شراب سكر",
+        "amount": 15,
+        "unit": "ml",
+        "note": ""
+      },
+      {
+        "name": "ماء صودا",
+        "amount": 120,
+        "unit": "ml",
+        "note": ""
+      }
+    ],
+    "tools": [
+      "كأس Highball",
+      "مدق"
+    ],
+    "garnish": "حبات توت أزرق",
+    "tips": [
+      "اهرس نصف التوت واترك الباقي صحيحاً."
+    ],
+    "mistakes": [
+      "توت مجمد غير مذاب."
+    ],
+    "substitutes": [
+      "توت أزرق ← توت أسود."
+    ],
+    "history": "",
+    "popular": false,
+    "image": "https://images.unsplash.com/photo-1590874103328-eac38a683ce7?auto=format&fit=crop&w=900&q=80",
+    "image_note": "صورة توضيحية لمشروب من نفس الفئة — الصورة ليست بالضرورة للمشروب نفسه."
+  },
+  {
+    "id": "virgin-mary",
+    "name_ar": "فيرجن ماري",
+    "name_en": "Virgin Mary",
+    "category": "mocktail",
+    "level": "intermediate",
+    "difficulty": 2,
+    "time_min": 6,
+    "glass": "Highball",
+    "ice": "ثلج مكعبات",
+    "flavor": "طماطم، توابل، حار",
+    "method": "Built",
+    "ingredients": [
+      {
+        "name": "عصير طماطم",
+        "amount": 120,
+        "unit": "ml",
+        "note": ""
+      },
+      {
+        "name": "عصير ليمون",
+        "amount": 15,
+        "unit": "ml",
+        "note": ""
+      },
+      {
+        "name": "صلصة ورسيسترشاير",
+        "amount": 5,
+        "unit": "ml",
+        "note": ""
+      },
+      {
+        "name": "صلصة حارة",
+        "amount": 3,
+        "unit": "قطرة",
+        "note": ""
+      },
+      {
+        "name": "ملح وفلفل",
+        "amount": 1,
+        "unit": "رشة",
+        "note": ""
+      },
+      {
+        "name": "كرفس",
+        "amount": 1,
+        "unit": "عود",
+        "note": ""
+      }
+    ],
+    "tools": [
+      "كأس Highball",
+      "ملعقة بار"
+    ],
+    "garnish": "عود كرفس وشريحة ليمون",
+    "tips": [
+      "تبّل تدريجياً وتذوق — الحرارة والملوحة شخصية جداً."
+    ],
+    "mistakes": [
+      "صلصة حارة زائدة من البداية."
+    ],
+    "substitutes": [
+      "ورسيسترشاير ← صويا خفيفة."
+    ],
+    "history": "نسخة بدون كحول من Bloody Mary الكلاسيكي.",
+    "popular": false,
+    "image": "https://images.unsplash.com/photo-1572116469696-31de0f17cc34?auto=format&fit=crop&w=900&q=80",
+    "image_note": "صورة توضيحية لمشروب من نفس الفئة — الصورة ليست بالضرورة للمشروب نفسه."
+  },
+  {
+    "id": "tropical-paradise",
+    "name_ar": "تروبيكال بارادايس",
+    "name_en": "Tropical Paradise",
+    "category": "mocktail",
+    "level": "intermediate",
+    "difficulty": 2,
+    "time_min": 6,
+    "glass": "Hurricane",
+    "ice": "ثلج مجروش",
+    "flavor": "استوائي، كريمي",
+    "method": "Blended",
+    "ingredients": [
+      {
+        "name": "عصير مانجو",
+        "amount": 60,
+        "unit": "ml",
+        "note": ""
+      },
+      {
+        "name": "عصير أناناس",
+        "amount": 60,
+        "unit": "ml",
+        "note": ""
+      },
+      {
+        "name": "حليب جوز الهند",
+        "amount": 40,
+        "unit": "ml",
+        "note": ""
+      },
+      {
+        "name": "ثلج مجروش",
+        "amount": 120,
+        "unit": "g",
+        "note": ""
+      }
+    ],
+    "tools": [
+      "خلاط",
+      "كأس Hurricane"
+    ],
+    "garnish": "قطعة مانجو وكرز",
+    "tips": [
+      "اخلط حتى يصبح ناعماً وكريمياً."
+    ],
+    "mistakes": [
+      "ثلج قليل."
+    ],
+    "substitutes": [
+      "مانجو ← بابايا."
+    ],
+    "history": "",
+    "popular": false,
+    "image": "https://images.pexels.com/photos/1267320/pexels-photo-1267320.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "image_note": "صورة توضيحية لمشروب من نفس الفئة — الصورة ليست بالضرورة للمشروب نفسه."
+  },
+  {
+    "id": "apple-mojito",
+    "name_ar": "آبل موهيتو",
+    "name_en": "Apple Mojito",
+    "category": "mocktail",
+    "level": "intermediate",
+    "difficulty": 2,
+    "time_min": 7,
+    "glass": "Highball",
+    "ice": "ثلج مجروش",
+    "flavor": "تفاح، نعناع",
+    "method": "Muddled",
+    "ingredients": [
+      {
+        "name": "عصير تفاح",
+        "amount": 80,
+        "unit": "ml",
+        "note": ""
+      },
+      {
+        "name": "عصير ليمون أخضر",
+        "amount": 20,
+        "unit": "ml",
+        "note": ""
+      },
+      {
+        "name": "شراب سكر",
+        "amount": 10,
+        "unit": "ml",
+        "note": ""
+      },
+      {
+        "name": "أوراق نعناع",
+        "amount": 8,
+        "unit": "ورقة",
+        "note": ""
+      },
+      {
+        "name": "ماء صودا",
+        "amount": 80,
+        "unit": "ml",
+        "note": ""
+      },
+      {
+        "name": "تفاح مقطع",
+        "amount": 30,
+        "unit": "g",
+        "note": ""
+      }
+    ],
+    "tools": [
+      "كأس Highball",
+      "مدق"
+    ],
+    "garnish": "شريحة تفاح ونعناع",
+    "tips": [
+      "عصير تفاح طبيعي غير محلى يعطي أفضل توازن."
+    ],
+    "mistakes": [
+      "عصير محلى صناعياً."
+    ],
+    "substitutes": [
+      "تفاح ← كمثرى."
+    ],
+    "history": "",
+    "popular": false,
+    "image": "https://images.unsplash.com/photo-1497534446932-c925b458314e?auto=format&fit=crop&w=900&q=80",
+    "image_note": "صورة توضيحية لمشروب من نفس الفئة — الصورة ليست بالضرورة للمشروب نفسه."
+  },
+  {
+    "id": "raspberry-fizz",
+    "name_ar": "راسبيري فيز",
+    "name_en": "Raspberry Fizz",
+    "category": "mocktail",
+    "level": "intermediate",
+    "difficulty": 2,
+    "time_min": 6,
+    "glass": "Highball",
+    "ice": "ثلج مكعبات",
+    "flavor": "توت أحمر، فوار",
+    "method": "Muddled",
+    "ingredients": [
+      {
+        "name": "توت أحمر",
+        "amount": 50,
+        "unit": "g",
+        "note": ""
+      },
+      {
+        "name": "عصير ليمون",
+        "amount": 20,
+        "unit": "ml",
+        "note": ""
+      },
+      {
+        "name": "شراب سكر",
+        "amount": 15,
+        "unit": "ml",
+        "note": ""
+      },
+      {
+        "name": "ماء صودا",
+        "amount": 120,
+        "unit": "ml",
+        "note": ""
+      }
+    ],
+    "tools": [
+      "كأس Highball",
+      "مدق"
+    ],
+    "garnish": "حبات توت أحمر",
+    "tips": [
+      "صفِّ التوت بعد الهرس إذا أردت مشروباً صافياً."
+    ],
+    "mistakes": [
+      "بذور كثيرة دون تصفية."
+    ],
+    "substitutes": [
+      "توت أحمر ← فراولة."
+    ],
+    "history": "",
+    "popular": false,
+    "image": "https://images.unsplash.com/photo-1626200419199-391ae4be7a41?auto=format&fit=crop&w=900&q=80",
+    "image_note": "صورة توضيحية لمشروب من نفس الفئة — الصورة ليست بالضرورة للمشروب نفسه."
+  },
+  {
+    "id": "dry-martini",
+    "name_ar": "دراي مارتيني",
+    "name_en": "Dry Martini",
+    "category": "cocktail",
+    "level": "advanced",
+    "difficulty": 3,
+    "time_min": 6,
+    "glass": "Martini / Coupe",
+    "ice": "بدون ثلج",
+    "flavor": "جين، جاف، أنيق",
+    "method": "Stirred",
+    "ingredients": [
+      {
+        "name": "جين",
+        "amount": 60,
+        "unit": "ml",
+        "note": ""
+      },
+      {
+        "name": "فيرموث جاف",
+        "amount": 10,
+        "unit": "ml",
+        "note": ""
+      },
+      {
+        "name": "بيترز برتقال (اختياري)",
+        "amount": 1,
+        "unit": "قطرة",
+        "note": ""
+      }
+    ],
+    "tools": [
+      "كأس خلط",
+      "ملعقة بار",
+      "مصفاة Julep",
+      "كأس مارتيني مبرد"
+    ],
+    "garnish": "زيتون أو قشرة ليمون",
+    "tips": [
+      "برّد الكأس والجين جيداً — المارتيني يُقدم بارداً جداً.",
+      "تحريك 30-40 ثانية للتخفيف المثالي."
+    ],
+    "mistakes": [
+      "رجّ المارتيني (إلا إذا طُلب).",
+      "فيرموث زائد."
+    ],
+    "substitutes": [
+      "جين ← فودكا (Vodka Martini)."
+    ],
+    "history": "من أشهر الكوكتيلات في التاريخ، وتطورت وصفته من نسبة فيرموث عالية إلى «جافة» جداً عبر القرن العشرين.",
+    "popular": true,
+    "image": "https://images.pexels.com/photos/1283219/pexels-photo-1283219.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "image_note": "صورة توضيحية لمشروب من نفس الفئة — الصورة ليست بالضرورة للمشروب نفسه."
+  },
+  {
+    "id": "boulevardier",
+    "name_ar": "بوليفاردييه",
+    "name_en": "Boulevardier",
+    "category": "cocktail",
+    "level": "advanced",
+    "difficulty": 3,
+    "time_min": 5,
+    "glass": "Old Fashioned",
+    "ice": "ثلج مكعب كبير",
+    "flavor": "ويسكي، مرّ، حلو",
+    "method": "Stirred",
+    "ingredients": [
+      {
+        "name": "بوربون",
+        "amount": 45,
+        "unit": "ml",
+        "note": ""
+      },
+      {
+        "name": "كامباري",
+        "amount": 30,
+        "unit": "ml",
+        "note": ""
+      },
+      {
+        "name": "فيرموث أحمر حلو",
+        "amount": 30,
+        "unit": "ml",
+        "note": ""
+      }
+    ],
+    "tools": [
+      "كأس خلط",
+      "ملعقة بار"
+    ],
+    "garnish": "قشرة برتقال",
+    "tips": [
+      "هو «نيغروني بالويسكي» — وازن المرارة بالفيرموث."
+    ],
+    "mistakes": [
+      "رجّ المشروب."
+    ],
+    "substitutes": [
+      "بوربون ← راي."
+    ],
+    "history": "ابتُكر في باريس في عشرينيات القرن العشرين.",
+    "popular": false,
+    "image": "https://images.unsplash.com/photo-1536935338788-846bb9981813?auto=format&fit=crop&w=900&q=80",
+    "image_note": "صورة توضيحية لمشروب من نفس الفئة — الصورة ليست بالضرورة للمشروب نفسه."
+  },
+  {
+    "id": "sazerac",
+    "name_ar": "سازيراك",
+    "name_en": "Sazerac",
+    "category": "cocktail",
+    "level": "advanced",
+    "difficulty": 3,
+    "time_min": 7,
+    "glass": "Old Fashioned",
+    "ice": "بدون ثلج",
+    "flavor": "راي، أعشاب، أفسنت",
+    "method": "Stirred",
+    "ingredients": [
+      {
+        "name": "راي ويسكي",
+        "amount": 60,
+        "unit": "ml",
+        "note": ""
+      },
+      {
+        "name": "مكعب سكر",
+        "amount": 1,
+        "unit": "قطعة",
+        "note": ""
+      },
+      {
+        "name": "بيترز Peychaud's",
+        "amount": 3,
+        "unit": "قطرة",
+        "note": ""
+      },
+      {
+        "name": "أفسنت/أنيس",
+        "amount": 5,
+        "unit": "ml",
+        "note": "لشطف الكأس"
+      }
+    ],
+    "tools": [
+      "كأس خلط",
+      "كأس Old Fashioned مبرد"
+    ],
+    "garnish": "قشرة ليمون معصورة",
+    "tips": [
+      "اشطف الكأس بالأفسنت ثم تخلص من الزائد — طبقة خفيفة فقط."
+    ],
+    "mistakes": [
+      "أفسنت زائد يطغى على كل شيء."
+    ],
+    "substitutes": [
+      "راي ← كونياك (النسخة الأصلية)."
+    ],
+    "history": "من أقدم الكوكتيلات الأمريكية، من نيو أورلينز في القرن التاسع عشر.",
+    "popular": false,
+    "image": "https://images.pexels.com/photos/302899/pexels-photo-302899.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "image_note": "صورة توضيحية لمشروب من نفس الفئة — الصورة ليست بالضرورة للمشروب نفسه."
+  },
+  {
+    "id": "vieux-carre",
+    "name_ar": "فيو كاريه",
+    "name_en": "Vieux Carré",
+    "category": "cocktail",
+    "level": "advanced",
+    "difficulty": 3,
+    "time_min": 7,
+    "glass": "Old Fashioned",
+    "ice": "ثلج مكعب كبير",
+    "flavor": "كونياك، ويسكي، أعشاب",
+    "method": "Stirred",
+    "ingredients": [
+      {
+        "name": "كونياك",
+        "amount": 30,
+        "unit": "ml",
+        "note": ""
+      },
+      {
+        "name": "راي ويسكي",
+        "amount": 30,
+        "unit": "ml",
+        "note": ""
+      },
+      {
+        "name": "فيرموث أحمر حلو",
+        "amount": 30,
+        "unit": "ml",
+        "note": ""
+      },
+      {
+        "name": "ليكيور Bénédictine",
+        "amount": 5,
+        "unit": "ml",
+        "note": ""
+      },
+      {
+        "name": "بيترز Peychaud's",
+        "amount": 2,
+        "unit": "قطرة",
+        "note": ""
+      },
+      {
+        "name": "أنجوستورا",
+        "amount": 2,
+        "unit": "قطرة",
+        "note": ""
+      }
+    ],
+    "tools": [
+      "كأس خلط",
+      "ملعقة بار"
+    ],
+    "garnish": "كرز وقشرة ليمون",
+    "tips": [
+      "مشروب معقد — قس كل مكون بدقة ولا تستبدل البنديكتين."
+    ],
+    "mistakes": [
+      "تقدير المقادير بالعين."
+    ],
+    "substitutes": [
+      "لا بديل مباشر للبنديكتين."
+    ],
+    "history": "ابتُكر في نيو أورلينز في ثلاثينيات القرن العشرين.",
+    "popular": false,
+    "image": "https://images.pexels.com/photos/1283219/pexels-photo-1283219.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "image_note": "صورة توضيحية لمشروب من نفس الفئة — الصورة ليست بالضرورة للمشروب نفسه."
+  },
+  {
+    "id": "aviation",
+    "name_ar": "أفييشن",
+    "name_en": "Aviation",
+    "category": "cocktail",
+    "level": "advanced",
+    "difficulty": 3,
+    "time_min": 6,
+    "glass": "Coupe",
+    "ice": "بدون ثلج",
+    "flavor": "زهري، ليمون، جين",
+    "method": "Shaken",
+    "ingredients": [
+      {
+        "name": "جين",
+        "amount": 60,
+        "unit": "ml",
+        "note": ""
+      },
+      {
+        "name": "ليكيور ماراشينو",
+        "amount": 15,
+        "unit": "ml",
+        "note": ""
+      },
+      {
+        "name": "ليكيور بنفسج Crème de Violette",
+        "amount": 5,
+        "unit": "ml",
+        "note": ""
+      },
+      {
+        "name": "عصير ليمون",
+        "amount": 15,
+        "unit": "ml",
+        "note": ""
+      }
+    ],
+    "tools": [
+      "شيكر",
+      "جيجر"
+    ],
+    "garnish": "كرز ماراشينو",
+    "tips": [
+      "البنفسج يعطي لون السماء — قطرات قليلة تكفي."
+    ],
+    "mistakes": [
+      "بنفسج زائد يجعله صابونياً."
+    ],
+    "substitutes": [
+      "بدون بنفسج ← يصبح White Lady تقريباً."
+    ],
+    "history": "ظهر في كتاب Hugo Ensslin عام 1916.",
+    "popular": false,
+    "image": "https://images.unsplash.com/photo-1541544181051-e46607bc22a4?auto=format&fit=crop&w=900&q=80",
+    "image_note": "صورة توضيحية لمشروب من نفس الفئة — الصورة ليست بالضرورة للمشروب نفسه."
+  },
+  {
+    "id": "last-word",
+    "name_ar": "لاست وورد",
+    "name_en": "Last Word",
+    "category": "cocktail",
+    "level": "advanced",
+    "difficulty": 3,
+    "time_min": 6,
+    "glass": "Coupe",
+    "ice": "بدون ثلج",
+    "flavor": "أعشاب، ليمون، متوازن",
+    "method": "Shaken",
+    "ingredients": [
+      {
+        "name": "جين",
+        "amount": 25,
+        "unit": "ml",
+        "note": ""
+      },
+      {
+        "name": "ليكيور ماراشينو",
+        "amount": 25,
+        "unit": "ml",
+        "note": ""
+      },
+      {
+        "name": "ليكيور Chartreuse الأخضر",
+        "amount": 25,
+        "unit": "ml",
+        "note": ""
+      },
+      {
+        "name": "عصير ليمون أخضر",
+        "amount": 25,
+        "unit": "ml",
+        "note": ""
+      }
+    ],
+    "tools": [
+      "شيكر",
+      "جيجر"
+    ],
+    "garnish": "قشرة ليمون أخضر",
+    "tips": [
+      "نسبة متساوية 1:1:1:1 — دقة القياس هي كل شيء."
+    ],
+    "mistakes": [
+      "استبدال الشارتروز بليكيور أعشاب عادي."
+    ],
+    "substitutes": [
+      "لا بديل مباشر للشارتروز الأخضر."
+    ],
+    "history": "من ديترويت في عشرينيات القرن العشرين، وأُعيد اكتشافه في الألفينات.",
+    "popular": false,
+    "image": "https://images.unsplash.com/photo-1613478223719-2ab802602423?auto=format&fit=crop&w=900&q=80",
+    "image_note": "صورة توضيحية لمشروب من نفس الفئة — الصورة ليست بالضرورة للمشروب نفسه."
+  },
+  {
+    "id": "penicillin",
+    "name_ar": "بينيسيلين",
+    "name_en": "Penicillin",
+    "category": "cocktail",
+    "level": "advanced",
+    "difficulty": 3,
+    "time_min": 7,
+    "glass": "Old Fashioned",
+    "ice": "ثلج مكعب كبير",
+    "flavor": "زنجبيل، عسل، دخان",
+    "method": "Shaken",
+    "ingredients": [
+      {
+        "name": "ويسكي سكوتش ممزوج",
+        "amount": 60,
+        "unit": "ml",
+        "note": ""
+      },
+      {
+        "name": "عصير ليمون",
+        "amount": 25,
+        "unit": "ml",
+        "note": ""
+      },
+      {
+        "name": "شراب عسل-زنجبيل",
+        "amount": 20,
+        "unit": "ml",
+        "note": ""
+      },
+      {
+        "name": "ويسكي سكوتش مدخن (Islay)",
+        "amount": 7,
+        "unit": "ml",
+        "note": "للتغطية"
+      }
+    ],
+    "tools": [
+      "شيكر",
+      "جيجر"
+    ],
+    "garnish": "قطعة زنجبيل مسكرة",
+    "tips": [
+      "الويسكي المدخن يُسكب فوق المشروب فقط — لا تخلطه."
+    ],
+    "mistakes": [
+      "خلط الويسكي المدخن كاملاً."
+    ],
+    "substitutes": [
+      "شراب عسل-زنجبيل ← عسل + زنجبيل طازج."
+    ],
+    "history": "ابتكره سام روس في نيويورك عام 2005.",
+    "popular": true,
+    "image": "https://images.unsplash.com/photo-1551024709-8f23befc6f87?auto=format&fit=crop&w=900&q=80",
+    "image_note": "صورة توضيحية لمشروب من نفس الفئة — الصورة ليست بالضرورة للمشروب نفسه."
+  },
+  {
+    "id": "clover-club",
+    "name_ar": "كلوفر كلوب",
+    "name_en": "Clover Club",
+    "category": "cocktail",
+    "level": "advanced",
+    "difficulty": 3,
+    "time_min": 7,
+    "glass": "Coupe",
+    "ice": "بدون ثلج",
+    "flavor": "توت، رغوي، أنيق",
+    "method": "Shaken",
+    "ingredients": [
+      {
+        "name": "جين",
+        "amount": 60,
+        "unit": "ml",
+        "note": ""
+      },
+      {
+        "name": "عصير ليمون",
+        "amount": 25,
+        "unit": "ml",
+        "note": ""
+      },
+      {
+        "name": "شراب توت أحمر",
+        "amount": 20,
+        "unit": "ml",
+        "note": ""
+      },
+      {
+        "name": "شراب سكر",
+        "amount": 10,
+        "unit": "ml",
+        "note": ""
+      },
+      {
+        "name": "بياض بيضة",
+        "amount": 1,
+        "unit": "قطعة",
+        "note": ""
+      }
+    ],
+    "tools": [
+      "شيكر",
+      "جيجر"
+    ],
+    "garnish": "توت أحمر طازج",
+    "tips": [
+      "رجّ جافاً أولاً ثم بالثلج لرغوة كثيفة وثابتة."
+    ],
+    "mistakes": [
+      "رجّ ضعيف — رغوة سائلة."
+    ],
+    "substitutes": [
+      "بياض البيض ← Aquafaba."
+    ],
+    "history": "من فيلادلفيا أوائل القرن العشرين، سُمّي على نادٍ للرجال.",
+    "popular": false,
+    "image": "https://images.pexels.com/photos/1267320/pexels-photo-1267320.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "image_note": "صورة توضيحية لمشروب من نفس الفئة — الصورة ليست بالضرورة للمشروب نفسه."
+  },
+  {
+    "id": "paper-plane",
+    "name_ar": "بيبر بلين",
+    "name_en": "Paper Plane",
+    "category": "cocktail",
+    "level": "advanced",
+    "difficulty": 3,
+    "time_min": 6,
+    "glass": "Coupe",
+    "ice": "بدون ثلج",
+    "flavor": "بوربون، مرّ، حمضيات",
+    "method": "Shaken",
+    "ingredients": [
+      {
+        "name": "بوربون",
+        "amount": 25,
+        "unit": "ml",
+        "note": ""
+      },
+      {
+        "name": "أبيرول",
+        "amount": 25,
+        "unit": "ml",
+        "note": ""
+      },
+      {
+        "name": "ليكيور Amaro Nonino",
+        "amount": 25,
+        "unit": "ml",
+        "note": ""
+      },
+      {
+        "name": "عصير ليمون",
+        "amount": 25,
+        "unit": "ml",
+        "note": ""
+      }
+    ],
+    "tools": [
+      "شيكر",
+      "جيجر"
+    ],
+    "garnish": "قشرة ليمون",
+    "tips": [
+      "نسبة متساوية — أي خطأ في القياس يظهر فوراً."
+    ],
+    "mistakes": [
+      "استبدال Amaro Nonino بأي أمارو آخر يغير الطعم كثيراً."
+    ],
+    "substitutes": [
+      "Amaro Nonino ← Amaro Montenegro (تقريبي)."
+    ],
+    "history": "ابتكره سام روس عام 2007.",
+    "popular": false,
+    "image": "https://images.unsplash.com/photo-1544148103-0773bf10d330?auto=format&fit=crop&w=900&q=80",
+    "image_note": "صورة توضيحية لمشروب من نفس الفئة — الصورة ليست بالضرورة للمشروب نفسه."
+  },
+  {
+    "id": "ramos-gin-fizz",
+    "name_ar": "راموس جين فيز",
+    "name_en": "Ramos Gin Fizz",
+    "category": "cocktail",
+    "level": "advanced",
+    "difficulty": 3,
+    "time_min": 15,
+    "glass": "Highball",
+    "ice": "بدون ثلج",
+    "flavor": "كريمي، زهر برتقال، فوار",
+    "method": "Shaken",
+    "ingredients": [
+      {
+        "name": "جين",
+        "amount": 60,
+        "unit": "ml",
+        "note": ""
+      },
+      {
+        "name": "عصير ليمون",
+        "amount": 15,
+        "unit": "ml",
+        "note": ""
+      },
+      {
+        "name": "عصير ليمون أخضر",
+        "amount": 15,
+        "unit": "ml",
+        "note": ""
+      },
+      {
+        "name": "شراب سكر",
+        "amount": 30,
+        "unit": "ml",
+        "note": ""
+      },
+      {
+        "name": "كريمة ثقيلة",
+        "amount": 30,
+        "unit": "ml",
+        "note": ""
+      },
+      {
+        "name": "بياض بيضة",
+        "amount": 1,
+        "unit": "قطعة",
+        "note": ""
+      },
+      {
+        "name": "ماء زهر برتقال",
+        "amount": 3,
+        "unit": "قطرة",
+        "note": ""
+      },
+      {
+        "name": "ماء صودا",
+        "amount": 60,
+        "unit": "ml",
+        "note": ""
+      }
+    ],
+    "tools": [
+      "شيكر",
+      "جيجر"
+    ],
+    "garnish": "لا تزيين — رغوة عالية",
+    "tips": [
+      "الرجّ الطويل (دقائق) هو سر الرغوة العالية الشهيرة — لا تستعجل."
+    ],
+    "mistakes": [
+      "رجّ قصير — لا رغوة."
+    ],
+    "substitutes": [
+      "كريمة ← حليب كامل (أخف)."
+    ],
+    "history": "ابتكره هنري راموس في نيو أورلينز عام 1888، واشتهر بالرجّ الطويل.",
+    "popular": false,
+    "image": "https://images.unsplash.com/photo-1590874103328-eac38a683ce7?auto=format&fit=crop&w=900&q=80",
+    "image_note": "صورة توضيحية لمشروب من نفس الفئة — الصورة ليست بالضرورة للمشروب نفسه."
+  },
+  {
+    "id": "botanical-fizz",
+    "name_ar": "بوتانيكال فيز",
+    "name_en": "Botanical Garden Fizz",
+    "category": "mocktail",
+    "level": "advanced",
+    "difficulty": 3,
+    "time_min": 10,
+    "glass": "Highball",
+    "ice": "ثلج مكعبات",
+    "flavor": "أعشاب، زهور، معقد",
+    "method": "Built",
+    "ingredients": [
+      {
+        "name": "شاي بابونج مبرد",
+        "amount": 90,
+        "unit": "ml",
+        "note": ""
+      },
+      {
+        "name": "شراب إكليل الجبل",
+        "amount": 15,
+        "unit": "ml",
+        "note": ""
+      },
+      {
+        "name": "عصير ليمون",
+        "amount": 15,
+        "unit": "ml",
+        "note": ""
+      },
+      {
+        "name": "ماء تونيك",
+        "amount": 60,
+        "unit": "ml",
+        "note": ""
+      },
+      {
+        "name": "خيار",
+        "amount": 30,
+        "unit": "g",
+        "note": ""
+      }
+    ],
+    "tools": [
+      "كأس Highball",
+      "ملعقة بار"
+    ],
+    "garnish": "غصن إكليل الجبل وزهرة صالحة للأكل",
+    "tips": [
+      "انقع إكليل الجبل في الشراب 24 ساعة لنكهة أعمق."
+    ],
+    "mistakes": [
+      "أعشاب قديمة تفقد نكهتها."
+    ],
+    "substitutes": [
+      "بابونج ← شاي أخضر ياسمين."
+    ],
+    "history": "",
+    "popular": false,
+    "image": "https://images.pexels.com/photos/1337825/pexels-photo-1337825.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "image_note": "صورة توضيحية لمشروب من نفس الفئة — الصورة ليست بالضرورة للمشروب نفسه."
+  },
+  {
+    "id": "clarified-citrus",
+    "name_ar": "كلاريفايد سيترس",
+    "name_en": "Clarified Citrus Cooler",
+    "category": "mocktail",
+    "level": "advanced",
+    "difficulty": 3,
+    "time_min": 20,
+    "glass": "Old Fashioned",
+    "ice": "ثلج مكعب كبير",
+    "flavor": "حمضيات صافية، ناعم",
+    "method": "Stirred",
+    "ingredients": [
+      {
+        "name": "عصير ليمون مصفى بالحليب",
+        "amount": 90,
+        "unit": "ml",
+        "note": ""
+      },
+      {
+        "name": "شراب عسل",
+        "amount": 15,
+        "unit": "ml",
+        "note": ""
+      },
+      {
+        "name": "ماء فوار",
+        "amount": 30,
+        "unit": "ml",
+        "note": ""
+      }
+    ],
+    "tools": [
+      "مصفاة قماش/قهوة",
+      "كأس Old Fashioned"
+    ],
+    "garnish": "قشرة ليمون صافية",
+    "tips": [
+      "التصفية بالحليب تزيل العكارة — اترك الخليط يصفى ببطء دون عصر."
+    ],
+    "mistakes": [
+      "عصر القماش يعيد العكارة."
+    ],
+    "substitutes": [
+      "تصفية عادية ← عصير ليمون مصفى بمصفاة ناعمة."
+    ],
+    "history": "",
+    "popular": false,
+    "image": "https://images.unsplash.com/photo-1544148103-0773bf10d330?auto=format&fit=crop&w=900&q=80",
+    "image_note": "صورة توضيحية لمشروب من نفس الفئة — الصورة ليست بالضرورة للمشروب نفسه."
+  },
+  {
+    "id": "layered-tropical",
+    "name_ar": "لايرد تروبيكال",
+    "name_en": "Layered Tropical Sunset",
+    "category": "mocktail",
+    "level": "advanced",
+    "difficulty": 3,
+    "time_min": 10,
+    "glass": "Highball",
+    "ice": "ثلج مكعبات",
+    "flavor": "طبقات، استوائي",
+    "method": "Layered",
+    "ingredients": [
+      {
+        "name": "عصير مانجو",
+        "amount": 60,
+        "unit": "ml",
+        "note": ""
+      },
+      {
+        "name": "عصير أناناس",
+        "amount": 60,
+        "unit": "ml",
+        "note": ""
+      },
+      {
+        "name": "عصير توت بري",
+        "amount": 30,
+        "unit": "ml",
+        "note": ""
+      },
+      {
+        "name": "غرينادين",
+        "amount": 10,
+        "unit": "ml",
+        "note": ""
+      },
+      {
+        "name": "ثلج مجروش",
+        "amount": 100,
+        "unit": "g",
+        "note": ""
+      }
+    ],
+    "tools": [
+      "كأس Highball",
+      "ملعقة بار (ظهرها)"
+    ],
+    "garnish": "شريحة أناناس",
+    "tips": [
+      "صبّ كل طبقة ببطء على ظهر الملعقة — الكثافة الأعلى في الأسفل."
+    ],
+    "mistakes": [
+      "الصب السريع يخلط الطبقات."
+    ],
+    "substitutes": [
+      "مانجو ← خوخ."
+    ],
+    "history": "",
+    "popular": true,
+    "image": "https://images.pexels.com/photos/1267320/pexels-photo-1267320.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "image_note": "صورة توضيحية لمشروب من نفس الفئة — الصورة ليست بالضرورة للمشروب نفسه."
+  },
+  {
+    "id": "strawberry-shrub",
+    "name_ar": "ستروبيري شراب",
+    "name_en": "Strawberry Balsamic Shrub",
+    "category": "mocktail",
+    "level": "advanced",
+    "difficulty": 3,
+    "time_min": 15,
+    "glass": "Highball",
+    "ice": "ثلج مكعبات",
+    "flavor": "فراولة، خل، حلو-حامض",
+    "method": "Built",
+    "ingredients": [
+      {
+        "name": "شراب فراولة (Shrub)",
+        "amount": 30,
+        "unit": "ml",
+        "note": "فراولة+سكر+خل تفاح"
+      },
+      {
+        "name": "ماء صودا",
+        "amount": 120,
+        "unit": "ml",
+        "note": ""
+      },
+      {
+        "name": "عصير ليمون",
+        "amount": 10,
+        "unit": "ml",
+        "note": ""
+      },
+      {
+        "name": "أوراق ريحان",
+        "amount": 4,
+        "unit": "ورقة",
+        "note": ""
+      }
+    ],
+    "tools": [
+      "كأس Highball",
+      "ملعقة بار"
+    ],
+    "garnish": "حبة فراولة وريحان",
+    "tips": [
+      "الـ Shrub يُحضّر قبل 24 ساعة: فراولة + سكر + خل تفاح."
+    ],
+    "mistakes": [
+      "خل زائد يطغى."
+    ],
+    "substitutes": [
+      "خل تفاح ← خل بلسميك خفيف."
+    ],
+    "history": "",
+    "popular": false,
+    "image": "https://images.pexels.com/photos/1267320/pexels-photo-1267320.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "image_note": "صورة توضيحية لمشروب من نفس الفئة — الصورة ليست بالضرورة للمشروب نفسه."
+  },
+  {
+    "id": "herbal-fizz",
+    "name_ar": "هيربال فيز",
+    "name_en": "Herbal Garden Fizz",
+    "category": "mocktail",
+    "level": "advanced",
+    "difficulty": 3,
+    "time_min": 8,
+    "glass": "Highball",
+    "ice": "ثلج مكعبات",
+    "flavor": "أعشاب، ليمون، فوار",
+    "method": "Muddled",
+    "ingredients": [
+      {
+        "name": "أوراق ريحان",
+        "amount": 8,
+        "unit": "ورقة",
+        "note": ""
+      },
+      {
+        "name": "أوراق نعناع",
+        "amount": 6,
+        "unit": "ورقة",
+        "note": ""
+      },
+      {
+        "name": "عصير ليمون",
+        "amount": 20,
+        "unit": "ml",
+        "note": ""
+      },
+      {
+        "name": "شراب سكر",
+        "amount": 15,
+        "unit": "ml",
+        "note": ""
+      },
+      {
+        "name": "ماء صودا",
+        "amount": 120,
+        "unit": "ml",
+        "note": ""
+      }
+    ],
+    "tools": [
+      "كأس Highball",
+      "مدق"
+    ],
+    "garnish": "غصن ريحان",
+    "tips": [
+      "اضغط الأعشاب بلطف فقط لإطلاق الزيوت."
+    ],
+    "mistakes": [
+      "سحق الأعشاب."
+    ],
+    "substitutes": [
+      "ريحان ← إكليل الجبل."
+    ],
+    "history": "",
+    "popular": false,
+    "image": "https://images.unsplash.com/photo-1541544181051-e46607bc22a4?auto=format&fit=crop&w=900&q=80",
+    "image_note": "صورة توضيحية لمشروب من نفس الفئة — الصورة ليست بالضرورة للمشروب نفسه."
+  },
+  {
+    "id": "cold-brew-tonic",
+    "name_ar": "كولد برو تونيك",
+    "name_en": "Cold Brew Tonic Mocktail",
+    "category": "mocktail",
+    "level": "advanced",
+    "difficulty": 3,
+    "time_min": 8,
+    "glass": "Highball",
+    "ice": "ثلج مكعبات كبيرة",
+    "flavor": "قهوة، تونيك، مرّ",
+    "method": "Built",
+    "ingredients": [
+      {
+        "name": "قهوة باردة Cold Brew",
+        "amount": 90,
+        "unit": "ml",
+        "note": ""
+      },
+      {
+        "name": "ماء تونيك",
+        "amount": 90,
+        "unit": "ml",
+        "note": ""
+      },
+      {
+        "name": "شراب سكر",
+        "amount": 10,
+        "unit": "ml",
+        "note": ""
+      },
+      {
+        "name": "قشرة برتقال",
+        "amount": 1,
+        "unit": "قطعة",
+        "note": ""
+      }
+    ],
+    "tools": [
+      "كأس Highball",
+      "ملعقة بار"
+    ],
+    "garnish": "قشرة برتقال",
+    "tips": [
+      "صبّ التونيك ببطء للحفاظ على الفقاعات والطبقات."
+    ],
+    "mistakes": [
+      "قهوة ساخنة."
+    ],
+    "substitutes": [
+      "Cold Brew ← إسبريسو مبرد."
+    ],
+    "history": "",
+    "popular": true,
+    "image": "https://images.unsplash.com/photo-1541544181051-e46607bc22a4?auto=format&fit=crop&w=900&q=80",
+    "image_note": "صورة توضيحية لمشروب من نفس الفئة — الصورة ليست بالضرورة للمشروب نفسه."
+  },
+  {
+    "id": "smoked-apple",
+    "name_ar": "سموكد آبل",
+    "name_en": "Smoked Apple & Sage Mocktail",
+    "category": "mocktail",
+    "level": "advanced",
+    "difficulty": 3,
+    "time_min": 12,
+    "glass": "Old Fashioned",
+    "ice": "ثلج مكعب كبير",
+    "flavor": "تفاح مدخن، مريمية",
+    "method": "Stirred",
+    "ingredients": [
+      {
+        "name": "عصير تفاح",
+        "amount": 90,
+        "unit": "ml",
+        "note": ""
+      },
+      {
+        "name": "شراب مريمية",
+        "amount": 15,
+        "unit": "ml",
+        "note": ""
+      },
+      {
+        "name": "عصير ليمون",
+        "amount": 10,
+        "unit": "ml",
+        "note": ""
+      },
+      {
+        "name": "دخان خشب التفاح",
+        "amount": 1,
+        "unit": "نفخة",
+        "note": "بغطاء تدخين"
+      }
+    ],
+    "tools": [
+      "كأس Old Fashioned",
+      "غطاء تدخين/Cloche"
+    ],
+    "garnish": "ورقة مريمية محمصة",
+    "tips": [
+      "الدخان يُضاف في النهاية تحت الغطاء 30 ثانية فقط."
+    ],
+    "mistakes": [
+      "تدخين طويل يجعله مراً."
+    ],
+    "substitutes": [
+      "بدون مدخن ← رشة قرفة مدخنة."
+    ],
+    "history": "",
+    "popular": false,
+    "image": "https://images.unsplash.com/photo-1551024709-8f23befc6f87?auto=format&fit=crop&w=900&q=80",
+    "image_note": "صورة توضيحية لمشروب من نفس الفئة — الصورة ليست بالضرورة للمشروب نفسه."
+  },
+  {
+    "id": "infused-pineapple",
+    "name_ar": "إنفيوزد باينابل",
+    "name_en": "Infused Pineapple & Chili Cooler",
+    "category": "mocktail",
+    "level": "advanced",
+    "difficulty": 3,
+    "time_min": 10,
+    "glass": "Highball",
+    "ice": "ثلج مكعبات",
+    "flavor": "أناناس، فلفل حار خفيف",
+    "method": "Built",
+    "ingredients": [
+      {
+        "name": "عصير أناناس منقوع بالفلفل الحار",
+        "amount": 90,
+        "unit": "ml",
+        "note": ""
+      },
+      {
+        "name": "عصير ليمون أخضر",
+        "amount": 15,
+        "unit": "ml",
+        "note": ""
+      },
+      {
+        "name": "شراب سكر",
+        "amount": 10,
+        "unit": "ml",
+        "note": ""
+      },
+      {
+        "name": "ماء صودا",
+        "amount": 60,
+        "unit": "ml",
+        "note": ""
+      }
+    ],
+    "tools": [
+      "كأس Highball",
+      "ملعقة بار"
+    ],
+    "garnish": "شريحة فلفل حار (بدون بذور)",
+    "tips": [
+      "انقع الفلفل 30 دقيقة فقط ثم أزله — الحرارة تزداد مع الوقت."
+    ],
+    "mistakes": [
+      "ترك الفلفل ساعات."
+    ],
+    "substitutes": [
+      "فلفل حار ← زنجبيل."
+    ],
+    "history": "",
+    "popular": false,
+    "image": "https://images.pexels.com/photos/96974/pexels-photo-96974.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "image_note": "صورة توضيحية لمشروب من نفس الفئة — الصورة ليست بالضرورة للمشروب نفسه."
+  },
+  {
+    "id": "orange-carrot",
+    "name_ar": "برتقال وجزر",
+    "name_en": "Orange Carrot Juice",
+    "category": "juice",
+    "level": "beginner",
+    "difficulty": 1,
+    "time_min": 6,
+    "glass": "Highball",
+    "ice": "ثلج مكعبات",
+    "flavor": "برتقال، جزر، منعش",
+    "method": "Blended",
+    "ingredients": [
+      {
+        "name": "برتقال",
+        "amount": 2,
+        "unit": "حبة",
+        "note": ""
+      },
+      {
+        "name": "جزر",
+        "amount": 2,
+        "unit": "حبة",
+        "note": ""
+      },
+      {
+        "name": "زنجبيل طازج",
+        "amount": 5,
+        "unit": "g",
+        "note": ""
+      },
+      {
+        "name": "عصير ليمون",
+        "amount": 10,
+        "unit": "ml",
+        "note": ""
+      }
+    ],
+    "tools": [
+      "خلاط/عصارة",
+      "مصفاة"
+    ],
+    "garnish": "شريحة برتقال",
+    "tips": [
+      "اشرب فوراً للحفاظ على الفيتامينات."
+    ],
+    "mistakes": [
+      "ترك العصير ساعات."
+    ],
+    "substitutes": [
+      "جزر ← تفاح."
+    ],
+    "history": "",
+    "popular": false,
+    "image": "https://images.unsplash.com/photo-1556855810-ac404aa91e85?auto=format&fit=crop&w=900&q=80",
+    "image_note": "صورة توضيحية لمشروب من نفس الفئة — الصورة ليست بالضرورة للمشروب نفسه."
+  },
+  {
+    "id": "green-detox",
+    "name_ar": "غرين ديتوكس",
+    "name_en": "Green Detox Smoothie",
+    "category": "smoothie",
+    "level": "beginner",
+    "difficulty": 1,
+    "time_min": 6,
+    "glass": "Highball",
+    "ice": "ثلج مجروش",
+    "flavor": "سبانخ، تفاح، ليمون",
+    "method": "Blended",
+    "ingredients": [
+      {
+        "name": "سبانخ طازجة",
+        "amount": 30,
+        "unit": "g",
+        "note": ""
+      },
+      {
+        "name": "تفاح أخضر",
+        "amount": 1,
+        "unit": "حبة",
+        "note": ""
+      },
+      {
+        "name": "موز",
+        "amount": 1,
+        "unit": "حبة",
+        "note": ""
+      },
+      {
+        "name": "عصير ليمون",
+        "amount": 15,
+        "unit": "ml",
+        "note": ""
+      },
+      {
+        "name": "ماء بارد",
+        "amount": 120,
+        "unit": "ml",
+        "note": ""
+      }
+    ],
+    "tools": [
+      "خلاط"
+    ],
+    "garnish": "شريحة تفاح",
+    "tips": [
+      "اخلط الخضار أولاً ثم أضف الفواكه."
+    ],
+    "mistakes": [
+      "موز غير ناضج."
+    ],
+    "substitutes": [
+      "سبانخ ← كالي."
+    ],
+    "history": "",
+    "popular": true,
+    "image": "https://images.unsplash.com/photo-1541544181051-e46607bc22a4?auto=format&fit=crop&w=900&q=80",
+    "image_note": "صورة توضيحية لمشروب من نفس الفئة — الصورة ليست بالضرورة للمشروب نفسه."
+  },
+  {
+    "id": "berry-smoothie",
+    "name_ar": "بيري سموذي",
+    "name_en": "Berry Smoothie",
+    "category": "smoothie",
+    "level": "beginner",
+    "difficulty": 1,
+    "time_min": 6,
+    "glass": "Highball",
+    "ice": "ثلج مجروش",
+    "flavor": "توت، موز، كريمي",
+    "method": "Blended",
+    "ingredients": [
+      {
+        "name": "توت مشكل",
+        "amount": 100,
+        "unit": "g",
+        "note": ""
+      },
+      {
+        "name": "موز",
+        "amount": 1,
+        "unit": "حبة",
+        "note": ""
+      },
+      {
+        "name": "زبادي",
+        "amount": 100,
+        "unit": "g",
+        "note": ""
+      },
+      {
+        "name": "حليب",
+        "amount": 80,
+        "unit": "ml",
+        "note": ""
+      },
+      {
+        "name": "عسل",
+        "amount": 10,
+        "unit": "ml",
+        "note": ""
+      }
+    ],
+    "tools": [
+      "خلاط"
+    ],
+    "garnish": "حبات توت",
+    "tips": [
+      "فاكهة مجمدة تعطي قواماً أسمك دون ثلج زائد."
+    ],
+    "mistakes": [
+      "حليب زائد يجعله سائلاً."
+    ],
+    "substitutes": [
+      "زبادي ← حليب نباتي."
+    ],
+    "history": "",
+    "popular": true,
+    "image": "https://images.unsplash.com/photo-1556855810-ac404aa91e85?auto=format&fit=crop&w=900&q=80",
+    "image_note": "صورة توضيحية لمشروب من نفس الفئة — الصورة ليست بالضرورة للمشروب نفسه."
+  },
+  {
+    "id": "mango-lassi",
+    "name_ar": "مانجو لاسي",
+    "name_en": "Mango Lassi",
+    "category": "smoothie",
+    "level": "intermediate",
+    "difficulty": 2,
+    "time_min": 6,
+    "glass": "Highball",
+    "ice": "ثلج مجروش",
+    "flavor": "مانجو، زبادي، هيل",
+    "method": "Blended",
+    "ingredients": [
+      {
+        "name": "مانجو ناضجة",
+        "amount": 150,
+        "unit": "g",
+        "note": ""
+      },
+      {
+        "name": "زبادي",
+        "amount": 120,
+        "unit": "g",
+        "note": ""
+      },
+      {
+        "name": "حليب",
+        "amount": 60,
+        "unit": "ml",
+        "note": ""
+      },
+      {
+        "name": "هيل مطحون",
+        "amount": 1,
+        "unit": "رشة",
+        "note": ""
+      },
+      {
+        "name": "عسل",
+        "amount": 10,
+        "unit": "ml",
+        "note": ""
+      }
+    ],
+    "tools": [
+      "خلاط"
+    ],
+    "garnish": "رشة هيل",
+    "tips": [
+      "مانجو ناضجة جداً هي سر الحلاوة."
+    ],
+    "mistakes": [
+      "مانجو غير ناضجة."
+    ],
+    "substitutes": [
+      "هيل ← فانيليا."
+    ],
+    "history": "مشروب هندي تقليدي من البنجاب.",
+    "popular": false,
+    "image": "https://images.pexels.com/photos/2912108/pexels-photo-2912108.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "image_note": "صورة توضيحية لمشروب من نفس الفئة — الصورة ليست بالضرورة للمشروب نفسه."
+  }
+]

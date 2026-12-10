@@ -1,0 +1,16 @@
+@media (max-width:900px){
+ .g4{grid-template-columns:repeat(2,1fr)}
+ .g3{grid-template-columns:repeat(2,1fr)}
+ .nav{display:none}
+ .bottomnav{display:flex}
+ .hero h1{font-size:1.5rem}
+ .wrap{padding-bottom:110px}
+}
+@media (max-width:560px){
+ .g4,.g3,.g2{grid-template-columns:1fr}
+ .kv{grid-template-columns:repeat(2,1fr)}
+ .hero{padding:20px}
+ .detail-img{height:220px}
+ .topbar-in{padding:10px 12px}
+ .logo{font-size:1rem}
+}
