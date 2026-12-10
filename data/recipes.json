@@ -1,7 +1,7 @@
 [
   {
     "id": "mojito",
-    "name_ar": "موهيتو",
+    "name_ar": "Mojito",
     "name_en": "Mojito",
     "category": "cocktail",
     "level": "beginner",
@@ -13,39 +13,39 @@
     "method": "Muddled",
     "ingredients": [
       {
-        "name": "روم أبيض",
+        "name": "White rum",
         "amount": 50,
         "unit": "ml",
         "note": ""
       },
       {
-        "name": "عصير ليمون أخضر طازج",
+        "name": "Fresh lime juice",
         "amount": 30,
         "unit": "ml",
         "note": ""
       },
       {
-        "name": "شراب سكر",
+        "name": "Sugar syrup",
         "amount": 20,
         "unit": "ml",
         "note": "1:1"
       },
       {
-        "name": "أوراق نعناع طازجة",
+        "name": "Fresh mint leaves",
         "amount": 10,
-        "unit": "ورقة",
+        "unit": "leaves",
         "note": ""
       },
       {
-        "name": "ماء صودا",
+        "name": "Soda water",
         "amount": 60,
         "unit": "ml",
         "note": "للتكملة"
       },
       {
-        "name": "ليمون أخضر مقطع",
+        "name": "Lime, cut into wedges",
         "amount": 4,
-        "unit": "قطعة",
+        "unit": "pc",
         "note": ""
       }
     ],
@@ -55,7 +55,7 @@
       "ملعقة بار",
       "جيجر Jigger"
     ],
-    "garnish": "غصن نعناع وشريحة ليمون أخضر",
+    "garnish": "Mint sprig and lime slice",
     "tips": [
       "اضغط النعناع بلطف ولا تسحقه حتى لا يصبح مراً.",
       "استخدم ليموناً طازجاً فقط، العصير المعلب يفسد التوازن.",
@@ -72,12 +72,12 @@
     ],
     "history": "مشروب كوبي كلاسيكي، تعود جذوره إلى هافانا في القرن السادس عشر، وانتشر عالمياً كرمز للانتعاش الصيفي.",
     "popular": true,
-    "image": "https://images.unsplash.com/photo-1514362545857-3bc16c4c7d1b?auto=format&fit=crop&w=900&q=80",
-    "image_note": "صورة توضيحية لمشروب من نفس الفئة — الصورة ليست بالضرورة للمشروب نفسه."
+    "image": "https://www.thecocktaildb.com/images/media/drink/metwgh1606770327.jpg",
+    "image_note": "Real photo of this exact drink — TheCocktailDB."
   },
   {
     "id": "margarita",
-    "name_ar": "مارغاريتا",
+    "name_ar": "Margarita",
     "name_en": "Margarita",
     "category": "cocktail",
     "level": "beginner",
@@ -89,31 +89,31 @@
     "method": "Shaken",
     "ingredients": [
       {
-        "name": "تيكيلا بلانكو",
+        "name": "Tequila Blanco",
         "amount": 50,
         "unit": "ml",
         "note": "100% أغاف"
       },
       {
-        "name": "ليكيور برتقال Triple Sec",
+        "name": "Triple Sec",
         "amount": 20,
         "unit": "ml",
         "note": ""
       },
       {
-        "name": "عصير ليمون أخضر طازج",
+        "name": "Fresh lime juice",
         "amount": 30,
         "unit": "ml",
         "note": ""
       },
       {
-        "name": "شراب أغاف (اختياري)",
+        "name": "Agave syrup (optional)",
         "amount": 5,
         "unit": "ml",
         "note": ""
       },
       {
-        "name": "ملح خشن",
+        "name": "Coarse salt",
         "amount": 2,
         "unit": "g",
         "note": "لحافة الكأس"
@@ -125,7 +125,7 @@
       "مصفاة Hawthorne",
       "كأس مارغاريتا"
     ],
-    "garnish": "حافة ملح وشريحة ليمون أخضر",
+    "garnish": "Salt rim and lime slice",
     "tips": [
       "برّد الكأس قبل التقديم.",
       "موازنة الملح مع الحموضة أساسية — لا تكثر الملح.",
@@ -141,12 +141,12 @@
     ],
     "history": "من أشهر كوكتيلات التيكيلا، ظهرت في المكسيك/الولايات المتحدة في ثلاثينيات وأربعينيات القرن العشرين، وأصلها الدقيق متنازع عليه.",
     "popular": true,
-    "image": "https://images.pexels.com/photos/2912108/pexels-photo-2912108.jpeg?auto=compress&cs=tinysrgb&w=900",
-    "image_note": "صورة توضيحية لمشروب من نفس الفئة — الصورة ليست بالضرورة للمشروب نفسه."
+    "image": "https://www.thecocktaildb.com/images/media/drink/5noda61589575158.jpg",
+    "image_note": "Real photo of this exact drink — TheCocktailDB."
   },
   {
     "id": "daiquiri",
-    "name_ar": "دايكيري",
+    "name_ar": "Daiquiri",
     "name_en": "Daiquiri",
     "category": "cocktail",
     "level": "beginner",
@@ -158,19 +158,19 @@
     "method": "Shaken",
     "ingredients": [
       {
-        "name": "روم أبيض",
+        "name": "White rum",
         "amount": 60,
         "unit": "ml",
         "note": ""
       },
       {
-        "name": "عصير ليمون أخضر طازج",
+        "name": "Fresh lime juice",
         "amount": 25,
         "unit": "ml",
         "note": ""
       },
       {
-        "name": "شراب سكر",
+        "name": "Sugar syrup",
         "amount": 15,
         "unit": "ml",
         "note": "1:1"
@@ -182,7 +182,7 @@
       "مصفاة Hawthorne",
       "كأس Coupe مبرد"
     ],
-    "garnish": "قشرة ليمون أخضر معصورة فوق المشروب",
+    "garnish": "Lime peel, expressed over the drink",
     "tips": [
       "النسبة الكلاسيكية 2:1:0.5 تقريباً (روم:ليمون:سكر) — ابدأ بها ثم عدّل.",
       "قدّم فوراً بعد الرج."
@@ -196,12 +196,12 @@
     ],
     "history": "سُمّي على شاطئ دايكيري في كوبا، وابتُكر أوائل القرن العشرين، وكان من مشروبات إرنست همنغواي المفضلة.",
     "popular": true,
-    "image": "https://images.pexels.com/photos/1123260/pexels-photo-1123260.jpeg?auto=compress&cs=tinysrgb&w=900",
-    "image_note": "صورة توضيحية لمشروب من نفس الفئة — الصورة ليست بالضرورة للمشروب نفسه."
+    "image": "https://www.thecocktaildb.com/images/media/drink/mrz9091589574515.jpg",
+    "image_note": "Real photo of this exact drink — TheCocktailDB."
   },
   {
     "id": "whiskey-sour",
-    "name_ar": "ويسكي ساور",
+    "name_ar": "Whiskey Sour",
     "name_en": "Whiskey Sour",
     "category": "cocktail",
     "level": "beginner",
@@ -213,33 +213,33 @@
     "method": "Shaken",
     "ingredients": [
       {
-        "name": "بوربون ويسكي",
+        "name": "Bourbon whiskey",
         "amount": 60,
         "unit": "ml",
         "note": ""
       },
       {
-        "name": "عصير ليمون طازج",
+        "name": "Fresh lemon juice",
         "amount": 30,
         "unit": "ml",
         "note": ""
       },
       {
-        "name": "شراب سكر",
+        "name": "Sugar syrup",
         "amount": 20,
         "unit": "ml",
         "note": ""
       },
       {
-        "name": "بياض بيضة (اختياري)",
+        "name": "Egg white (optional)",
         "amount": 1,
-        "unit": "قطعة",
+        "unit": "pc",
         "note": "لرغوة"
       },
       {
-        "name": "أنجوستورا بيترز",
+        "name": "Angostura Bitters",
         "amount": 2,
-        "unit": "قطرة",
+        "unit": "dashes",
         "note": "للتزيين"
       }
     ],
@@ -249,7 +249,7 @@
       "مصفاة",
       "كأس Old Fashioned"
     ],
-    "garnish": "شريحة ليمون أو كرز ماراشينو + قطرات بيترز على الرغوة",
+    "garnish": "Lemon slice or maraschino cherry + bitters drops on the foam",
     "tips": [
       "رجّ جافاً أولاً بدون ثلج إذا استخدمت بياض البيض، ثم رجّ بالثلج.",
       "استخدم مكعب ثلج كبير يذوب ببطء."
@@ -264,12 +264,12 @@
     ],
     "history": "من كوكتيلات الويسكي الكلاسيكية في القرن التاسع عشر، ويُذكر في كتب البار الأولى.",
     "popular": false,
-    "image": "https://images.pexels.com/photos/1123260/pexels-photo-1123260.jpeg?auto=compress&cs=tinysrgb&w=900",
-    "image_note": "صورة توضيحية لمشروب من نفس الفئة — الصورة ليست بالضرورة للمشروب نفسه."
+    "image": "https://www.thecocktaildb.com/images/media/drink/hbkfsh1589574990.jpg",
+    "image_note": "Real photo of this exact drink — TheCocktailDB."
   },
   {
     "id": "gin-tonic",
-    "name_ar": "جين وتونيك",
+    "name_ar": "Gin & Tonic",
     "name_en": "Gin & Tonic",
     "category": "cocktail",
     "level": "beginner",
@@ -281,21 +281,21 @@
     "method": "Built",
     "ingredients": [
       {
-        "name": "جين لندن دراي",
+        "name": "London Dry Gin",
         "amount": 50,
         "unit": "ml",
         "note": ""
       },
       {
-        "name": "ماء تونيك",
+        "name": "Tonic water",
         "amount": 150,
         "unit": "ml",
         "note": "مبرد"
       },
       {
-        "name": "ليمون أخضر",
+        "name": "Lime",
         "amount": 1,
-        "unit": "شريحة",
+        "unit": "slice",
         "note": ""
       }
     ],
@@ -304,7 +304,7 @@
       "جيجر",
       "ملعقة بار"
     ],
-    "garnish": "شريحة ليمون أخضر أو خيار",
+    "garnish": "Lime slice or cucumber",
     "tips": [
       "التونيك البارد والمكعبات الكبيرة يحافظان على الفقاعات.",
       "صبّ التونيك ببطء على جانب الكأس."
@@ -319,12 +319,12 @@
     ],
     "history": "نشأ في الهند البريطانية في القرن التاسع عشر، حيث كان التونيك (الكينين) يُستخدم ضد الملاريا ويُخلط بالجين.",
     "popular": true,
-    "image": "https://images.unsplash.com/photo-1541544181051-e46607bc22a4?auto=format&fit=crop&w=900&q=80",
-    "image_note": "صورة توضيحية لمشروب من نفس الفئة — الصورة ليست بالضرورة للمشروب نفسه."
+    "image": "https://www.thecocktaildb.com/images/media/drink/k0508k1668422436.jpg",
+    "image_note": "Real photo of this exact drink — TheCocktailDB."
   },
   {
     "id": "cuba-libre",
-    "name_ar": "كوبا ليبره",
+    "name_ar": "Cuba Libre",
     "name_en": "Cuba Libre",
     "category": "cocktail",
     "level": "beginner",
@@ -336,19 +336,19 @@
     "method": "Built",
     "ingredients": [
       {
-        "name": "روم أبيض",
+        "name": "White rum",
         "amount": 50,
         "unit": "ml",
         "note": ""
       },
       {
-        "name": "كولا",
+        "name": "Cola",
         "amount": 120,
         "unit": "ml",
         "note": "مبردة"
       },
       {
-        "name": "عصير ليمون أخضر",
+        "name": "Lime juice",
         "amount": 10,
         "unit": "ml",
         "note": ""
@@ -359,7 +359,7 @@
       "جيجر",
       "ملعقة بار"
     ],
-    "garnish": "شريحة ليمون أخضر",
+    "garnish": "Lime slice",
     "tips": [
       "اعصر الليمون ثم ضع القطعة داخل الكأس.",
       "كولا باردة جداً تحافظ على الفقاعات."
@@ -373,12 +373,12 @@
     ],
     "history": "ظهر في كوبا بعد حرب الاستقلال (حوالي 1900) مع وصول الكولا الأمريكية، واسمُه يعني «كوبا حرة».",
     "popular": false,
-    "image": "https://images.unsplash.com/photo-1572116469696-31de0f17cc34?auto=format&fit=crop&w=900&q=80",
-    "image_note": "صورة توضيحية لمشروب من نفس الفئة — الصورة ليست بالضرورة للمشروب نفسه."
+    "image": "https://www.thecocktaildb.com/images/media/drink/wmkbfj1606853905.jpg",
+    "image_note": "Real photo of this exact drink — TheCocktailDB."
   },
   {
     "id": "tequila-sunrise",
-    "name_ar": "تيكيلا صن رايز",
+    "name_ar": "Tequila Sunrise",
     "name_en": "Tequila Sunrise",
     "category": "cocktail",
     "level": "beginner",
@@ -390,19 +390,19 @@
     "method": "Built",
     "ingredients": [
       {
-        "name": "تيكيلا بلانكو",
+        "name": "Tequila Blanco",
         "amount": 45,
         "unit": "ml",
         "note": ""
       },
       {
-        "name": "عصير برتقال طازج",
+        "name": "Fresh orange juice",
         "amount": 90,
         "unit": "ml",
         "note": ""
       },
       {
-        "name": "غرينادين",
+        "name": "Grenadine",
         "amount": 15,
         "unit": "ml",
         "note": ""
@@ -413,7 +413,7 @@
       "جيجر",
       "ملعقة بار"
     ],
-    "garnish": "شريحة برتقال وكرز",
+    "garnish": "Orange slice and cherry",
     "tips": [
       "صبّ الغرينادين ببطء على الجانب ليستقر في القاع ويعطي تدرج الشروق.",
       "لا تحرك بعد إضافة الغرينادين."
@@ -427,12 +427,12 @@
     ],
     "history": "النسخة الحديثة المتدرجة انتشرت في سبعينيات القرن العشرين في كاليفورنيا.",
     "popular": false,
-    "image": "https://images.pexels.com/photos/1283219/pexels-photo-1283219.jpeg?auto=compress&cs=tinysrgb&w=900",
-    "image_note": "صورة توضيحية لمشروب من نفس الفئة — الصورة ليست بالضرورة للمشروب نفسه."
+    "image": "https://www.thecocktaildb.com/images/media/drink/quqyqp1480879103.jpg",
+    "image_note": "Real photo of this exact drink — TheCocktailDB."
   },
   {
     "id": "screwdriver",
-    "name_ar": "سكرو درايفر",
+    "name_ar": "Screwdriver",
     "name_en": "Screwdriver",
     "category": "cocktail",
     "level": "beginner",
@@ -444,13 +444,13 @@
     "method": "Built",
     "ingredients": [
       {
-        "name": "فودكا",
+        "name": "Vodka",
         "amount": 50,
         "unit": "ml",
         "note": ""
       },
       {
-        "name": "عصير برتقال طازج",
+        "name": "Fresh orange juice",
         "amount": 100,
         "unit": "ml",
         "note": ""
@@ -461,7 +461,7 @@
       "جيجر",
       "ملعقة بار"
     ],
-    "garnish": "شريحة برتقال",
+    "garnish": "Orange slice",
     "tips": [
       "عصير طازج يصنع كل الفرق.",
       "قدّم بارداً جداً."
@@ -474,12 +474,12 @@
     ],
     "history": "كوكتيل بسيط من منتصف القرن العشرين، يُقال إن عمال النفط كانوا يحركونه بمفك براغي.",
     "popular": false,
-    "image": "https://images.pexels.com/photos/338713/pexels-photo-338713.jpeg?auto=compress&cs=tinysrgb&w=900",
-    "image_note": "صورة توضيحية لمشروب من نفس الفئة — الصورة ليست بالضرورة للمشروب نفسه."
+    "image": "https://www.thecocktaildb.com/images/media/drink/8xnyke1504352207.jpg",
+    "image_note": "Real photo of this exact drink — TheCocktailDB."
   },
   {
     "id": "tom-collins",
-    "name_ar": "توم كولينز",
+    "name_ar": "Tom Collins",
     "name_en": "Tom Collins",
     "category": "cocktail",
     "level": "beginner",
@@ -491,25 +491,25 @@
     "method": "Built",
     "ingredients": [
       {
-        "name": "جين",
+        "name": "Gin",
         "amount": 45,
         "unit": "ml",
         "note": ""
       },
       {
-        "name": "عصير ليمون طازج",
+        "name": "Fresh lemon juice",
         "amount": 30,
         "unit": "ml",
         "note": ""
       },
       {
-        "name": "شراب سكر",
+        "name": "Sugar syrup",
         "amount": 15,
         "unit": "ml",
         "note": ""
       },
       {
-        "name": "ماء صودا",
+        "name": "Soda water",
         "amount": 60,
         "unit": "ml",
         "note": ""
@@ -520,7 +520,7 @@
       "شيكر",
       "جيجر"
     ],
-    "garnish": "شريحة ليمون وكرز",
+    "garnish": "Lemon slice and cherry",
     "tips": [
       "رجّ الجين والليمون والسكر أولاً ثم أضف الصودا.",
       "برّد الصودا جيداً."
@@ -533,12 +533,12 @@
     ],
     "history": "من عائلة Collins في القرن التاسع عشر، وسُمّي على مزحة شعبية انتشرت في سبعينيات القرن التاسع عشر.",
     "popular": false,
-    "image": "https://images.unsplash.com/photo-1437418747212-8d9709afab22?auto=format&fit=crop&w=900&q=80",
-    "image_note": "صورة توضيحية لمشروب من نفس الفئة — الصورة ليست بالضرورة للمشروب نفسه."
+    "image": "https://www.thecocktaildb.com/images/media/drink/7cll921606854636.jpg",
+    "image_note": "Real photo of this exact drink — TheCocktailDB."
   },
   {
     "id": "moscow-mule",
-    "name_ar": "موسكو ميول",
+    "name_ar": "Moscow Mule",
     "name_en": "Moscow Mule",
     "category": "cocktail",
     "level": "beginner",
@@ -550,19 +550,19 @@
     "method": "Built",
     "ingredients": [
       {
-        "name": "فودكا",
+        "name": "Vodka",
         "amount": 45,
         "unit": "ml",
         "note": ""
       },
       {
-        "name": "عصير ليمون أخضر",
+        "name": "Lime juice",
         "amount": 15,
         "unit": "ml",
         "note": ""
       },
       {
-        "name": "بيرة زنجبيل Ginger Beer",
+        "name": "Ginger Beer",
         "amount": 120,
         "unit": "ml",
         "note": "حارة"
@@ -573,7 +573,7 @@
       "جيجر",
       "ملعقة بار"
     ],
-    "garnish": "شريحة ليمون أخضر وغصن نعناع",
+    "garnish": "Lime slice and mint sprig",
     "tips": [
       "الكوب النحاسي يحافظ على البرودة — برّده مسبقاً.",
       "بيرة زنجبيل حقيقية لا مشروب غازي خفيف."
@@ -586,12 +586,12 @@
     ],
     "history": "ابتُكر في لوس أنجلوس عام 1941 وساعد على انتشار الفودكا في أمريكا.",
     "popular": true,
-    "image": "https://images.unsplash.com/photo-1536935338788-846bb9981813?auto=format&fit=crop&w=900&q=80",
-    "image_note": "صورة توضيحية لمشروب من نفس الفئة — الصورة ليست بالضرورة للمشروب نفسه."
+    "image": "https://www.thecocktaildb.com/images/media/drink/3pylqc1504370988.jpg",
+    "image_note": "Real photo of this exact drink — TheCocktailDB."
   },
   {
     "id": "virgin-mojito",
-    "name_ar": "فيرجن موهيتو",
+    "name_ar": "Virgin Mojito",
     "name_en": "Virgin Mojito",
     "category": "mocktail",
     "level": "beginner",
@@ -603,33 +603,33 @@
     "method": "Muddled",
     "ingredients": [
       {
-        "name": "عصير ليمون أخضر",
+        "name": "Lime juice",
         "amount": 30,
         "unit": "ml",
         "note": ""
       },
       {
-        "name": "شراب سكر",
+        "name": "Sugar syrup",
         "amount": 20,
         "unit": "ml",
         "note": ""
       },
       {
-        "name": "أوراق نعناع",
+        "name": "Mint leaves",
         "amount": 10,
-        "unit": "ورقة",
+        "unit": "leaves",
         "note": ""
       },
       {
-        "name": "ماء صودا",
+        "name": "Soda water",
         "amount": 120,
         "unit": "ml",
         "note": ""
       },
       {
-        "name": "ليمون أخضر مقطع",
+        "name": "Lime, cut into wedges",
         "amount": 4,
-        "unit": "قطعة",
+        "unit": "pc",
         "note": ""
       }
     ],
@@ -638,7 +638,7 @@
       "مدق",
       "ملعقة بار"
     ],
-    "garnish": "غصن نعناع وشريحة ليمون أخضر",
+    "garnish": "Mint sprig and lime slice",
     "tips": [
       "نفس تقنية الموهيتو لكن بدون روم — اضغط النعناع بلطف."
     ],
@@ -650,12 +650,12 @@
     ],
     "history": "",
     "popular": true,
-    "image": "https://images.unsplash.com/photo-1437418747212-8d9709afab22?auto=format&fit=crop&w=900&q=80",
-    "image_note": "صورة توضيحية لمشروب من نفس الفئة — الصورة ليست بالضرورة للمشروب نفسه."
+    "image": "https://images.unsplash.com/photo-1551538827-9c037cb4f32a?auto=format&fit=crop&w=900&q=80",
+    "image_note": "Illustrative photo of a drink in the same category — not necessarily this exact drink."
   },
   {
     "id": "shirley-temple",
-    "name_ar": "شيرلي تمبل",
+    "name_ar": "Shirley Temple",
     "name_en": "Shirley Temple",
     "category": "mocktail",
     "level": "beginner",
@@ -667,27 +667,27 @@
     "method": "Built",
     "ingredients": [
       {
-        "name": "مشروب زنجبيل Ginger Ale",
+        "name": "Ginger Ale",
         "amount": 120,
         "unit": "ml",
         "note": ""
       },
       {
-        "name": "غرينادين",
+        "name": "Grenadine",
         "amount": 15,
         "unit": "ml",
         "note": ""
       },
       {
-        "name": "عصير ليمون",
+        "name": "Lemon juice",
         "amount": 10,
         "unit": "ml",
         "note": ""
       },
       {
-        "name": "كرز ماراشينو",
+        "name": "Maraschino cherry",
         "amount": 2,
-        "unit": "حبة",
+        "unit": "pc",
         "note": ""
       }
     ],
@@ -695,7 +695,7 @@
       "كأس Highball",
       "ملعقة بار"
     ],
-    "garnish": "كرز ماراشينو وشريحة برتقال",
+    "garnish": "Maraschino cherry and orange slice",
     "tips": [
       "صبّ الغرينادين أخيراً للحصول على لون متدرج."
     ],
@@ -707,12 +707,12 @@
     ],
     "history": "سُمّي على الممثلة الطفلة شيرلي تمبل في ثلاثينيات القرن العشرين.",
     "popular": true,
-    "image": "https://images.pexels.com/photos/2912108/pexels-photo-2912108.jpeg?auto=compress&cs=tinysrgb&w=900",
-    "image_note": "صورة توضيحية لمشروب من نفس الفئة — الصورة ليست بالضرورة للمشروب نفسه."
+    "image": "https://images.unsplash.com/photo-1514362545857-3bc16c4c7d1b?auto=format&fit=crop&w=900&q=80",
+    "image_note": "Illustrative photo of a drink in the same category — not necessarily this exact drink."
   },
   {
     "id": "cinderella",
-    "name_ar": "سندريلا",
+    "name_ar": "Cinderella",
     "name_en": "Cinderella",
     "category": "mocktail",
     "level": "beginner",
@@ -724,31 +724,31 @@
     "method": "Shaken",
     "ingredients": [
       {
-        "name": "عصير برتقال",
+        "name": "Orange juice",
         "amount": 60,
         "unit": "ml",
         "note": ""
       },
       {
-        "name": "عصير أناناس",
+        "name": "Pineapple juice",
         "amount": 60,
         "unit": "ml",
         "note": ""
       },
       {
-        "name": "عصير ليمون",
+        "name": "Lemon juice",
         "amount": 15,
         "unit": "ml",
         "note": ""
       },
       {
-        "name": "غرينادين",
+        "name": "Grenadine",
         "amount": 10,
         "unit": "ml",
         "note": ""
       },
       {
-        "name": "ماء صودا",
+        "name": "Soda water",
         "amount": 30,
         "unit": "ml",
         "note": ""
@@ -758,7 +758,7 @@
       "شيكر",
       "جيجر"
     ],
-    "garnish": "شريحة أناناس وكرز",
+    "garnish": "Pineapple slice and cherry",
     "tips": [
       "رجّ العصائر جيداً ثم أضف الصودا في الكأس."
     ],
@@ -770,12 +770,12 @@
     ],
     "history": "",
     "popular": false,
-    "image": "https://images.pexels.com/photos/1123260/pexels-photo-1123260.jpeg?auto=compress&cs=tinysrgb&w=900",
-    "image_note": "صورة توضيحية لمشروب من نفس الفئة — الصورة ليست بالضرورة للمشروب نفسه."
+    "image": "https://images.unsplash.com/photo-1470337458703-46ad1756a187?auto=format&fit=crop&w=900&q=80",
+    "image_note": "Illustrative photo of a drink in the same category — not necessarily this exact drink."
   },
   {
     "id": "virgin-pina-colada",
-    "name_ar": "فيرجن بينا كولادا",
+    "name_ar": "Virgin Piña Colada",
     "name_en": "Virgin Piña Colada",
     "category": "mocktail",
     "level": "beginner",
@@ -787,25 +787,25 @@
     "method": "Blended",
     "ingredients": [
       {
-        "name": "عصير أناناس",
+        "name": "Pineapple juice",
         "amount": 90,
         "unit": "ml",
         "note": ""
       },
       {
-        "name": "حليب جوز الهند",
+        "name": "Coconut milk",
         "amount": 60,
         "unit": "ml",
         "note": ""
       },
       {
-        "name": "كريمة جوز الهند",
+        "name": "Coconut cream",
         "amount": 30,
         "unit": "ml",
         "note": ""
       },
       {
-        "name": "ثلج مجروش",
+        "name": "Crushed ice",
         "amount": 150,
         "unit": "g",
         "note": ""
@@ -815,7 +815,7 @@
       "خلاط Blender",
       "كأس Hurricane"
     ],
-    "garnish": "قطعة أناناس وكرز",
+    "garnish": "Pineapple piece and cherry",
     "tips": [
       "اخلط حتى يصبح القوام ناعماً وكريمياً."
     ],
@@ -827,12 +827,12 @@
     ],
     "history": "",
     "popular": true,
-    "image": "https://images.pexels.com/photos/1123260/pexels-photo-1123260.jpeg?auto=compress&cs=tinysrgb&w=900",
-    "image_note": "صورة توضيحية لمشروب من نفس الفئة — الصورة ليست بالضرورة للمشروب نفسه."
+    "image": "https://images.unsplash.com/photo-1536935338788-846bb9981813?auto=format&fit=crop&w=900&q=80",
+    "image_note": "Illustrative photo of a drink in the same category — not necessarily this exact drink."
   },
   {
     "id": "fruit-punch",
-    "name_ar": "فروت بانش",
+    "name_ar": "Fruit Punch",
     "name_en": "Fruit Punch",
     "category": "mocktail",
     "level": "beginner",
@@ -844,31 +844,31 @@
     "method": "Built",
     "ingredients": [
       {
-        "name": "عصير برتقال",
+        "name": "Orange juice",
         "amount": 120,
         "unit": "ml",
         "note": ""
       },
       {
-        "name": "عصير أناناس",
+        "name": "Pineapple juice",
         "amount": 120,
         "unit": "ml",
         "note": ""
       },
       {
-        "name": "عصير توت بري",
+        "name": "Cranberry juice",
         "amount": 60,
         "unit": "ml",
         "note": ""
       },
       {
-        "name": "ليموناضة",
+        "name": "Lemonade",
         "amount": 120,
         "unit": "ml",
         "note": ""
       },
       {
-        "name": "فواكه مقطعة",
+        "name": "Mixed fruit, diced",
         "amount": 100,
         "unit": "g",
         "note": ""
@@ -878,7 +878,7 @@
       "وعاء بانش",
       "ملعقة طويلة"
     ],
-    "garnish": "شرائح فواكه مشكلة",
+    "garnish": "Mixed fruit slices",
     "tips": [
       "برّد كل العصائر قبل الخلط.",
       "أضف الفواكه قبل التقديم بساعة لتتشرب النكهة."
@@ -891,12 +891,12 @@
     ],
     "history": "",
     "popular": false,
-    "image": "https://images.unsplash.com/photo-1560508180-03f285f67ded?auto=format&fit=crop&w=900&q=80",
-    "image_note": "صورة توضيحية لمشروب من نفس الفئة — الصورة ليست بالضرورة للمشروب نفسه."
+    "image": "https://images.unsplash.com/photo-1572116469696-31de0f17cc34?auto=format&fit=crop&w=900&q=80",
+    "image_note": "Illustrative photo of a drink in the same category — not necessarily this exact drink."
   },
   {
     "id": "lemonade",
-    "name_ar": "ليموناضة كلاسيكية",
+    "name_ar": "Lemonade",
     "name_en": "Lemonade",
     "category": "mocktail",
     "level": "beginner",
@@ -908,25 +908,25 @@
     "method": "Built",
     "ingredients": [
       {
-        "name": "عصير ليمون طازج",
+        "name": "Fresh lemon juice",
         "amount": 60,
         "unit": "ml",
         "note": ""
       },
       {
-        "name": "شراب سكر",
+        "name": "Sugar syrup",
         "amount": 40,
         "unit": "ml",
         "note": ""
       },
       {
-        "name": "ماء بارد",
+        "name": "Cold water",
         "amount": 180,
         "unit": "ml",
         "note": ""
       },
       {
-        "name": "ماء صودا (اختياري)",
+        "name": "Soda water (optional)",
         "amount": 60,
         "unit": "ml",
         "note": ""
@@ -936,7 +936,7 @@
       "إبريق",
       "ملعقة طويلة"
     ],
-    "garnish": "شريحة ليمون وغصن نعناع",
+    "garnish": "Lemon slice and mint sprig",
     "tips": [
       "النسبة الذهبية: 1 ليمون : 1 سكر : 4 ماء — عدّل حسب ذوقك."
     ],
@@ -948,12 +948,12 @@
     ],
     "history": "",
     "popular": true,
-    "image": "https://images.unsplash.com/photo-1600271886742-f049cd451bba?auto=format&fit=crop&w=900&q=80",
-    "image_note": "صورة توضيحية لمشروب من نفس الفئة — الصورة ليست بالضرورة للمشروب نفسه."
+    "image": "https://images.unsplash.com/photo-1541544181051-e46607bc22a4?auto=format&fit=crop&w=900&q=80",
+    "image_note": "Illustrative photo of a drink in the same category — not necessarily this exact drink."
   },
   {
     "id": "watermelon-cooler",
-    "name_ar": "بطيخ كولر",
+    "name_ar": "Watermelon Cooler",
     "name_en": "Watermelon Cooler",
     "category": "mocktail",
     "level": "beginner",
@@ -965,33 +965,33 @@
     "method": "Blended",
     "ingredients": [
       {
-        "name": "بطيخ مقطع بدون بذور",
+        "name": "Seedless watermelon, diced",
         "amount": 200,
         "unit": "g",
         "note": ""
       },
       {
-        "name": "عصير ليمون أخضر",
+        "name": "Lime juice",
         "amount": 15,
         "unit": "ml",
         "note": ""
       },
       {
-        "name": "شراب سكر",
+        "name": "Sugar syrup",
         "amount": 10,
         "unit": "ml",
         "note": ""
       },
       {
-        "name": "ماء صودا",
+        "name": "Soda water",
         "amount": 60,
         "unit": "ml",
         "note": ""
       },
       {
-        "name": "أوراق نعناع",
+        "name": "Mint leaves",
         "amount": 6,
-        "unit": "ورقة",
+        "unit": "leaves",
         "note": ""
       }
     ],
@@ -999,7 +999,7 @@
       "خلاط",
       "مصفاة ناعمة"
     ],
-    "garnish": "مثلث بطيخ ونعناع",
+    "garnish": "Watermelon wedge and mint",
     "tips": [
       "صفِّ البطيخ بعد الخلط لقوام ناعم."
     ],
@@ -1011,12 +1011,12 @@
     ],
     "history": "",
     "popular": false,
-    "image": "https://images.unsplash.com/photo-1626200419199-391ae4be7a41?auto=format&fit=crop&w=900&q=80",
-    "image_note": "صورة توضيحية لمشروب من نفس الفئة — الصورة ليست بالضرورة للمشروب نفسه."
+    "image": "https://images.unsplash.com/photo-1613478223719-2ab802602423?auto=format&fit=crop&w=900&q=80",
+    "image_note": "Illustrative photo of a drink in the same category — not necessarily this exact drink."
   },
   {
     "id": "strawberry-mojito",
-    "name_ar": "ستروبيري موهيتو",
+    "name_ar": "Strawberry Mojito",
     "name_en": "Strawberry Mojito",
     "category": "mocktail",
     "level": "beginner",
@@ -1028,31 +1028,31 @@
     "method": "Muddled",
     "ingredients": [
       {
-        "name": "فراولة طازجة",
+        "name": "Fresh strawberries",
         "amount": 4,
-        "unit": "حبة",
+        "unit": "pc",
         "note": ""
       },
       {
-        "name": "عصير ليمون أخضر",
+        "name": "Lime juice",
         "amount": 25,
         "unit": "ml",
         "note": ""
       },
       {
-        "name": "شراب سكر",
+        "name": "Sugar syrup",
         "amount": 15,
         "unit": "ml",
         "note": ""
       },
       {
-        "name": "أوراق نعناع",
+        "name": "Mint leaves",
         "amount": 8,
-        "unit": "ورقة",
+        "unit": "leaves",
         "note": ""
       },
       {
-        "name": "ماء صودا",
+        "name": "Soda water",
         "amount": 100,
         "unit": "ml",
         "note": ""
@@ -1062,7 +1062,7 @@
       "كأس Highball",
       "مدق"
     ],
-    "garnish": "حبة فراولة ونعناع",
+    "garnish": "Strawberry and mint",
     "tips": [
       "اهرس الفراولة مع النعناع بلطف."
     ],
@@ -1074,12 +1074,12 @@
     ],
     "history": "",
     "popular": false,
-    "image": "https://images.unsplash.com/photo-1556855810-ac404aa91e85?auto=format&fit=crop&w=900&q=80",
-    "image_note": "صورة توضيحية لمشروب من نفس الفئة — الصورة ليست بالضرورة للمشروب نفسه."
+    "image": "https://images.unsplash.com/photo-1437418747212-8d9709afab22?auto=format&fit=crop&w=900&q=80",
+    "image_note": "Illustrative photo of a drink in the same category — not necessarily this exact drink."
   },
   {
     "id": "tropical-sunrise",
-    "name_ar": "تروبيكال صن رايز",
+    "name_ar": "Tropical Sunrise",
     "name_en": "Tropical Sunrise",
     "category": "mocktail",
     "level": "beginner",
@@ -1091,19 +1091,19 @@
     "method": "Built",
     "ingredients": [
       {
-        "name": "عصير برتقال",
+        "name": "Orange juice",
         "amount": 90,
         "unit": "ml",
         "note": ""
       },
       {
-        "name": "عصير أناناس",
+        "name": "Pineapple juice",
         "amount": 60,
         "unit": "ml",
         "note": ""
       },
       {
-        "name": "غرينادين",
+        "name": "Grenadine",
         "amount": 15,
         "unit": "ml",
         "note": ""
@@ -1113,7 +1113,7 @@
       "كأس Highball",
       "ملعقة بار"
     ],
-    "garnish": "شريحة برتقال",
+    "garnish": "Orange slice",
     "tips": [
       "صبّ الغرينادين ببطء ليستقر في القاع."
     ],
@@ -1125,12 +1125,12 @@
     ],
     "history": "",
     "popular": false,
-    "image": "https://images.pexels.com/photos/302899/pexels-photo-302899.jpeg?auto=compress&cs=tinysrgb&w=900",
-    "image_note": "صورة توضيحية لمشروب من نفس الفئة — الصورة ليست بالضرورة للمشروب نفسه."
+    "image": "https://images.unsplash.com/photo-1544148103-0773bf10d330?auto=format&fit=crop&w=900&q=80",
+    "image_note": "Illustrative photo of a drink in the same category — not necessarily this exact drink."
   },
   {
     "id": "berry-lemonade",
-    "name_ar": "بيري ليموناضة",
+    "name_ar": "Berry Lemonade",
     "name_en": "Berry Lemonade",
     "category": "mocktail",
     "level": "beginner",
@@ -1142,25 +1142,25 @@
     "method": "Muddled",
     "ingredients": [
       {
-        "name": "توت مشكل",
+        "name": "Mixed berries",
         "amount": 60,
         "unit": "g",
         "note": ""
       },
       {
-        "name": "عصير ليمون",
+        "name": "Lemon juice",
         "amount": 30,
         "unit": "ml",
         "note": ""
       },
       {
-        "name": "شراب سكر",
+        "name": "Sugar syrup",
         "amount": 20,
         "unit": "ml",
         "note": ""
       },
       {
-        "name": "ماء بارد",
+        "name": "Cold water",
         "amount": 150,
         "unit": "ml",
         "note": ""
@@ -1170,7 +1170,7 @@
       "كأس Highball",
       "مدق"
     ],
-    "garnish": "حبات توت وليمون",
+    "garnish": "Berries and lemon",
     "tips": [
       "اهرس نصف التوت واترك النصف الآخر للتزيين."
     ],
@@ -1182,12 +1182,12 @@
     ],
     "history": "",
     "popular": false,
-    "image": "https://images.pexels.com/photos/302899/pexels-photo-302899.jpeg?auto=compress&cs=tinysrgb&w=900",
-    "image_note": "صورة توضيحية لمشروب من نفس الفئة — الصورة ليست بالضرورة للمشروب نفسه."
+    "image": "https://images.unsplash.com/photo-1556855810-ac404aa91e85?auto=format&fit=crop&w=900&q=80",
+    "image_note": "Illustrative photo of a drink in the same category — not necessarily this exact drink."
   },
   {
     "id": "cosmopolitan",
-    "name_ar": "كوزموبوليتان",
+    "name_ar": "Cosmopolitan",
     "name_en": "Cosmopolitan",
     "category": "cocktail",
     "level": "intermediate",
@@ -1199,25 +1199,25 @@
     "method": "Shaken",
     "ingredients": [
       {
-        "name": "فودكا حمضيات",
+        "name": "Citrus vodka",
         "amount": 40,
         "unit": "ml",
         "note": ""
       },
       {
-        "name": "ليكيور برتقال Cointreau",
+        "name": "Cointreau",
         "amount": 15,
         "unit": "ml",
         "note": ""
       },
       {
-        "name": "عصير ليمون أخضر",
+        "name": "Lime juice",
         "amount": 15,
         "unit": "ml",
         "note": ""
       },
       {
-        "name": "عصير توت بري",
+        "name": "Cranberry juice",
         "amount": 30,
         "unit": "ml",
         "note": ""
@@ -1228,7 +1228,7 @@
       "جيجر",
       "مصفاة"
     ],
-    "garnish": "قشرة ليمون أخضر معصورة",
+    "garnish": "Lime peel, expressed",
     "tips": [
       "اللون الوردي الفاتح علامة نجاح — لا تكثر عصير التوت."
     ],
@@ -1240,12 +1240,12 @@
     ],
     "history": "اشتهر في تسعينيات القرن العشرين وأصبح رمزاً لثقافة الكوكتيل الحديثة.",
     "popular": true,
-    "image": "https://images.unsplash.com/photo-1560508180-03f285f67ded?auto=format&fit=crop&w=900&q=80",
-    "image_note": "صورة توضيحية لمشروب من نفس الفئة — الصورة ليست بالضرورة للمشروب نفسه."
+    "image": "https://www.thecocktaildb.com/images/media/drink/kpsajh1504368362.jpg",
+    "image_note": "Real photo of this exact drink — TheCocktailDB."
   },
   {
     "id": "espresso-martini",
-    "name_ar": "إسبريسو مارتيني",
+    "name_ar": "Espresso Martini",
     "name_en": "Espresso Martini",
     "category": "cocktail",
     "level": "intermediate",
@@ -1257,25 +1257,25 @@
     "method": "Shaken",
     "ingredients": [
       {
-        "name": "فودكا",
+        "name": "Vodka",
         "amount": 50,
         "unit": "ml",
         "note": ""
       },
       {
-        "name": "ليكيور قهوة Kahlúa",
+        "name": "Kahlúa coffee liqueur",
         "amount": 20,
         "unit": "ml",
         "note": ""
       },
       {
-        "name": "إسبريسو طازج",
+        "name": "Fresh espresso",
         "amount": 30,
         "unit": "ml",
         "note": "ساخن طازج"
       },
       {
-        "name": "شراب سكر",
+        "name": "Sugar syrup",
         "amount": 10,
         "unit": "ml",
         "note": ""
@@ -1286,7 +1286,7 @@
       "جيجر",
       "مصفاة"
     ],
-    "garnish": "3 حبات قهوة على الرغوة",
+    "garnish": "3 coffee beans on the foam",
     "tips": [
       "الإسبريسو يجب أن يكون طازجاً وساخناً ليعطي رغوة ذهبية.",
       "رجّ بقوة 15 ثانية."
@@ -1299,12 +1299,12 @@
     ],
     "history": "ابتكره ديك برادسيل في لندن في ثمانينيات القرن العشرين.",
     "popular": true,
-    "image": "https://images.unsplash.com/photo-1626200419199-391ae4be7a41?auto=format&fit=crop&w=900&q=80",
-    "image_note": "صورة توضيحية لمشروب من نفس الفئة — الصورة ليست بالضرورة للمشروب نفسه."
+    "image": "https://www.thecocktaildb.com/images/media/drink/n0sx531504372951.jpg",
+    "image_note": "Real photo of this exact drink — TheCocktailDB."
   },
   {
     "id": "pina-colada",
-    "name_ar": "بينا كولادا",
+    "name_ar": "Piña Colada",
     "name_en": "Piña Colada",
     "category": "cocktail",
     "level": "intermediate",
@@ -1316,25 +1316,25 @@
     "method": "Blended",
     "ingredients": [
       {
-        "name": "روم أبيض",
+        "name": "White rum",
         "amount": 50,
         "unit": "ml",
         "note": ""
       },
       {
-        "name": "عصير أناناس",
+        "name": "Pineapple juice",
         "amount": 90,
         "unit": "ml",
         "note": ""
       },
       {
-        "name": "كريمة جوز الهند",
+        "name": "Coconut cream",
         "amount": 30,
         "unit": "ml",
         "note": ""
       },
       {
-        "name": "ثلج مجروش",
+        "name": "Crushed ice",
         "amount": 150,
         "unit": "g",
         "note": ""
@@ -1344,7 +1344,7 @@
       "خلاط",
       "كأس Hurricane"
     ],
-    "garnish": "قطعة أناناس وكرز",
+    "garnish": "Pineapple piece and cherry",
     "tips": [
       "اخلط حتى يصبح ناعماً تماماً."
     ],
@@ -1356,12 +1356,12 @@
     ],
     "history": "المشروب الوطني غير الرسمي لبورتوريكو، وُلد في سان خوان في خمسينيات القرن العشرين.",
     "popular": true,
-    "image": "https://images.pexels.com/photos/96974/pexels-photo-96974.jpeg?auto=compress&cs=tinysrgb&w=900",
-    "image_note": "صورة توضيحية لمشروب من نفس الفئة — الصورة ليست بالضرورة للمشروب نفسه."
+    "image": "https://www.thecocktaildb.com/images/media/drink/upgsue1668419912.jpg",
+    "image_note": "Real photo of this exact drink — TheCocktailDB."
   },
   {
     "id": "mai-tai",
-    "name_ar": "ماي تاي",
+    "name_ar": "Mai Tai",
     "name_en": "Mai Tai",
     "category": "cocktail",
     "level": "intermediate",
@@ -1373,31 +1373,31 @@
     "method": "Shaken",
     "ingredients": [
       {
-        "name": "روم أبيض",
+        "name": "White rum",
         "amount": 30,
         "unit": "ml",
         "note": ""
       },
       {
-        "name": "روم ذهبي/داكن",
+        "name": "Gold / dark rum",
         "amount": 30,
         "unit": "ml",
         "note": ""
       },
       {
-        "name": "ليكيور برتقال",
+        "name": "Orange liqueur",
         "amount": 15,
         "unit": "ml",
         "note": ""
       },
       {
-        "name": "شراب أورجيت (لوز)",
+        "name": "Orgeat syrup (almond)",
         "amount": 15,
         "unit": "ml",
         "note": ""
       },
       {
-        "name": "عصير ليمون أخضر",
+        "name": "Lime juice",
         "amount": 30,
         "unit": "ml",
         "note": ""
@@ -1407,7 +1407,7 @@
       "شيكر",
       "جيجر"
     ],
-    "garnish": "غصن نعناع وقشرة ليمون أخضر",
+    "garnish": "Mint sprig and lime peel",
     "tips": [
       "الأورجيت هو سر النكهة — لا تستبدله بشراب سكر عادي."
     ],
@@ -1419,12 +1419,12 @@
     ],
     "history": "ابتُكر في كاليفورنيا عام 1944 على يد فيكتور بيرجيرون (Trader Vic).",
     "popular": false,
-    "image": "https://images.unsplash.com/photo-1513558161293-cdaf765ed2fd?auto=format&fit=crop&w=900&q=80",
-    "image_note": "صورة توضيحية لمشروب من نفس الفئة — الصورة ليست بالضرورة للمشروب نفسه."
+    "image": "https://www.thecocktaildb.com/images/media/drink/twyrrp1439907470.jpg",
+    "image_note": "Real photo of this exact drink — TheCocktailDB."
   },
   {
     "id": "negroni",
-    "name_ar": "نيغروني",
+    "name_ar": "Negroni",
     "name_en": "Negroni",
     "category": "cocktail",
     "level": "intermediate",
@@ -1436,19 +1436,19 @@
     "method": "Stirred",
     "ingredients": [
       {
-        "name": "جين",
+        "name": "Gin",
         "amount": 30,
         "unit": "ml",
         "note": ""
       },
       {
-        "name": "كامباري",
+        "name": "Campari",
         "amount": 30,
         "unit": "ml",
         "note": ""
       },
       {
-        "name": "فيرموث أحمر حلو",
+        "name": "Sweet red vermouth",
         "amount": 30,
         "unit": "ml",
         "note": ""
@@ -1459,7 +1459,7 @@
       "ملعقة بار",
       "مصفاة Julep"
     ],
-    "garnish": "قشرة برتقال معصورة",
+    "garnish": "Orange peel, expressed",
     "tips": [
       "النسبة 1:1:1 الكلاسيكية — تحريك 30 ثانية للتبريد والتخفيف المثالي."
     ],
@@ -1471,12 +1471,12 @@
     ],
     "history": "سُمّي على الكونت كاميلو نيغروني في فلورنسا حوالي 1919.",
     "popular": true,
-    "image": "https://images.pexels.com/photos/2912108/pexels-photo-2912108.jpeg?auto=compress&cs=tinysrgb&w=900",
-    "image_note": "صورة توضيحية لمشروب من نفس الفئة — الصورة ليست بالضرورة للمشروب نفسه."
+    "image": "https://www.thecocktaildb.com/images/media/drink/qgdu971561574065.jpg",
+    "image_note": "Real photo of this exact drink — TheCocktailDB."
   },
   {
     "id": "aperol-spritz",
-    "name_ar": "أبيرول سبريتز",
+    "name_ar": "Aperol Spritz",
     "name_en": "Aperol Spritz",
     "category": "cocktail",
     "level": "intermediate",
@@ -1488,19 +1488,19 @@
     "method": "Built",
     "ingredients": [
       {
-        "name": "أبيرول",
+        "name": "Aperol",
         "amount": 60,
         "unit": "ml",
         "note": ""
       },
       {
-        "name": "بروسيكو",
+        "name": "Prosecco",
         "amount": 90,
         "unit": "ml",
         "note": ""
       },
       {
-        "name": "ماء صودا",
+        "name": "Soda water",
         "amount": 30,
         "unit": "ml",
         "note": ""
@@ -1510,7 +1510,7 @@
       "كأس نبيذ كبير",
       "ملعقة بار"
     ],
-    "garnish": "شريحة برتقال",
+    "garnish": "Orange slice",
     "tips": [
       "النسبة 3:2:1 (بروسيكو:أبيرول:صودا).",
       "قدّم بارداً جداً."
@@ -1523,12 +1523,12 @@
     ],
     "history": "مشروب إيطالي من منطقة فينيتو، انتشر عالمياً في العقدين الأخيرين.",
     "popular": true,
-    "image": "https://images.pexels.com/photos/1283219/pexels-photo-1283219.jpeg?auto=compress&cs=tinysrgb&w=900",
-    "image_note": "صورة توضيحية لمشروب من نفس الفئة — الصورة ليست بالضرورة للمشروب نفسه."
+    "image": "https://www.thecocktaildb.com/images/media/drink/iloasq1587661955.jpg",
+    "image_note": "Real photo of this exact drink — TheCocktailDB."
   },
   {
     "id": "manhattan",
-    "name_ar": "مانهاتن",
+    "name_ar": "Manhattan",
     "name_en": "Manhattan",
     "category": "cocktail",
     "level": "intermediate",
@@ -1540,21 +1540,21 @@
     "method": "Stirred",
     "ingredients": [
       {
-        "name": "راي ويسكي أو بوربون",
+        "name": "Rye whiskey or bourbon",
         "amount": 60,
         "unit": "ml",
         "note": ""
       },
       {
-        "name": "فيرموث أحمر حلو",
+        "name": "Sweet red vermouth",
         "amount": 30,
         "unit": "ml",
         "note": ""
       },
       {
-        "name": "أنجوستورا بيترز",
+        "name": "Angostura Bitters",
         "amount": 2,
-        "unit": "قطرة",
+        "unit": "dashes",
         "note": ""
       }
     ],
@@ -1563,7 +1563,7 @@
       "ملعقة بار",
       "مصفاة Julep"
     ],
-    "garnish": "كرز ماراشينو",
+    "garnish": "Maraschino cherry",
     "tips": [
       "تحريك لا رجّ — مشروب صافٍ وأنيق."
     ],
@@ -1575,12 +1575,12 @@
     ],
     "history": "من أقدم كوكتيلات الويسكي، ظهر في نيويورك في سبعينيات القرن التاسع عشر.",
     "popular": false,
-    "image": "https://images.pexels.com/photos/96974/pexels-photo-96974.jpeg?auto=compress&cs=tinysrgb&w=900",
-    "image_note": "صورة توضيحية لمشروب من نفس الفئة — الصورة ليست بالضرورة للمشروب نفسه."
+    "image": "https://www.thecocktaildb.com/images/media/drink/yk70e31606771240.jpg",
+    "image_note": "Real photo of this exact drink — TheCocktailDB."
   },
   {
     "id": "old-fashioned",
-    "name_ar": "أولد فاشن",
+    "name_ar": "Old Fashioned",
     "name_en": "Old Fashioned",
     "category": "cocktail",
     "level": "intermediate",
@@ -1592,25 +1592,25 @@
     "method": "Stirred / Built",
     "ingredients": [
       {
-        "name": "بوربون أو راي ويسكي",
+        "name": "Bourbon or rye whiskey",
         "amount": 60,
         "unit": "ml",
         "note": ""
       },
       {
-        "name": "مكعب سكر أو شراب سكر",
+        "name": "Sugar cube or sugar syrup",
         "amount": 1,
-        "unit": "ملعقة صغيرة",
+        "unit": "tsp",
         "note": ""
       },
       {
-        "name": "أنجوستورا بيترز",
+        "name": "Angostura Bitters",
         "amount": 2,
-        "unit": "قطرة",
+        "unit": "dashes",
         "note": ""
       },
       {
-        "name": "ماء",
+        "name": "Water",
         "amount": 5,
         "unit": "ml",
         "note": ""
@@ -1621,7 +1621,7 @@
       "ملعقة بار",
       "مدق"
     ],
-    "garnish": "قشرة برتقال معصورة",
+    "garnish": "Orange peel, expressed",
     "tips": [
       "ذوّب السكر مع البيترز والماء أولاً.",
       "قشرة البرتقال تُعصر فوق الكأس لتطلق زيوتها."
@@ -1635,12 +1635,12 @@
     ],
     "history": "يُعتبر من أقدم تعريفات كلمة «كوكتيل» نفسها في القرن التاسع عشر.",
     "popular": true,
-    "image": "https://images.unsplash.com/photo-1497534446932-c925b458314e?auto=format&fit=crop&w=900&q=80",
-    "image_note": "صورة توضيحية لمشروب من نفس الفئة — الصورة ليست بالضرورة للمشروب نفسه."
+    "image": "https://www.thecocktaildb.com/images/media/drink/vrwquq1478252802.jpg",
+    "image_note": "Real photo of this exact drink — TheCocktailDB."
   },
   {
     "id": "long-island",
-    "name_ar": "لونغ آيلاند آيسد تي",
+    "name_ar": "Long Island Iced Tea",
     "name_en": "Long Island Iced Tea",
     "category": "cocktail",
     "level": "intermediate",
@@ -1652,49 +1652,49 @@
     "method": "Shaken / Built",
     "ingredients": [
       {
-        "name": "فودكا",
+        "name": "Vodka",
         "amount": 15,
         "unit": "ml",
         "note": ""
       },
       {
-        "name": "جين",
+        "name": "Gin",
         "amount": 15,
         "unit": "ml",
         "note": ""
       },
       {
-        "name": "روم أبيض",
+        "name": "White rum",
         "amount": 15,
         "unit": "ml",
         "note": ""
       },
       {
-        "name": "تيكيلا",
+        "name": "Tequila",
         "amount": 15,
         "unit": "ml",
         "note": ""
       },
       {
-        "name": "ليكيور برتقال",
+        "name": "Orange liqueur",
         "amount": 15,
         "unit": "ml",
         "note": ""
       },
       {
-        "name": "عصير ليمون",
+        "name": "Lemon juice",
         "amount": 25,
         "unit": "ml",
         "note": ""
       },
       {
-        "name": "شراب سكر",
+        "name": "Sugar syrup",
         "amount": 15,
         "unit": "ml",
         "note": ""
       },
       {
-        "name": "كولا",
+        "name": "Cola",
         "amount": 30,
         "unit": "ml",
         "note": "للتكملة"
@@ -1705,7 +1705,7 @@
       "جيجر",
       "كأس Highball"
     ],
-    "garnish": "شريحة ليمون",
+    "garnish": "Lemon slice",
     "tips": [
       "رغم تعدد المشروبات الكحولية، التوازن يأتي من الليمون والسكر — قس بدقة."
     ],
@@ -1717,12 +1717,12 @@
     ],
     "history": "ظهر في لونغ آيلاند، نيويورك، في سبعينيات القرن العشرين.",
     "popular": false,
-    "image": "https://images.pexels.com/photos/1123260/pexels-photo-1123260.jpeg?auto=compress&cs=tinysrgb&w=900",
-    "image_note": "صورة توضيحية لمشروب من نفس الفئة — الصورة ليست بالضرورة للمشروب نفسه."
+    "image": "https://www.thecocktaildb.com/images/media/drink/wx7hsg1504370510.jpg",
+    "image_note": "Real photo of this exact drink — TheCocktailDB."
   },
   {
     "id": "french-75",
-    "name_ar": "فرنش 75",
+    "name_ar": "French 75",
     "name_en": "French 75",
     "category": "cocktail",
     "level": "intermediate",
@@ -1734,25 +1734,25 @@
     "method": "Shaken",
     "ingredients": [
       {
-        "name": "جين",
+        "name": "Gin",
         "amount": 30,
         "unit": "ml",
         "note": ""
       },
       {
-        "name": "عصير ليمون",
+        "name": "Lemon juice",
         "amount": 15,
         "unit": "ml",
         "note": ""
       },
       {
-        "name": "شراب سكر",
+        "name": "Sugar syrup",
         "amount": 15,
         "unit": "ml",
         "note": ""
       },
       {
-        "name": "شمبانيا/نبيذ فوار",
+        "name": "Champagne / sparkling wine",
         "amount": 60,
         "unit": "ml",
         "note": ""
@@ -1762,7 +1762,7 @@
       "شيكر",
       "كأس Flute"
     ],
-    "garnish": "قشرة ليمون حلزونية",
+    "garnish": "Lemon peel twist",
     "tips": [
       "رجّ الجين والليمون والسكر، ثم أضف الفوار في الكأس."
     ],
@@ -1774,12 +1774,12 @@
     ],
     "history": "سُمّي على مدفع فرنسي من الحرب العالمية الأولى لقوته.",
     "popular": false,
-    "image": "https://images.unsplash.com/photo-1590874103328-eac38a683ce7?auto=format&fit=crop&w=900&q=80",
-    "image_note": "صورة توضيحية لمشروب من نفس الفئة — الصورة ليست بالضرورة للمشروب نفسه."
+    "image": "https://www.thecocktaildb.com/images/media/drink/hrxfbl1606773109.jpg",
+    "image_note": "Real photo of this exact drink — TheCocktailDB."
   },
   {
     "id": "passion-mojito",
-    "name_ar": "باشن فروت موهيتو",
+    "name_ar": "Passion Fruit Mojito",
     "name_en": "Passion Fruit Mojito",
     "category": "mocktail",
     "level": "intermediate",
@@ -1791,31 +1791,31 @@
     "method": "Muddled",
     "ingredients": [
       {
-        "name": "لب باشن فروت",
+        "name": "Passion fruit pulp",
         "amount": 40,
         "unit": "ml",
         "note": ""
       },
       {
-        "name": "عصير ليمون أخضر",
+        "name": "Lime juice",
         "amount": 25,
         "unit": "ml",
         "note": ""
       },
       {
-        "name": "شراب سكر",
+        "name": "Sugar syrup",
         "amount": 15,
         "unit": "ml",
         "note": ""
       },
       {
-        "name": "أوراق نعناع",
+        "name": "Mint leaves",
         "amount": 8,
-        "unit": "ورقة",
+        "unit": "leaves",
         "note": ""
       },
       {
-        "name": "ماء صودا",
+        "name": "Soda water",
         "amount": 100,
         "unit": "ml",
         "note": ""
@@ -1825,7 +1825,7 @@
       "كأس Highball",
       "مدق"
     ],
-    "garnish": "نصف باشن فروت ونعناع",
+    "garnish": "Half passion fruit and mint",
     "tips": [
       "استخدم لباً طازجاً مع البذور للنكهة والقوام."
     ],
@@ -1837,12 +1837,12 @@
     ],
     "history": "",
     "popular": false,
-    "image": "https://images.unsplash.com/photo-1560508180-03f285f67ded?auto=format&fit=crop&w=900&q=80",
-    "image_note": "صورة توضيحية لمشروب من نفس الفئة — الصورة ليست بالضرورة للمشروب نفسه."
+    "image": "https://images.unsplash.com/photo-1590874103328-eac38a683ce7?auto=format&fit=crop&w=900&q=80",
+    "image_note": "Illustrative photo of a drink in the same category — not necessarily this exact drink."
   },
   {
     "id": "blue-lagoon-mock",
-    "name_ar": "بلو لاغون موكتيل",
+    "name_ar": "Blue Lagoon Mocktail",
     "name_en": "Blue Lagoon Mocktail",
     "category": "mocktail",
     "level": "intermediate",
@@ -1854,19 +1854,19 @@
     "method": "Built",
     "ingredients": [
       {
-        "name": "شراب بلو كوراساو بدون كحول",
+        "name": "Blue Curaçao syrup (alcohol-free)",
         "amount": 30,
         "unit": "ml",
         "note": ""
       },
       {
-        "name": "عصير ليمون",
+        "name": "Lemon juice",
         "amount": 20,
         "unit": "ml",
         "note": ""
       },
       {
-        "name": "ليموناضة غازية",
+        "name": "Sparkling lemonade",
         "amount": 120,
         "unit": "ml",
         "note": ""
@@ -1876,7 +1876,7 @@
       "كأس Highball",
       "ملعقة بار"
     ],
-    "garnish": "شريحة ليمون وكرز",
+    "garnish": "Lemon slice and cherry",
     "tips": [
       "اللون الأزرق يأتي من الشراب — لا تضف ملونات إضافية."
     ],
@@ -1889,11 +1889,11 @@
     "history": "",
     "popular": true,
     "image": "https://images.unsplash.com/photo-1600271886742-f049cd451bba?auto=format&fit=crop&w=900&q=80",
-    "image_note": "صورة توضيحية لمشروب من نفس الفئة — الصورة ليست بالضرورة للمشروب نفسه."
+    "image_note": "Illustrative photo of a drink in the same category — not necessarily this exact drink."
   },
   {
     "id": "cucumber-cooler",
-    "name_ar": "خيار كولر",
+    "name_ar": "Cucumber Cooler",
     "name_en": "Cucumber Cooler",
     "category": "mocktail",
     "level": "intermediate",
@@ -1905,31 +1905,31 @@
     "method": "Muddled",
     "ingredients": [
       {
-        "name": "خيار مقطع",
+        "name": "Cucumber, sliced",
         "amount": 60,
         "unit": "g",
         "note": ""
       },
       {
-        "name": "عصير ليمون أخضر",
+        "name": "Lime juice",
         "amount": 20,
         "unit": "ml",
         "note": ""
       },
       {
-        "name": "شراب سكر",
+        "name": "Sugar syrup",
         "amount": 15,
         "unit": "ml",
         "note": ""
       },
       {
-        "name": "أوراق نعناع",
+        "name": "Mint leaves",
         "amount": 6,
-        "unit": "ورقة",
+        "unit": "leaves",
         "note": ""
       },
       {
-        "name": "ماء صودا",
+        "name": "Soda water",
         "amount": 120,
         "unit": "ml",
         "note": ""
@@ -1939,7 +1939,7 @@
       "كأس Highball",
       "مدق"
     ],
-    "garnish": "شريحة خيار ونعناع",
+    "garnish": "Cucumber slice and mint",
     "tips": [
       "اهرس الخيار بلطف لاستخراج العصير دون مرارة القشر."
     ],
@@ -1951,12 +1951,12 @@
     ],
     "history": "",
     "popular": false,
-    "image": "https://images.pexels.com/photos/2912108/pexels-photo-2912108.jpeg?auto=compress&cs=tinysrgb&w=900",
-    "image_note": "صورة توضيحية لمشروب من نفس الفئة — الصورة ليست بالضرورة للمشروب نفسه."
+    "image": "https://images.unsplash.com/photo-1560508180-03f285f67ded?auto=format&fit=crop&w=900&q=80",
+    "image_note": "Illustrative photo of a drink in the same category — not necessarily this exact drink."
   },
   {
     "id": "ginger-lemonade",
-    "name_ar": "جنجر ليموناضة",
+    "name_ar": "Ginger Lemonade",
     "name_en": "Ginger Lemonade",
     "category": "mocktail",
     "level": "intermediate",
@@ -1968,31 +1968,31 @@
     "method": "Built",
     "ingredients": [
       {
-        "name": "عصير ليمون",
+        "name": "Lemon juice",
         "amount": 40,
         "unit": "ml",
         "note": ""
       },
       {
-        "name": "شراب زنجبيل",
+        "name": "Ginger syrup",
         "amount": 20,
         "unit": "ml",
         "note": ""
       },
       {
-        "name": "شراب سكر",
+        "name": "Sugar syrup",
         "amount": 15,
         "unit": "ml",
         "note": ""
       },
       {
-        "name": "ماء صودا",
+        "name": "Soda water",
         "amount": 120,
         "unit": "ml",
         "note": ""
       },
       {
-        "name": "زنجبيل طازج مبشور",
+        "name": "Fresh ginger, grated",
         "amount": 5,
         "unit": "g",
         "note": ""
@@ -2002,7 +2002,7 @@
       "كأس Highball",
       "ملعقة بار"
     ],
-    "garnish": "شريحة زنجبيل وليمون",
+    "garnish": "Ginger slice and lemon",
     "tips": [
       "انقع الزنجبيل المبشور 5 دقائق ثم صفِّه."
     ],
@@ -2014,12 +2014,12 @@
     ],
     "history": "",
     "popular": false,
-    "image": "https://images.unsplash.com/photo-1600271886742-f049cd451bba?auto=format&fit=crop&w=900&q=80",
-    "image_note": "صورة توضيحية لمشروب من نفس الفئة — الصورة ليست بالضرورة للمشروب نفسه."
+    "image": "https://images.unsplash.com/photo-1587899897387-091ebd01a6b2?auto=format&fit=crop&w=900&q=80",
+    "image_note": "Illustrative photo of a drink in the same category — not necessarily this exact drink."
   },
   {
     "id": "mango-mojito",
-    "name_ar": "مانجو موهيتو",
+    "name_ar": "Mango Mojito",
     "name_en": "Mango Mojito",
     "category": "mocktail",
     "level": "intermediate",
@@ -2031,31 +2031,31 @@
     "method": "Muddled",
     "ingredients": [
       {
-        "name": "مانجو مهروسة",
+        "name": "Mango purée",
         "amount": 50,
         "unit": "ml",
         "note": ""
       },
       {
-        "name": "عصير ليمون أخضر",
+        "name": "Lime juice",
         "amount": 25,
         "unit": "ml",
         "note": ""
       },
       {
-        "name": "شراب سكر",
+        "name": "Sugar syrup",
         "amount": 10,
         "unit": "ml",
         "note": ""
       },
       {
-        "name": "أوراق نعناع",
+        "name": "Mint leaves",
         "amount": 8,
-        "unit": "ورقة",
+        "unit": "leaves",
         "note": ""
       },
       {
-        "name": "ماء صودا",
+        "name": "Soda water",
         "amount": 100,
         "unit": "ml",
         "note": ""
@@ -2065,7 +2065,7 @@
       "كأس Highball",
       "مدق"
     ],
-    "garnish": "مكعب مانجو ونعناع",
+    "garnish": "Mango cube and mint",
     "tips": [
       "مانجو ناضجة تماماً تعطي حلاوة طبيعية — قلل السكر."
     ],
@@ -2077,12 +2077,12 @@
     ],
     "history": "",
     "popular": true,
-    "image": "https://images.unsplash.com/photo-1541544181051-e46607bc22a4?auto=format&fit=crop&w=900&q=80",
-    "image_note": "صورة توضيحية لمشروب من نفس الفئة — الصورة ليست بالضرورة للمشروب نفسه."
+    "image": "https://images.unsplash.com/photo-1621263764928-df1444c5e859?auto=format&fit=crop&w=900&q=80",
+    "image_note": "Illustrative photo of a drink in the same category — not necessarily this exact drink."
   },
   {
     "id": "blueberry-fizz",
-    "name_ar": "بلوبيري فيز",
+    "name_ar": "Blueberry Fizz",
     "name_en": "Blueberry Fizz",
     "category": "mocktail",
     "level": "intermediate",
@@ -2094,25 +2094,25 @@
     "method": "Muddled",
     "ingredients": [
       {
-        "name": "توت أزرق",
+        "name": "Blueberries",
         "amount": 50,
         "unit": "g",
         "note": ""
       },
       {
-        "name": "عصير ليمون",
+        "name": "Lemon juice",
         "amount": 20,
         "unit": "ml",
         "note": ""
       },
       {
-        "name": "شراب سكر",
+        "name": "Sugar syrup",
         "amount": 15,
         "unit": "ml",
         "note": ""
       },
       {
-        "name": "ماء صودا",
+        "name": "Soda water",
         "amount": 120,
         "unit": "ml",
         "note": ""
@@ -2122,7 +2122,7 @@
       "كأس Highball",
       "مدق"
     ],
-    "garnish": "حبات توت أزرق",
+    "garnish": "Blueberries",
     "tips": [
       "اهرس نصف التوت واترك الباقي صحيحاً."
     ],
@@ -2134,12 +2134,12 @@
     ],
     "history": "",
     "popular": false,
-    "image": "https://images.unsplash.com/photo-1590874103328-eac38a683ce7?auto=format&fit=crop&w=900&q=80",
-    "image_note": "صورة توضيحية لمشروب من نفس الفئة — الصورة ليست بالضرورة للمشروب نفسه."
+    "image": "https://images.unsplash.com/photo-1626200419199-391ae4be7a41?auto=format&fit=crop&w=900&q=80",
+    "image_note": "Illustrative photo of a drink in the same category — not necessarily this exact drink."
   },
   {
     "id": "virgin-mary",
-    "name_ar": "فيرجن ماري",
+    "name_ar": "Virgin Mary",
     "name_en": "Virgin Mary",
     "category": "mocktail",
     "level": "intermediate",
@@ -2151,39 +2151,39 @@
     "method": "Built",
     "ingredients": [
       {
-        "name": "عصير طماطم",
+        "name": "Tomato juice",
         "amount": 120,
         "unit": "ml",
         "note": ""
       },
       {
-        "name": "عصير ليمون",
+        "name": "Lemon juice",
         "amount": 15,
         "unit": "ml",
         "note": ""
       },
       {
-        "name": "صلصة ورسيسترشاير",
+        "name": "Worcestershire sauce",
         "amount": 5,
         "unit": "ml",
         "note": ""
       },
       {
-        "name": "صلصة حارة",
+        "name": "Hot sauce",
         "amount": 3,
-        "unit": "قطرة",
+        "unit": "dashes",
         "note": ""
       },
       {
-        "name": "ملح وفلفل",
+        "name": "Salt and pepper",
         "amount": 1,
-        "unit": "رشة",
+        "unit": "pinch",
         "note": ""
       },
       {
-        "name": "كرفس",
+        "name": "Celery",
         "amount": 1,
-        "unit": "عود",
+        "unit": "stalk",
         "note": ""
       }
     ],
@@ -2191,7 +2191,7 @@
       "كأس Highball",
       "ملعقة بار"
     ],
-    "garnish": "عود كرفس وشريحة ليمون",
+    "garnish": "Celery stalk and lemon slice",
     "tips": [
       "تبّل تدريجياً وتذوق — الحرارة والملوحة شخصية جداً."
     ],
@@ -2203,12 +2203,12 @@
     ],
     "history": "نسخة بدون كحول من Bloody Mary الكلاسيكي.",
     "popular": false,
-    "image": "https://images.unsplash.com/photo-1572116469696-31de0f17cc34?auto=format&fit=crop&w=900&q=80",
-    "image_note": "صورة توضيحية لمشروب من نفس الفئة — الصورة ليست بالضرورة للمشروب نفسه."
+    "image": "https://images.unsplash.com/photo-1513558161293-cdaf765ed2fd?auto=format&fit=crop&w=900&q=80",
+    "image_note": "Illustrative photo of a drink in the same category — not necessarily this exact drink."
   },
   {
     "id": "tropical-paradise",
-    "name_ar": "تروبيكال بارادايس",
+    "name_ar": "Tropical Paradise",
     "name_en": "Tropical Paradise",
     "category": "mocktail",
     "level": "intermediate",
@@ -2220,25 +2220,25 @@
     "method": "Blended",
     "ingredients": [
       {
-        "name": "عصير مانجو",
+        "name": "Mango juice",
         "amount": 60,
         "unit": "ml",
         "note": ""
       },
       {
-        "name": "عصير أناناس",
+        "name": "Pineapple juice",
         "amount": 60,
         "unit": "ml",
         "note": ""
       },
       {
-        "name": "حليب جوز الهند",
+        "name": "Coconut milk",
         "amount": 40,
         "unit": "ml",
         "note": ""
       },
       {
-        "name": "ثلج مجروش",
+        "name": "Crushed ice",
         "amount": 120,
         "unit": "g",
         "note": ""
@@ -2248,7 +2248,7 @@
       "خلاط",
       "كأس Hurricane"
     ],
-    "garnish": "قطعة مانجو وكرز",
+    "garnish": "Mango piece and cherry",
     "tips": [
       "اخلط حتى يصبح ناعماً وكريمياً."
     ],
@@ -2260,12 +2260,12 @@
     ],
     "history": "",
     "popular": false,
-    "image": "https://images.pexels.com/photos/1267320/pexels-photo-1267320.jpeg?auto=compress&cs=tinysrgb&w=900",
-    "image_note": "صورة توضيحية لمشروب من نفس الفئة — الصورة ليست بالضرورة للمشروب نفسه."
+    "image": "https://images.unsplash.com/photo-1551024709-8f23befc6f87?auto=format&fit=crop&w=900&q=80",
+    "image_note": "Illustrative photo of a drink in the same category — not necessarily this exact drink."
   },
   {
     "id": "apple-mojito",
-    "name_ar": "آبل موهيتو",
+    "name_ar": "Apple Mojito",
     "name_en": "Apple Mojito",
     "category": "mocktail",
     "level": "intermediate",
@@ -2277,37 +2277,37 @@
     "method": "Muddled",
     "ingredients": [
       {
-        "name": "عصير تفاح",
+        "name": "Apple juice",
         "amount": 80,
         "unit": "ml",
         "note": ""
       },
       {
-        "name": "عصير ليمون أخضر",
+        "name": "Lime juice",
         "amount": 20,
         "unit": "ml",
         "note": ""
       },
       {
-        "name": "شراب سكر",
+        "name": "Sugar syrup",
         "amount": 10,
         "unit": "ml",
         "note": ""
       },
       {
-        "name": "أوراق نعناع",
+        "name": "Mint leaves",
         "amount": 8,
-        "unit": "ورقة",
+        "unit": "leaves",
         "note": ""
       },
       {
-        "name": "ماء صودا",
+        "name": "Soda water",
         "amount": 80,
         "unit": "ml",
         "note": ""
       },
       {
-        "name": "تفاح مقطع",
+        "name": "Apple, diced",
         "amount": 30,
         "unit": "g",
         "note": ""
@@ -2317,7 +2317,7 @@
       "كأس Highball",
       "مدق"
     ],
-    "garnish": "شريحة تفاح ونعناع",
+    "garnish": "Apple slice and mint",
     "tips": [
       "عصير تفاح طبيعي غير محلى يعطي أفضل توازن."
     ],
@@ -2330,11 +2330,11 @@
     "history": "",
     "popular": false,
     "image": "https://images.unsplash.com/photo-1497534446932-c925b458314e?auto=format&fit=crop&w=900&q=80",
-    "image_note": "صورة توضيحية لمشروب من نفس الفئة — الصورة ليست بالضرورة للمشروب نفسه."
+    "image_note": "Illustrative photo of a drink in the same category — not necessarily this exact drink."
   },
   {
     "id": "raspberry-fizz",
-    "name_ar": "راسبيري فيز",
+    "name_ar": "Raspberry Fizz",
     "name_en": "Raspberry Fizz",
     "category": "mocktail",
     "level": "intermediate",
@@ -2346,25 +2346,25 @@
     "method": "Muddled",
     "ingredients": [
       {
-        "name": "توت أحمر",
+        "name": "Raspberries",
         "amount": 50,
         "unit": "g",
         "note": ""
       },
       {
-        "name": "عصير ليمون",
+        "name": "Lemon juice",
         "amount": 20,
         "unit": "ml",
         "note": ""
       },
       {
-        "name": "شراب سكر",
+        "name": "Sugar syrup",
         "amount": 15,
         "unit": "ml",
         "note": ""
       },
       {
-        "name": "ماء صودا",
+        "name": "Soda water",
         "amount": 120,
         "unit": "ml",
         "note": ""
@@ -2374,7 +2374,7 @@
       "كأس Highball",
       "مدق"
     ],
-    "garnish": "حبات توت أحمر",
+    "garnish": "Raspberries",
     "tips": [
       "صفِّ التوت بعد الهرس إذا أردت مشروباً صافياً."
     ],
@@ -2386,12 +2386,12 @@
     ],
     "history": "",
     "popular": false,
-    "image": "https://images.unsplash.com/photo-1626200419199-391ae4be7a41?auto=format&fit=crop&w=900&q=80",
-    "image_note": "صورة توضيحية لمشروب من نفس الفئة — الصورة ليست بالضرورة للمشروب نفسه."
+    "image": "https://images.unsplash.com/photo-1571877227200-a0d98ea607e9?auto=format&fit=crop&w=900&q=80",
+    "image_note": "Illustrative photo of a drink in the same category — not necessarily this exact drink."
   },
   {
     "id": "dry-martini",
-    "name_ar": "دراي مارتيني",
+    "name_ar": "Dry Martini",
     "name_en": "Dry Martini",
     "category": "cocktail",
     "level": "advanced",
@@ -2403,21 +2403,21 @@
     "method": "Stirred",
     "ingredients": [
       {
-        "name": "جين",
+        "name": "Gin",
         "amount": 60,
         "unit": "ml",
         "note": ""
       },
       {
-        "name": "فيرموث جاف",
+        "name": "Dry vermouth",
         "amount": 10,
         "unit": "ml",
         "note": ""
       },
       {
-        "name": "بيترز برتقال (اختياري)",
+        "name": "Orange bitters (optional)",
         "amount": 1,
-        "unit": "قطرة",
+        "unit": "dashes",
         "note": ""
       }
     ],
@@ -2427,7 +2427,7 @@
       "مصفاة Julep",
       "كأس مارتيني مبرد"
     ],
-    "garnish": "زيتون أو قشرة ليمون",
+    "garnish": "Olive or lemon peel",
     "tips": [
       "برّد الكأس والجين جيداً — المارتيني يُقدم بارداً جداً.",
       "تحريك 30-40 ثانية للتخفيف المثالي."
@@ -2441,12 +2441,12 @@
     ],
     "history": "من أشهر الكوكتيلات في التاريخ، وتطورت وصفته من نسبة فيرموث عالية إلى «جافة» جداً عبر القرن العشرين.",
     "popular": true,
-    "image": "https://images.pexels.com/photos/1283219/pexels-photo-1283219.jpeg?auto=compress&cs=tinysrgb&w=900",
-    "image_note": "صورة توضيحية لمشروب من نفس الفئة — الصورة ليست بالضرورة للمشروب نفسه."
+    "image": "https://www.thecocktaildb.com/images/media/drink/6ck9yi1589574317.jpg",
+    "image_note": "Real photo of this exact drink — TheCocktailDB."
   },
   {
     "id": "boulevardier",
-    "name_ar": "بوليفاردييه",
+    "name_ar": "Boulevardier",
     "name_en": "Boulevardier",
     "category": "cocktail",
     "level": "advanced",
@@ -2458,19 +2458,19 @@
     "method": "Stirred",
     "ingredients": [
       {
-        "name": "بوربون",
+        "name": "Bourbon",
         "amount": 45,
         "unit": "ml",
         "note": ""
       },
       {
-        "name": "كامباري",
+        "name": "Campari",
         "amount": 30,
         "unit": "ml",
         "note": ""
       },
       {
-        "name": "فيرموث أحمر حلو",
+        "name": "Sweet red vermouth",
         "amount": 30,
         "unit": "ml",
         "note": ""
@@ -2480,7 +2480,7 @@
       "كأس خلط",
       "ملعقة بار"
     ],
-    "garnish": "قشرة برتقال",
+    "garnish": "Orange peel",
     "tips": [
       "هو «نيغروني بالويسكي» — وازن المرارة بالفيرموث."
     ],
@@ -2492,12 +2492,12 @@
     ],
     "history": "ابتُكر في باريس في عشرينيات القرن العشرين.",
     "popular": false,
-    "image": "https://images.unsplash.com/photo-1536935338788-846bb9981813?auto=format&fit=crop&w=900&q=80",
-    "image_note": "صورة توضيحية لمشروب من نفس الفئة — الصورة ليست بالضرورة للمشروب نفسه."
+    "image": "https://www.thecocktaildb.com/images/media/drink/km84qi1513705868.jpg",
+    "image_note": "Real photo of this exact drink — TheCocktailDB."
   },
   {
     "id": "sazerac",
-    "name_ar": "سازيراك",
+    "name_ar": "Sazerac",
     "name_en": "Sazerac",
     "category": "cocktail",
     "level": "advanced",
@@ -2509,25 +2509,25 @@
     "method": "Stirred",
     "ingredients": [
       {
-        "name": "راي ويسكي",
+        "name": "Rye whiskey",
         "amount": 60,
         "unit": "ml",
         "note": ""
       },
       {
-        "name": "مكعب سكر",
+        "name": "Sugar cube",
         "amount": 1,
-        "unit": "قطعة",
+        "unit": "pc",
         "note": ""
       },
       {
-        "name": "بيترز Peychaud's",
+        "name": "Peychaud's Bitters",
         "amount": 3,
-        "unit": "قطرة",
+        "unit": "dashes",
         "note": ""
       },
       {
-        "name": "أفسنت/أنيس",
+        "name": "Absinthe / Anise",
         "amount": 5,
         "unit": "ml",
         "note": "لشطف الكأس"
@@ -2537,7 +2537,7 @@
       "كأس خلط",
       "كأس Old Fashioned مبرد"
     ],
-    "garnish": "قشرة ليمون معصورة",
+    "garnish": "Lemon peel, expressed",
     "tips": [
       "اشطف الكأس بالأفسنت ثم تخلص من الزائد — طبقة خفيفة فقط."
     ],
@@ -2549,12 +2549,12 @@
     ],
     "history": "من أقدم الكوكتيلات الأمريكية، من نيو أورلينز في القرن التاسع عشر.",
     "popular": false,
-    "image": "https://images.pexels.com/photos/302899/pexels-photo-302899.jpeg?auto=compress&cs=tinysrgb&w=900",
-    "image_note": "صورة توضيحية لمشروب من نفس الفئة — الصورة ليست بالضرورة للمشروب نفسه."
+    "image": "https://www.thecocktaildb.com/images/media/drink/vvpxwy1439907208.jpg",
+    "image_note": "Real photo of this exact drink — TheCocktailDB."
   },
   {
     "id": "vieux-carre",
-    "name_ar": "فيو كاريه",
+    "name_ar": "Vieux Carré",
     "name_en": "Vieux Carré",
     "category": "cocktail",
     "level": "advanced",
@@ -2566,39 +2566,39 @@
     "method": "Stirred",
     "ingredients": [
       {
-        "name": "كونياك",
+        "name": "Cognac",
         "amount": 30,
         "unit": "ml",
         "note": ""
       },
       {
-        "name": "راي ويسكي",
+        "name": "Rye whiskey",
         "amount": 30,
         "unit": "ml",
         "note": ""
       },
       {
-        "name": "فيرموث أحمر حلو",
+        "name": "Sweet red vermouth",
         "amount": 30,
         "unit": "ml",
         "note": ""
       },
       {
-        "name": "ليكيور Bénédictine",
+        "name": "Bénédictine",
         "amount": 5,
         "unit": "ml",
         "note": ""
       },
       {
-        "name": "بيترز Peychaud's",
+        "name": "Peychaud's Bitters",
         "amount": 2,
-        "unit": "قطرة",
+        "unit": "dashes",
         "note": ""
       },
       {
-        "name": "أنجوستورا",
+        "name": "Angostura",
         "amount": 2,
-        "unit": "قطرة",
+        "unit": "dashes",
         "note": ""
       }
     ],
@@ -2606,7 +2606,7 @@
       "كأس خلط",
       "ملعقة بار"
     ],
-    "garnish": "كرز وقشرة ليمون",
+    "garnish": "Cherry and lemon peel",
     "tips": [
       "مشروب معقد — قس كل مكون بدقة ولا تستبدل البنديكتين."
     ],
@@ -2618,12 +2618,12 @@
     ],
     "history": "ابتُكر في نيو أورلينز في ثلاثينيات القرن العشرين.",
     "popular": false,
-    "image": "https://images.pexels.com/photos/1283219/pexels-photo-1283219.jpeg?auto=compress&cs=tinysrgb&w=900",
-    "image_note": "صورة توضيحية لمشروب من نفس الفئة — الصورة ليست بالضرورة للمشروب نفسه."
+    "image": "https://images.unsplash.com/photo-1541544741938-0af808871cc0?auto=format&fit=crop&w=900&q=80",
+    "image_note": "Illustrative photo of a drink in the same category — not necessarily this exact drink."
   },
   {
     "id": "aviation",
-    "name_ar": "أفييشن",
+    "name_ar": "Aviation",
     "name_en": "Aviation",
     "category": "cocktail",
     "level": "advanced",
@@ -2635,25 +2635,25 @@
     "method": "Shaken",
     "ingredients": [
       {
-        "name": "جين",
+        "name": "Gin",
         "amount": 60,
         "unit": "ml",
         "note": ""
       },
       {
-        "name": "ليكيور ماراشينو",
+        "name": "Maraschino liqueur",
         "amount": 15,
         "unit": "ml",
         "note": ""
       },
       {
-        "name": "ليكيور بنفسج Crème de Violette",
+        "name": "Crème de Violette",
         "amount": 5,
         "unit": "ml",
         "note": ""
       },
       {
-        "name": "عصير ليمون",
+        "name": "Lemon juice",
         "amount": 15,
         "unit": "ml",
         "note": ""
@@ -2663,7 +2663,7 @@
       "شيكر",
       "جيجر"
     ],
-    "garnish": "كرز ماراشينو",
+    "garnish": "Maraschino cherry",
     "tips": [
       "البنفسج يعطي لون السماء — قطرات قليلة تكفي."
     ],
@@ -2675,12 +2675,12 @@
     ],
     "history": "ظهر في كتاب Hugo Ensslin عام 1916.",
     "popular": false,
-    "image": "https://images.unsplash.com/photo-1541544181051-e46607bc22a4?auto=format&fit=crop&w=900&q=80",
-    "image_note": "صورة توضيحية لمشروب من نفس الفئة — الصورة ليست بالضرورة للمشروب نفسه."
+    "image": "https://www.thecocktaildb.com/images/media/drink/trbplb1606855233.jpg",
+    "image_note": "Real photo of this exact drink — TheCocktailDB."
   },
   {
     "id": "last-word",
-    "name_ar": "لاست وورد",
+    "name_ar": "Last Word",
     "name_en": "Last Word",
     "category": "cocktail",
     "level": "advanced",
@@ -2692,25 +2692,25 @@
     "method": "Shaken",
     "ingredients": [
       {
-        "name": "جين",
+        "name": "Gin",
         "amount": 25,
         "unit": "ml",
         "note": ""
       },
       {
-        "name": "ليكيور ماراشينو",
+        "name": "Maraschino liqueur",
         "amount": 25,
         "unit": "ml",
         "note": ""
       },
       {
-        "name": "ليكيور Chartreuse الأخضر",
+        "name": "Green Chartreuse",
         "amount": 25,
         "unit": "ml",
         "note": ""
       },
       {
-        "name": "عصير ليمون أخضر",
+        "name": "Lime juice",
         "amount": 25,
         "unit": "ml",
         "note": ""
@@ -2720,7 +2720,7 @@
       "شيكر",
       "جيجر"
     ],
-    "garnish": "قشرة ليمون أخضر",
+    "garnish": "Lime peel",
     "tips": [
       "نسبة متساوية 1:1:1:1 — دقة القياس هي كل شيء."
     ],
@@ -2732,12 +2732,12 @@
     ],
     "history": "من ديترويت في عشرينيات القرن العشرين، وأُعيد اكتشافه في الألفينات.",
     "popular": false,
-    "image": "https://images.unsplash.com/photo-1613478223719-2ab802602423?auto=format&fit=crop&w=900&q=80",
-    "image_note": "صورة توضيحية لمشروب من نفس الفئة — الصورة ليست بالضرورة للمشروب نفسه."
+    "image": "https://www.thecocktaildb.com/images/media/drink/91oule1513702624.jpg",
+    "image_note": "Real photo of this exact drink — TheCocktailDB."
   },
   {
     "id": "penicillin",
-    "name_ar": "بينيسيلين",
+    "name_ar": "Penicillin",
     "name_en": "Penicillin",
     "category": "cocktail",
     "level": "advanced",
@@ -2749,25 +2749,25 @@
     "method": "Shaken",
     "ingredients": [
       {
-        "name": "ويسكي سكوتش ممزوج",
+        "name": "Blended Scotch whisky",
         "amount": 60,
         "unit": "ml",
         "note": ""
       },
       {
-        "name": "عصير ليمون",
+        "name": "Lemon juice",
         "amount": 25,
         "unit": "ml",
         "note": ""
       },
       {
-        "name": "شراب عسل-زنجبيل",
+        "name": "Honey-ginger syrup",
         "amount": 20,
         "unit": "ml",
         "note": ""
       },
       {
-        "name": "ويسكي سكوتش مدخن (Islay)",
+        "name": "Smoky Islay Scotch whisky",
         "amount": 7,
         "unit": "ml",
         "note": "للتغطية"
@@ -2777,7 +2777,7 @@
       "شيكر",
       "جيجر"
     ],
-    "garnish": "قطعة زنجبيل مسكرة",
+    "garnish": "Candied ginger piece",
     "tips": [
       "الويسكي المدخن يُسكب فوق المشروب فقط — لا تخلطه."
     ],
@@ -2789,12 +2789,12 @@
     ],
     "history": "ابتكره سام روس في نيويورك عام 2005.",
     "popular": true,
-    "image": "https://images.unsplash.com/photo-1551024709-8f23befc6f87?auto=format&fit=crop&w=900&q=80",
-    "image_note": "صورة توضيحية لمشروب من نفس الفئة — الصورة ليست بالضرورة للمشروب نفسه."
+    "image": "https://www.thecocktaildb.com/images/media/drink/hc9b1a1521853096.jpg",
+    "image_note": "Real photo of this exact drink — TheCocktailDB."
   },
   {
     "id": "clover-club",
-    "name_ar": "كلوفر كلوب",
+    "name_ar": "Clover Club",
     "name_en": "Clover Club",
     "category": "cocktail",
     "level": "advanced",
@@ -2806,33 +2806,33 @@
     "method": "Shaken",
     "ingredients": [
       {
-        "name": "جين",
+        "name": "Gin",
         "amount": 60,
         "unit": "ml",
         "note": ""
       },
       {
-        "name": "عصير ليمون",
+        "name": "Lemon juice",
         "amount": 25,
         "unit": "ml",
         "note": ""
       },
       {
-        "name": "شراب توت أحمر",
+        "name": "Raspberry syrup",
         "amount": 20,
         "unit": "ml",
         "note": ""
       },
       {
-        "name": "شراب سكر",
+        "name": "Sugar syrup",
         "amount": 10,
         "unit": "ml",
         "note": ""
       },
       {
-        "name": "بياض بيضة",
+        "name": "Egg white",
         "amount": 1,
-        "unit": "قطعة",
+        "unit": "pc",
         "note": ""
       }
     ],
@@ -2840,7 +2840,7 @@
       "شيكر",
       "جيجر"
     ],
-    "garnish": "توت أحمر طازج",
+    "garnish": "Fresh raspberries",
     "tips": [
       "رجّ جافاً أولاً ثم بالثلج لرغوة كثيفة وثابتة."
     ],
@@ -2852,12 +2852,12 @@
     ],
     "history": "من فيلادلفيا أوائل القرن العشرين، سُمّي على نادٍ للرجال.",
     "popular": false,
-    "image": "https://images.pexels.com/photos/1267320/pexels-photo-1267320.jpeg?auto=compress&cs=tinysrgb&w=900",
-    "image_note": "صورة توضيحية لمشروب من نفس الفئة — الصورة ليست بالضرورة للمشروب نفسه."
+    "image": "https://www.thecocktaildb.com/images/media/drink/t0aja61504348715.jpg",
+    "image_note": "Real photo of this exact drink — TheCocktailDB."
   },
   {
     "id": "paper-plane",
-    "name_ar": "بيبر بلين",
+    "name_ar": "Paper Plane",
     "name_en": "Paper Plane",
     "category": "cocktail",
     "level": "advanced",
@@ -2869,25 +2869,25 @@
     "method": "Shaken",
     "ingredients": [
       {
-        "name": "بوربون",
+        "name": "Bourbon",
         "amount": 25,
         "unit": "ml",
         "note": ""
       },
       {
-        "name": "أبيرول",
+        "name": "Aperol",
         "amount": 25,
         "unit": "ml",
         "note": ""
       },
       {
-        "name": "ليكيور Amaro Nonino",
+        "name": "Amaro Nonino",
         "amount": 25,
         "unit": "ml",
         "note": ""
       },
       {
-        "name": "عصير ليمون",
+        "name": "Lemon juice",
         "amount": 25,
         "unit": "ml",
         "note": ""
@@ -2897,7 +2897,7 @@
       "شيكر",
       "جيجر"
     ],
-    "garnish": "قشرة ليمون",
+    "garnish": "Lemon peel",
     "tips": [
       "نسبة متساوية — أي خطأ في القياس يظهر فوراً."
     ],
@@ -2909,12 +2909,12 @@
     ],
     "history": "ابتكره سام روس عام 2007.",
     "popular": false,
-    "image": "https://images.unsplash.com/photo-1544148103-0773bf10d330?auto=format&fit=crop&w=900&q=80",
-    "image_note": "صورة توضيحية لمشروب من نفس الفئة — الصورة ليست بالضرورة للمشروب نفسه."
+    "image": "https://images.unsplash.com/photo-1596461404969-9ae70f2830c1?auto=format&fit=crop&w=900&q=80",
+    "image_note": "Illustrative photo of a drink in the same category — not necessarily this exact drink."
   },
   {
     "id": "ramos-gin-fizz",
-    "name_ar": "راموس جين فيز",
+    "name_ar": "Ramos Gin Fizz",
     "name_en": "Ramos Gin Fizz",
     "category": "cocktail",
     "level": "advanced",
@@ -2926,49 +2926,49 @@
     "method": "Shaken",
     "ingredients": [
       {
-        "name": "جين",
+        "name": "Gin",
         "amount": 60,
         "unit": "ml",
         "note": ""
       },
       {
-        "name": "عصير ليمون",
+        "name": "Lemon juice",
         "amount": 15,
         "unit": "ml",
         "note": ""
       },
       {
-        "name": "عصير ليمون أخضر",
+        "name": "Lime juice",
         "amount": 15,
         "unit": "ml",
         "note": ""
       },
       {
-        "name": "شراب سكر",
+        "name": "Sugar syrup",
         "amount": 30,
         "unit": "ml",
         "note": ""
       },
       {
-        "name": "كريمة ثقيلة",
+        "name": "Heavy cream",
         "amount": 30,
         "unit": "ml",
         "note": ""
       },
       {
-        "name": "بياض بيضة",
+        "name": "Egg white",
         "amount": 1,
-        "unit": "قطعة",
+        "unit": "pc",
         "note": ""
       },
       {
-        "name": "ماء زهر برتقال",
+        "name": "Orange blossom water",
         "amount": 3,
-        "unit": "قطرة",
+        "unit": "dashes",
         "note": ""
       },
       {
-        "name": "ماء صودا",
+        "name": "Soda water",
         "amount": 60,
         "unit": "ml",
         "note": ""
@@ -2978,7 +2978,7 @@
       "شيكر",
       "جيجر"
     ],
-    "garnish": "لا تزيين — رغوة عالية",
+    "garnish": "No garnish — high foam",
     "tips": [
       "الرجّ الطويل (دقائق) هو سر الرغوة العالية الشهيرة — لا تستعجل."
     ],
@@ -2990,12 +2990,12 @@
     ],
     "history": "ابتكره هنري راموس في نيو أورلينز عام 1888، واشتهر بالرجّ الطويل.",
     "popular": false,
-    "image": "https://images.unsplash.com/photo-1590874103328-eac38a683ce7?auto=format&fit=crop&w=900&q=80",
-    "image_note": "صورة توضيحية لمشروب من نفس الفئة — الصورة ليست بالضرورة للمشروب نفسه."
+    "image": "https://www.thecocktaildb.com/images/media/drink/967t911643844053.jpg",
+    "image_note": "Real photo of this exact drink — TheCocktailDB."
   },
   {
     "id": "botanical-fizz",
-    "name_ar": "بوتانيكال فيز",
+    "name_ar": "Botanical Garden Fizz",
     "name_en": "Botanical Garden Fizz",
     "category": "mocktail",
     "level": "advanced",
@@ -3007,31 +3007,31 @@
     "method": "Built",
     "ingredients": [
       {
-        "name": "شاي بابونج مبرد",
+        "name": "Chilled chamomile tea",
         "amount": 90,
         "unit": "ml",
         "note": ""
       },
       {
-        "name": "شراب إكليل الجبل",
+        "name": "Rosemary syrup",
         "amount": 15,
         "unit": "ml",
         "note": ""
       },
       {
-        "name": "عصير ليمون",
+        "name": "Lemon juice",
         "amount": 15,
         "unit": "ml",
         "note": ""
       },
       {
-        "name": "ماء تونيك",
+        "name": "Tonic water",
         "amount": 60,
         "unit": "ml",
         "note": ""
       },
       {
-        "name": "خيار",
+        "name": "Cucumber",
         "amount": 30,
         "unit": "g",
         "note": ""
@@ -3041,7 +3041,7 @@
       "كأس Highball",
       "ملعقة بار"
     ],
-    "garnish": "غصن إكليل الجبل وزهرة صالحة للأكل",
+    "garnish": "Rosemary sprig and edible flower",
     "tips": [
       "انقع إكليل الجبل في الشراب 24 ساعة لنكهة أعمق."
     ],
@@ -3053,12 +3053,12 @@
     ],
     "history": "",
     "popular": false,
-    "image": "https://images.pexels.com/photos/1337825/pexels-photo-1337825.jpeg?auto=compress&cs=tinysrgb&w=900",
-    "image_note": "صورة توضيحية لمشروب من نفس الفئة — الصورة ليست بالضرورة للمشروب نفسه."
+    "image": "https://images.pexels.com/photos/338713/pexels-photo-338713.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "image_note": "Illustrative photo of a drink in the same category — not necessarily this exact drink."
   },
   {
     "id": "clarified-citrus",
-    "name_ar": "كلاريفايد سيترس",
+    "name_ar": "Clarified Citrus Cooler",
     "name_en": "Clarified Citrus Cooler",
     "category": "mocktail",
     "level": "advanced",
@@ -3070,19 +3070,19 @@
     "method": "Stirred",
     "ingredients": [
       {
-        "name": "عصير ليمون مصفى بالحليب",
+        "name": "Milk-clarified lemon juice",
         "amount": 90,
         "unit": "ml",
         "note": ""
       },
       {
-        "name": "شراب عسل",
+        "name": "Honey syrup",
         "amount": 15,
         "unit": "ml",
         "note": ""
       },
       {
-        "name": "ماء فوار",
+        "name": "Sparkling water",
         "amount": 30,
         "unit": "ml",
         "note": ""
@@ -3092,7 +3092,7 @@
       "مصفاة قماش/قهوة",
       "كأس Old Fashioned"
     ],
-    "garnish": "قشرة ليمون صافية",
+    "garnish": "Lemon peel",
     "tips": [
       "التصفية بالحليب تزيل العكارة — اترك الخليط يصفى ببطء دون عصر."
     ],
@@ -3104,12 +3104,12 @@
     ],
     "history": "",
     "popular": false,
-    "image": "https://images.unsplash.com/photo-1544148103-0773bf10d330?auto=format&fit=crop&w=900&q=80",
-    "image_note": "صورة توضيحية لمشروب من نفس الفئة — الصورة ليست بالضرورة للمشروب نفسه."
+    "image": "https://images.pexels.com/photos/1283219/pexels-photo-1283219.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "image_note": "Illustrative photo of a drink in the same category — not necessarily this exact drink."
   },
   {
     "id": "layered-tropical",
-    "name_ar": "لايرد تروبيكال",
+    "name_ar": "Layered Tropical Sunset",
     "name_en": "Layered Tropical Sunset",
     "category": "mocktail",
     "level": "advanced",
@@ -3121,31 +3121,31 @@
     "method": "Layered",
     "ingredients": [
       {
-        "name": "عصير مانجو",
+        "name": "Mango juice",
         "amount": 60,
         "unit": "ml",
         "note": ""
       },
       {
-        "name": "عصير أناناس",
+        "name": "Pineapple juice",
         "amount": 60,
         "unit": "ml",
         "note": ""
       },
       {
-        "name": "عصير توت بري",
+        "name": "Cranberry juice",
         "amount": 30,
         "unit": "ml",
         "note": ""
       },
       {
-        "name": "غرينادين",
+        "name": "Grenadine",
         "amount": 10,
         "unit": "ml",
         "note": ""
       },
       {
-        "name": "ثلج مجروش",
+        "name": "Crushed ice",
         "amount": 100,
         "unit": "g",
         "note": ""
@@ -3155,7 +3155,7 @@
       "كأس Highball",
       "ملعقة بار (ظهرها)"
     ],
-    "garnish": "شريحة أناناس",
+    "garnish": "Pineapple slice",
     "tips": [
       "صبّ كل طبقة ببطء على ظهر الملعقة — الكثافة الأعلى في الأسفل."
     ],
@@ -3167,12 +3167,12 @@
     ],
     "history": "",
     "popular": true,
-    "image": "https://images.pexels.com/photos/1267320/pexels-photo-1267320.jpeg?auto=compress&cs=tinysrgb&w=900",
-    "image_note": "صورة توضيحية لمشروب من نفس الفئة — الصورة ليست بالضرورة للمشروب نفسه."
+    "image": "https://images.pexels.com/photos/2912108/pexels-photo-2912108.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "image_note": "Illustrative photo of a drink in the same category — not necessarily this exact drink."
   },
   {
     "id": "strawberry-shrub",
-    "name_ar": "ستروبيري شراب",
+    "name_ar": "Strawberry Balsamic Shrub",
     "name_en": "Strawberry Balsamic Shrub",
     "category": "mocktail",
     "level": "advanced",
@@ -3184,27 +3184,27 @@
     "method": "Built",
     "ingredients": [
       {
-        "name": "شراب فراولة (Shrub)",
+        "name": "Strawberry shrub syrup",
         "amount": 30,
         "unit": "ml",
         "note": "فراولة+سكر+خل تفاح"
       },
       {
-        "name": "ماء صودا",
+        "name": "Soda water",
         "amount": 120,
         "unit": "ml",
         "note": ""
       },
       {
-        "name": "عصير ليمون",
+        "name": "Lemon juice",
         "amount": 10,
         "unit": "ml",
         "note": ""
       },
       {
-        "name": "أوراق ريحان",
+        "name": "Basil leaves",
         "amount": 4,
-        "unit": "ورقة",
+        "unit": "leaves",
         "note": ""
       }
     ],
@@ -3212,7 +3212,7 @@
       "كأس Highball",
       "ملعقة بار"
     ],
-    "garnish": "حبة فراولة وريحان",
+    "garnish": "Strawberry and basil",
     "tips": [
       "الـ Shrub يُحضّر قبل 24 ساعة: فراولة + سكر + خل تفاح."
     ],
@@ -3224,12 +3224,12 @@
     ],
     "history": "",
     "popular": false,
-    "image": "https://images.pexels.com/photos/1267320/pexels-photo-1267320.jpeg?auto=compress&cs=tinysrgb&w=900",
-    "image_note": "صورة توضيحية لمشروب من نفس الفئة — الصورة ليست بالضرورة للمشروب نفسه."
+    "image": "https://images.pexels.com/photos/1123260/pexels-photo-1123260.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "image_note": "Illustrative photo of a drink in the same category — not necessarily this exact drink."
   },
   {
     "id": "herbal-fizz",
-    "name_ar": "هيربال فيز",
+    "name_ar": "Herbal Garden Fizz",
     "name_en": "Herbal Garden Fizz",
     "category": "mocktail",
     "level": "advanced",
@@ -3241,31 +3241,31 @@
     "method": "Muddled",
     "ingredients": [
       {
-        "name": "أوراق ريحان",
+        "name": "Basil leaves",
         "amount": 8,
-        "unit": "ورقة",
+        "unit": "leaves",
         "note": ""
       },
       {
-        "name": "أوراق نعناع",
+        "name": "Mint leaves",
         "amount": 6,
-        "unit": "ورقة",
+        "unit": "leaves",
         "note": ""
       },
       {
-        "name": "عصير ليمون",
+        "name": "Lemon juice",
         "amount": 20,
         "unit": "ml",
         "note": ""
       },
       {
-        "name": "شراب سكر",
+        "name": "Sugar syrup",
         "amount": 15,
         "unit": "ml",
         "note": ""
       },
       {
-        "name": "ماء صودا",
+        "name": "Soda water",
         "amount": 120,
         "unit": "ml",
         "note": ""
@@ -3275,7 +3275,7 @@
       "كأس Highball",
       "مدق"
     ],
-    "garnish": "غصن ريحان",
+    "garnish": "Basil sprig",
     "tips": [
       "اضغط الأعشاب بلطف فقط لإطلاق الزيوت."
     ],
@@ -3287,12 +3287,12 @@
     ],
     "history": "",
     "popular": false,
-    "image": "https://images.unsplash.com/photo-1541544181051-e46607bc22a4?auto=format&fit=crop&w=900&q=80",
-    "image_note": "صورة توضيحية لمشروب من نفس الفئة — الصورة ليست بالضرورة للمشروب نفسه."
+    "image": "https://images.pexels.com/photos/248486/pexels-photo-248486.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "image_note": "Illustrative photo of a drink in the same category — not necessarily this exact drink."
   },
   {
     "id": "cold-brew-tonic",
-    "name_ar": "كولد برو تونيك",
+    "name_ar": "Cold Brew Tonic Mocktail",
     "name_en": "Cold Brew Tonic Mocktail",
     "category": "mocktail",
     "level": "advanced",
@@ -3304,27 +3304,27 @@
     "method": "Built",
     "ingredients": [
       {
-        "name": "قهوة باردة Cold Brew",
+        "name": "Cold Brew coffee",
         "amount": 90,
         "unit": "ml",
         "note": ""
       },
       {
-        "name": "ماء تونيك",
+        "name": "Tonic water",
         "amount": 90,
         "unit": "ml",
         "note": ""
       },
       {
-        "name": "شراب سكر",
+        "name": "Sugar syrup",
         "amount": 10,
         "unit": "ml",
         "note": ""
       },
       {
-        "name": "قشرة برتقال",
+        "name": "Orange peel",
         "amount": 1,
-        "unit": "قطعة",
+        "unit": "pc",
         "note": ""
       }
     ],
@@ -3332,7 +3332,7 @@
       "كأس Highball",
       "ملعقة بار"
     ],
-    "garnish": "قشرة برتقال",
+    "garnish": "Orange peel",
     "tips": [
       "صبّ التونيك ببطء للحفاظ على الفقاعات والطبقات."
     ],
@@ -3344,12 +3344,12 @@
     ],
     "history": "",
     "popular": true,
-    "image": "https://images.unsplash.com/photo-1541544181051-e46607bc22a4?auto=format&fit=crop&w=900&q=80",
-    "image_note": "صورة توضيحية لمشروب من نفس الفئة — الصورة ليست بالضرورة للمشروب نفسه."
+    "image": "https://images.pexels.com/photos/96974/pexels-photo-96974.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "image_note": "Illustrative photo of a drink in the same category — not necessarily this exact drink."
   },
   {
     "id": "smoked-apple",
-    "name_ar": "سموكد آبل",
+    "name_ar": "Smoked Apple & Sage Mocktail",
     "name_en": "Smoked Apple & Sage Mocktail",
     "category": "mocktail",
     "level": "advanced",
@@ -3361,25 +3361,25 @@
     "method": "Stirred",
     "ingredients": [
       {
-        "name": "عصير تفاح",
+        "name": "Apple juice",
         "amount": 90,
         "unit": "ml",
         "note": ""
       },
       {
-        "name": "شراب مريمية",
+        "name": "Sage syrup",
         "amount": 15,
         "unit": "ml",
         "note": ""
       },
       {
-        "name": "عصير ليمون",
+        "name": "Lemon juice",
         "amount": 10,
         "unit": "ml",
         "note": ""
       },
       {
-        "name": "دخان خشب التفاح",
+        "name": "Applewood smoke",
         "amount": 1,
         "unit": "نفخة",
         "note": "بغطاء تدخين"
@@ -3389,7 +3389,7 @@
       "كأس Old Fashioned",
       "غطاء تدخين/Cloche"
     ],
-    "garnish": "ورقة مريمية محمصة",
+    "garnish": "Toasted sage leaf",
     "tips": [
       "الدخان يُضاف في النهاية تحت الغطاء 30 ثانية فقط."
     ],
@@ -3401,12 +3401,12 @@
     ],
     "history": "",
     "popular": false,
-    "image": "https://images.unsplash.com/photo-1551024709-8f23befc6f87?auto=format&fit=crop&w=900&q=80",
-    "image_note": "صورة توضيحية لمشروب من نفس الفئة — الصورة ليست بالضرورة للمشروب نفسه."
+    "image": "https://images.pexels.com/photos/302899/pexels-photo-302899.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "image_note": "Illustrative photo of a drink in the same category — not necessarily this exact drink."
   },
   {
     "id": "infused-pineapple",
-    "name_ar": "إنفيوزد باينابل",
+    "name_ar": "Infused Pineapple & Chili Cooler",
     "name_en": "Infused Pineapple & Chili Cooler",
     "category": "mocktail",
     "level": "advanced",
@@ -3418,25 +3418,25 @@
     "method": "Built",
     "ingredients": [
       {
-        "name": "عصير أناناس منقوع بالفلفل الحار",
+        "name": "Pineapple juice infused with chili",
         "amount": 90,
         "unit": "ml",
         "note": ""
       },
       {
-        "name": "عصير ليمون أخضر",
+        "name": "Lime juice",
         "amount": 15,
         "unit": "ml",
         "note": ""
       },
       {
-        "name": "شراب سكر",
+        "name": "Sugar syrup",
         "amount": 10,
         "unit": "ml",
         "note": ""
       },
       {
-        "name": "ماء صودا",
+        "name": "Soda water",
         "amount": 60,
         "unit": "ml",
         "note": ""
@@ -3446,7 +3446,7 @@
       "كأس Highball",
       "ملعقة بار"
     ],
-    "garnish": "شريحة فلفل حار (بدون بذور)",
+    "garnish": "Chili slice (no seeds)",
     "tips": [
       "انقع الفلفل 30 دقيقة فقط ثم أزله — الحرارة تزداد مع الوقت."
     ],
@@ -3458,12 +3458,12 @@
     ],
     "history": "",
     "popular": false,
-    "image": "https://images.pexels.com/photos/96974/pexels-photo-96974.jpeg?auto=compress&cs=tinysrgb&w=900",
-    "image_note": "صورة توضيحية لمشروب من نفس الفئة — الصورة ليست بالضرورة للمشروب نفسه."
+    "image": "https://images.pexels.com/photos/1337825/pexels-photo-1337825.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "image_note": "Illustrative photo of a drink in the same category — not necessarily this exact drink."
   },
   {
     "id": "orange-carrot",
-    "name_ar": "برتقال وجزر",
+    "name_ar": "Orange Carrot Juice",
     "name_en": "Orange Carrot Juice",
     "category": "juice",
     "level": "beginner",
@@ -3475,25 +3475,25 @@
     "method": "Blended",
     "ingredients": [
       {
-        "name": "برتقال",
+        "name": "Orange",
         "amount": 2,
-        "unit": "حبة",
+        "unit": "pc",
         "note": ""
       },
       {
-        "name": "جزر",
+        "name": "Carrots",
         "amount": 2,
-        "unit": "حبة",
+        "unit": "pc",
         "note": ""
       },
       {
-        "name": "زنجبيل طازج",
+        "name": "Fresh ginger",
         "amount": 5,
         "unit": "g",
         "note": ""
       },
       {
-        "name": "عصير ليمون",
+        "name": "Lemon juice",
         "amount": 10,
         "unit": "ml",
         "note": ""
@@ -3503,7 +3503,7 @@
       "خلاط/عصارة",
       "مصفاة"
     ],
-    "garnish": "شريحة برتقال",
+    "garnish": "Orange slice",
     "tips": [
       "اشرب فوراً للحفاظ على الفيتامينات."
     ],
@@ -3515,12 +3515,12 @@
     ],
     "history": "",
     "popular": false,
-    "image": "https://images.unsplash.com/photo-1556855810-ac404aa91e85?auto=format&fit=crop&w=900&q=80",
-    "image_note": "صورة توضيحية لمشروب من نفس الفئة — الصورة ليست بالضرورة للمشروب نفسه."
+    "image": "https://images.pexels.com/photos/1267320/pexels-photo-1267320.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "image_note": "Illustrative photo of a drink in the same category — not necessarily this exact drink."
   },
   {
     "id": "green-detox",
-    "name_ar": "غرين ديتوكس",
+    "name_ar": "Green Detox Smoothie",
     "name_en": "Green Detox Smoothie",
     "category": "smoothie",
     "level": "beginner",
@@ -3532,31 +3532,31 @@
     "method": "Blended",
     "ingredients": [
       {
-        "name": "سبانخ طازجة",
+        "name": "Fresh spinach",
         "amount": 30,
         "unit": "g",
         "note": ""
       },
       {
-        "name": "تفاح أخضر",
+        "name": "Green apple",
         "amount": 1,
-        "unit": "حبة",
+        "unit": "pc",
         "note": ""
       },
       {
-        "name": "موز",
+        "name": "Banana",
         "amount": 1,
-        "unit": "حبة",
+        "unit": "pc",
         "note": ""
       },
       {
-        "name": "عصير ليمون",
+        "name": "Lemon juice",
         "amount": 15,
         "unit": "ml",
         "note": ""
       },
       {
-        "name": "ماء بارد",
+        "name": "Cold water",
         "amount": 120,
         "unit": "ml",
         "note": ""
@@ -3565,7 +3565,7 @@
     "tools": [
       "خلاط"
     ],
-    "garnish": "شريحة تفاح",
+    "garnish": "Apple slice",
     "tips": [
       "اخلط الخضار أولاً ثم أضف الفواكه."
     ],
@@ -3577,12 +3577,12 @@
     ],
     "history": "",
     "popular": true,
-    "image": "https://images.unsplash.com/photo-1541544181051-e46607bc22a4?auto=format&fit=crop&w=900&q=80",
-    "image_note": "صورة توضيحية لمشروب من نفس الفئة — الصورة ليست بالضرورة للمشروب نفسه."
+    "image": "https://images.pexels.com/photos/4953087/pexels-photo-4953087.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "image_note": "Illustrative photo of a drink in the same category — not necessarily this exact drink."
   },
   {
     "id": "berry-smoothie",
-    "name_ar": "بيري سموذي",
+    "name_ar": "Berry Smoothie",
     "name_en": "Berry Smoothie",
     "category": "smoothie",
     "level": "beginner",
@@ -3594,31 +3594,31 @@
     "method": "Blended",
     "ingredients": [
       {
-        "name": "توت مشكل",
+        "name": "Mixed berries",
         "amount": 100,
         "unit": "g",
         "note": ""
       },
       {
-        "name": "موز",
+        "name": "Banana",
         "amount": 1,
-        "unit": "حبة",
+        "unit": "pc",
         "note": ""
       },
       {
-        "name": "زبادي",
+        "name": "Yogurt",
         "amount": 100,
         "unit": "g",
         "note": ""
       },
       {
-        "name": "حليب",
+        "name": "Milk",
         "amount": 80,
         "unit": "ml",
         "note": ""
       },
       {
-        "name": "عسل",
+        "name": "Honey",
         "amount": 10,
         "unit": "ml",
         "note": ""
@@ -3627,7 +3627,7 @@
     "tools": [
       "خلاط"
     ],
-    "garnish": "حبات توت",
+    "garnish": "Berries",
     "tips": [
       "فاكهة مجمدة تعطي قواماً أسمك دون ثلج زائد."
     ],
@@ -3639,12 +3639,12 @@
     ],
     "history": "",
     "popular": true,
-    "image": "https://images.unsplash.com/photo-1556855810-ac404aa91e85?auto=format&fit=crop&w=900&q=80",
-    "image_note": "صورة توضيحية لمشروب من نفس الفئة — الصورة ليست بالضرورة للمشروب نفسه."
+    "image": "https://images.pexels.com/photos/4021982/pexels-photo-4021982.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "image_note": "Illustrative photo of a drink in the same category — not necessarily this exact drink."
   },
   {
     "id": "mango-lassi",
-    "name_ar": "مانجو لاسي",
+    "name_ar": "Mango Lassi",
     "name_en": "Mango Lassi",
     "category": "smoothie",
     "level": "intermediate",
@@ -3656,31 +3656,31 @@
     "method": "Blended",
     "ingredients": [
       {
-        "name": "مانجو ناضجة",
+        "name": "Ripe mango",
         "amount": 150,
         "unit": "g",
         "note": ""
       },
       {
-        "name": "زبادي",
+        "name": "Yogurt",
         "amount": 120,
         "unit": "g",
         "note": ""
       },
       {
-        "name": "حليب",
+        "name": "Milk",
         "amount": 60,
         "unit": "ml",
         "note": ""
       },
       {
-        "name": "هيل مطحون",
+        "name": "Ground cardamom",
         "amount": 1,
-        "unit": "رشة",
+        "unit": "pinch",
         "note": ""
       },
       {
-        "name": "عسل",
+        "name": "Honey",
         "amount": 10,
         "unit": "ml",
         "note": ""
@@ -3689,7 +3689,7 @@
     "tools": [
       "خلاط"
     ],
-    "garnish": "رشة هيل",
+    "garnish": "Cardamom dusting",
     "tips": [
       "مانجو ناضجة جداً هي سر الحلاوة."
     ],
@@ -3701,7 +3701,371 @@
     ],
     "history": "مشروب هندي تقليدي من البنجاب.",
     "popular": false,
-    "image": "https://images.pexels.com/photos/2912108/pexels-photo-2912108.jpeg?auto=compress&cs=tinysrgb&w=900",
-    "image_note": "صورة توضيحية لمشروب من نفس الفئة — الصورة ليست بالضرورة للمشروب نفسه."
+    "image": "https://images.pexels.com/photos/5530383/pexels-photo-5530383.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "image_note": "Illustrative photo of a drink in the same category — not necessarily this exact drink."
+  },
+  {
+    "id": "avocado-smoothie",
+    "name_ar": "Avocado Smoothie",
+    "name_en": "Avocado Smoothie",
+    "category": "smoothie",
+    "level": "beginner",
+    "difficulty": 1,
+    "time_min": 6,
+    "glass": "Highball",
+    "ice": "Crushed ice",
+    "flavor": "Avocado, creamy, rich",
+    "method": "Blended",
+    "ingredients": [
+      {
+        "name": "Ripe avocado",
+        "amount": 1,
+        "unit": "pc",
+        "note": ""
+      },
+      {
+        "name": "Milk",
+        "amount": 120,
+        "unit": "ml",
+        "note": ""
+      },
+      {
+        "name": "Honey",
+        "amount": 15,
+        "unit": "ml",
+        "note": ""
+      },
+      {
+        "name": "Banana",
+        "amount": 0.5,
+        "unit": "pc",
+        "note": ""
+      },
+      {
+        "name": "Crushed ice",
+        "amount": 100,
+        "unit": "g",
+        "note": ""
+      }
+    ],
+    "tools": [
+      "Blender",
+      "Highball glass"
+    ],
+    "garnish": "Mint sprig",
+    "tips": [
+      "Use a fully ripe avocado for a silky texture."
+    ],
+    "mistakes": [
+      "Unripe avocado — bitter and hard."
+    ],
+    "substitutes": [
+      "Milk → almond milk."
+    ],
+    "history": "",
+    "popular": true,
+    "image": "https://images.pexels.com/photos/1194036/pexels-photo-1194036.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "image_note": "Illustrative photo of a drink in the same category — not necessarily this exact drink."
+  },
+  {
+    "id": "pineapple-mint-juice",
+    "name_ar": "Pineapple Mint Juice",
+    "name_en": "Pineapple Mint Juice",
+    "category": "juice",
+    "level": "beginner",
+    "difficulty": 1,
+    "time_min": 6,
+    "glass": "Highball",
+    "ice": "Ice cubes",
+    "flavor": "Pineapple, mint, fresh",
+    "method": "Blended",
+    "ingredients": [
+      {
+        "name": "Pineapple",
+        "amount": 200,
+        "unit": "g",
+        "note": ""
+      },
+      {
+        "name": "Fresh mint leaves",
+        "amount": 8,
+        "unit": "leaves",
+        "note": ""
+      },
+      {
+        "name": "Lime juice",
+        "amount": 15,
+        "unit": "ml",
+        "note": ""
+      },
+      {
+        "name": "Cold water",
+        "amount": 100,
+        "unit": "ml",
+        "note": ""
+      }
+    ],
+    "tools": [
+      "Blender",
+      "Fine strainer"
+    ],
+    "garnish": "Mint sprig",
+    "tips": [
+      "Strain for a smooth juice, keep the pulp for fibre."
+    ],
+    "mistakes": [
+      "Blending the core — bitter."
+    ],
+    "substitutes": [
+      "Pineapple → mango."
+    ],
+    "history": "",
+    "popular": false,
+    "image": "https://images.pexels.com/photos/616836/pexels-photo-616836.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "image_note": "Illustrative photo of a drink in the same category — not necessarily this exact drink."
+  },
+  {
+    "id": "strawberry-banana-shake",
+    "name_ar": "Strawberry Banana Milkshake",
+    "name_en": "Strawberry Banana Milkshake",
+    "category": "smoothie",
+    "level": "beginner",
+    "difficulty": 1,
+    "time_min": 6,
+    "glass": "Highball",
+    "ice": "Crushed ice",
+    "flavor": "Strawberry, banana, creamy",
+    "method": "Blended",
+    "ingredients": [
+      {
+        "name": "Strawberries",
+        "amount": 100,
+        "unit": "g",
+        "note": ""
+      },
+      {
+        "name": "Banana",
+        "amount": 1,
+        "unit": "pc",
+        "note": ""
+      },
+      {
+        "name": "Milk",
+        "amount": 150,
+        "unit": "ml",
+        "note": ""
+      },
+      {
+        "name": "Vanilla ice cream",
+        "amount": 2,
+        "unit": "tbsp",
+        "note": ""
+      },
+      {
+        "name": "Honey",
+        "amount": 10,
+        "unit": "ml",
+        "note": ""
+      }
+    ],
+    "tools": [
+      "Blender"
+    ],
+    "garnish": "Strawberry on the rim",
+    "tips": [
+      "Frozen strawberries give a thicker shake without extra ice."
+    ],
+    "mistakes": [
+      "Too much milk — thin shake."
+    ],
+    "substitutes": [
+      "Vanilla ice cream → yogurt."
+    ],
+    "history": "",
+    "popular": true,
+    "image": "https://images.pexels.com/photos/1024359/pexels-photo-1024359.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "image_note": "Illustrative photo of a drink in the same category — not necessarily this exact drink."
+  },
+  {
+    "id": "citrus-ginger-shot",
+    "name_ar": "Citrus Ginger Shot",
+    "name_en": "Citrus Ginger Shot",
+    "category": "juice",
+    "level": "intermediate",
+    "difficulty": 2,
+    "time_min": 5,
+    "glass": "Shot glass",
+    "ice": "No ice",
+    "flavor": "Citrus, ginger, sharp",
+    "method": "Built",
+    "ingredients": [
+      {
+        "name": "Orange juice",
+        "amount": 40,
+        "unit": "ml",
+        "note": ""
+      },
+      {
+        "name": "Lemon juice",
+        "amount": 15,
+        "unit": "ml",
+        "note": ""
+      },
+      {
+        "name": "Fresh ginger, grated",
+        "amount": 5,
+        "unit": "g",
+        "note": ""
+      },
+      {
+        "name": "Honey",
+        "amount": 5,
+        "unit": "ml",
+        "note": ""
+      }
+    ],
+    "tools": [
+      "Shot glass",
+      "Fine strainer"
+    ],
+    "garnish": "Orange peel twist",
+    "tips": [
+      "Serve immediately — ginger loses its punch fast."
+    ],
+    "mistakes": [
+      "Ginger powder instead of fresh."
+    ],
+    "substitutes": [
+      "Orange → grapefruit."
+    ],
+    "history": "",
+    "popular": false,
+    "image": "https://images.pexels.com/photos/109275/pexels-photo-109275.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "image_note": "Illustrative photo of a drink in the same category — not necessarily this exact drink."
+  },
+  {
+    "id": "coconut-mango-smoothie",
+    "name_ar": "Coconut Mango Smoothie",
+    "name_en": "Coconut Mango Smoothie",
+    "category": "smoothie",
+    "level": "intermediate",
+    "difficulty": 2,
+    "time_min": 6,
+    "glass": "Highball",
+    "ice": "Crushed ice",
+    "flavor": "Mango, coconut, tropical",
+    "method": "Blended",
+    "ingredients": [
+      {
+        "name": "Ripe mango",
+        "amount": 150,
+        "unit": "g",
+        "note": ""
+      },
+      {
+        "name": "Coconut milk",
+        "amount": 100,
+        "unit": "ml",
+        "note": ""
+      },
+      {
+        "name": "Banana",
+        "amount": 0.5,
+        "unit": "pc",
+        "note": ""
+      },
+      {
+        "name": "Lime juice",
+        "amount": 10,
+        "unit": "ml",
+        "note": ""
+      },
+      {
+        "name": "Crushed ice",
+        "amount": 100,
+        "unit": "g",
+        "note": ""
+      }
+    ],
+    "tools": [
+      "Blender"
+    ],
+    "garnish": "Mango cube and mint",
+    "tips": [
+      "Freeze the mango first for a thick smoothie."
+    ],
+    "mistakes": [
+      "Warm mango — thin texture."
+    ],
+    "substitutes": [
+      "Coconut milk → yogurt."
+    ],
+    "history": "",
+    "popular": false,
+    "image": "https://images.pexels.com/photos/2789328/pexels-photo-2789328.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "image_note": "Illustrative photo of a drink in the same category — not necessarily this exact drink."
+  },
+  {
+    "id": "beet-apple-juice",
+    "name_ar": "Beet Apple Juice",
+    "name_en": "Beet Apple Juice",
+    "category": "juice",
+    "level": "intermediate",
+    "difficulty": 2,
+    "time_min": 7,
+    "glass": "Highball",
+    "ice": "Ice cubes",
+    "flavor": "Beet, apple, earthy-sweet",
+    "method": "Blended",
+    "ingredients": [
+      {
+        "name": "Beetroot",
+        "amount": 1,
+        "unit": "pc",
+        "note": ""
+      },
+      {
+        "name": "Green apple",
+        "amount": 1,
+        "unit": "pc",
+        "note": ""
+      },
+      {
+        "name": "Lemon juice",
+        "amount": 15,
+        "unit": "ml",
+        "note": ""
+      },
+      {
+        "name": "Fresh ginger",
+        "amount": 5,
+        "unit": "g",
+        "note": ""
+      },
+      {
+        "name": "Cold water",
+        "amount": 100,
+        "unit": "ml",
+        "note": ""
+      }
+    ],
+    "tools": [
+      "Blender / juicer",
+      "Fine strainer"
+    ],
+    "garnish": "Apple slice",
+    "tips": [
+      "Strain twice for a clear, bright juice."
+    ],
+    "mistakes": [
+      "Skipping the lemon — flat taste."
+    ],
+    "substitutes": [
+      "Beetroot → carrot."
+    ],
+    "history": "",
+    "popular": false,
+    "image": "https://images.pexels.com/photos/1417945/pexels-photo-1417945.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "image_note": "Illustrative photo of a drink in the same category — not necessarily this exact drink."
   }
 ]

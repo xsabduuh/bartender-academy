@@ -1,6 +1,6 @@
 // storage.js — حفظ تقدم المتعلم في LocalStorage (بدون خادم)
 const BA_KEY = "bartender_academy_v1";
-const BA_DEFAULT = { xp:0, lessonsDone:[], quizHistory:[], favorites:[], mastered:[], customRecipes:[], adminRecipes:[], deletedIds:[], visitDates:[], dailyGoal:3, quizAdded:[], createdAt: new Date().toISOString() };
+const BA_DEFAULT = { xp:0, lessonsDone:[], quizHistory:[], favorites:[], mastered:[], customRecipes:[], adminRecipes:[], adminLessons:[], lessonDates:{}, deletedIds:[], visitDates:[], dailyGoal:3, quizAdded:[], createdAt: new Date().toISOString() };
 function baLoad(){
   try{ const raw = localStorage.getItem(BA_KEY); if(!raw) return {...BA_DEFAULT};
     const d = JSON.parse(raw); return {...BA_DEFAULT, ...d};

@@ -1,5 +1,5 @@
 {
-  "background_color": "#0d0b09",
+  "background_color": "#071426",
   "description": "أكاديمية تعلم البارمان والميكسولوجي: موسوعة وصفات، دورات، اختبارات، محاكي عملي.",
   "dir": "rtl",
   "display": "standalone",
@@ -14,5 +14,5 @@
   "name": "Bartender Academy — أكاديمية البارمان",
   "short_name": "Bartender Academy",
   "start_url": "index.html",
-  "theme_color": "#0d0b09"
+  "theme_color": "#071426"
 }

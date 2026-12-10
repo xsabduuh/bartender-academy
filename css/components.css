@@ -2,6 +2,6 @@
 .course-card{cursor:pointer}
 .course-card:hover{border-color:var(--gold)}
 .course-card .meta{color:var(--muted);font-size:.88rem}
-.callout{background:linear-gradient(135deg,rgba(201,162,39,.16),rgba(184,115,51,.08));border:1px solid var(--gold);border-radius:16px;padding:16px}
+.callout{background:linear-gradient(135deg,rgba(56,189,248,.16),rgba(45,212,191,.08));border:1px solid var(--gold);border-radius:16px;padding:16px}
 .empty{color:var(--muted);text-align:center;padding:30px 10px}
 .tagline{color:var(--gold2);letter-spacing:2px;font-size:.75rem;font-weight:700}

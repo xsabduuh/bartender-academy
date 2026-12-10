@@ -1,15 +1,15 @@
 [
   {
     "id": "q1",
-    "question": "ما المكون الرئيسي في الموهيتو؟",
+    "question": "ما المكون الرئيسي في Mojito؟",
     "options": [
-      "الروم الأبيض",
-      "الفودكا",
-      "الجين",
-      "التيكيلا"
+      "White rum",
+      "Vodka",
+      "Gin",
+      "Tequila"
     ],
     "correct": 0,
-    "explain": "الموهيتو الكلاسيكي يُصنع بالروم الأبيض مع النعناع والليمون الأخضر.",
+    "explain": "Mojito الكلاسيكي يُصنع بالروم الأبيض مع النعناع والليمون الأخضر.",
     "type": "mcq",
     "category": "ingredients"
   },
@@ -17,19 +17,19 @@
     "id": "q2",
     "question": "ما النسبة الكلاسيكية للنيغروني؟",
     "options": [
-      "1:1:1 جين:كامباري:فيرموث",
+      "1:1:1 Gin : Campari : Vermouth",
       "2:1:1",
       "3:2:1",
       "1:2:3"
     ],
     "correct": 0,
-    "explain": "النيغروني الكلاسيكي نسبة متساوية 1:1:1.",
+    "explain": "Negroni الكلاسيكي نسبة متساوية 1:1:1.",
     "type": "mcq",
     "category": "amounts"
   },
   {
     "id": "q3",
-    "question": "أي تقنية تُستخدم للمشروبات الصافية مثل المارتيني؟",
+    "question": "أي تقنية تُستخدم للمشروبات الصافية مثل Martini؟",
     "options": [
       "التحريك Stirring",
       "الرج Shaking",
@@ -65,21 +65,21 @@
       "Flute"
     ],
     "correct": 0,
-    "explain": "الموهيتو مشروب طويل يُقدم في Highball مع ثلج مجروش.",
+    "explain": "Mojito مشروب طويل يُقدم في Highball مع ثلج مجروش.",
     "type": "mcq",
     "category": "glassware"
   },
   {
     "id": "q6",
-    "question": "ما المكون الناقص في الدايكيري: روم أبيض + شراب سكر + ؟",
+    "question": "ما المكون الناقص في Daiquiri: روم أبيض + شراب سكر + ؟",
     "options": [
-      "عصير ليمون أخضر",
-      "عصير برتقال",
-      "كولا",
-      "حليب"
+      "Lime juice",
+      "Orange juice",
+      "Cola",
+      "Milk"
     ],
     "correct": 0,
-    "explain": "الدايكيري = روم + ليمون أخضر + سكر.",
+    "explain": "Daiquiri = روم + ليمون أخضر + سكر.",
     "type": "missing",
     "category": "ingredients"
   },
@@ -99,10 +99,10 @@
   },
   {
     "id": "q8",
-    "question": "ما الذي يمنح المارغاريتا حافتها المالحة؟",
+    "question": "ما الذي يمنح Margarita حافتها المالحة؟",
     "options": [
-      "ملح خشن",
-      "سكر",
+      "Coarse salt",
+      "Sugar",
       "قرفة",
       "فلفل"
     ],
@@ -115,10 +115,10 @@
     "id": "q9",
     "question": "أي مشروب يُحضّر بطريقة البناء Building؟",
     "options": [
-      "جين وتونيك",
-      "إسبريسو مارتيني",
-      "دايكيري",
-      "راموس جين فيز"
+      "Gin & Tonic",
+      "Espresso Martini",
+      "Daiquiri",
+      "Ramos Gin Fizz"
     ],
     "correct": 0,
     "explain": "الجين تونيك يُبنى مباشرة في الكأس.",
@@ -129,10 +129,10 @@
     "id": "q10",
     "question": "ما هو الغرينادين؟",
     "options": [
-      "شراب رمان",
-      "شراب نعناع",
-      "عصير كرز",
-      "شراب لوز"
+      "Pomegranate syrup",
+      "Mint syrup",
+      "Cherry juice",
+      "Almond syrup"
     ],
     "correct": 0,
     "explain": "الغرينادين شراب رمان يعطي لوناً أحمر وحلاوة.",
@@ -145,7 +145,7 @@
     "options": [
       "فصل الثلج عند الصب",
       "قياس المكونات",
-      "هرس النعناع",
+      "Muddling mint",
       "تزيين الكأس"
     ],
     "correct": 0,
@@ -183,15 +183,15 @@
   },
   {
     "id": "q14",
-    "question": "ما المكون الناقص في الويسكي ساور: بوربون + شراب سكر + ؟",
+    "question": "ما المكون الناقص في Whiskey Sour: بوربون + شراب سكر + ؟",
     "options": [
-      "عصير ليمون",
-      "عصير برتقال",
-      "كولا",
-      "حليب جوز الهند"
+      "Lemon juice",
+      "Orange juice",
+      "Cola",
+      "Coconut milk"
     ],
     "correct": 0,
-    "explain": "الويسكي ساور = بوربون + ليمون + سكر.",
+    "explain": "Whiskey Sour = بوربون + ليمون + سكر.",
     "type": "missing",
     "category": "ingredients"
   },
@@ -199,13 +199,13 @@
     "id": "q15",
     "question": "أي مشروب يعتمد على بيرة الزنجبيل؟",
     "options": [
-      "موسكو ميول",
-      "موهيتو",
-      "نيغروني",
-      "مانهاتن"
+      "Moscow Mule",
+      "Mojito",
+      "Negroni",
+      "Manhattan"
     ],
     "correct": 0,
-    "explain": "موسكو ميول = فودكا + ليمون + Ginger Beer.",
+    "explain": "Moscow Mule = فودكا + ليمون + Ginger Beer.",
     "type": "mcq",
     "category": "ingredients"
   },
@@ -219,7 +219,7 @@
       "Pint"
     ],
     "correct": 0,
-    "explain": "المارتيني يُقدم في كأس مارتيني أو Coupe مبرد بدون ثلج.",
+    "explain": "Martini يُقدم في كأس مارتيني أو Coupe مبرد بدون ثلج.",
     "type": "mcq",
     "category": "glassware"
   },
@@ -241,13 +241,13 @@
     "id": "q18",
     "question": "ما هو الأورجيت؟",
     "options": [
-      "شراب لوز",
-      "شراب رمان",
-      "شراب نعناع",
-      "عصير لوز"
+      "Almond syrup",
+      "Pomegranate syrup",
+      "Mint syrup",
+      "Almond syrup"
     ],
     "correct": 0,
-    "explain": "الأورجيت شراب لوز أساسي في الماي تاي.",
+    "explain": "الأورجيت شراب لوز أساسي في Mai Tai.",
     "type": "mcq",
     "category": "ingredients"
   },
@@ -267,21 +267,21 @@
   },
   {
     "id": "q20",
-    "question": "ما المكون الناقص في البينا كولادا: روم + عصير أناناس + ؟",
+    "question": "ما المكون الناقص في Piña Colada: روم + عصير أناناس + ؟",
     "options": [
-      "كريمة جوز الهند",
-      "حليب",
-      "عصير ليمون",
-      "كولا"
+      "Coconut cream",
+      "Milk",
+      "Lemon juice",
+      "Cola"
     ],
     "correct": 0,
-    "explain": "البينا كولادا = روم + أناناس + كريمة جوز الهند.",
+    "explain": "Piña Colada = روم + أناناس + كريمة جوز الهند.",
     "type": "missing",
     "category": "ingredients"
   },
   {
     "id": "q21",
-    "question": "كم مل من الروم في الموهيتو الكلاسيكي؟",
+    "question": "كم مل من الروم في Mojito الكلاسيكي؟",
     "options": [
       "50 مل",
       "15 مل",
@@ -311,10 +311,10 @@
     "id": "q23",
     "question": "أي مشروب يُقدَّم في كأس Hurricane؟",
     "options": [
-      "بينا كولادا",
-      "مارتيني",
-      "نيغروني",
-      "أولد فاشن"
+      "Piña Colada",
+      "Martini",
+      "Negroni",
+      "Old Fashioned"
     ],
     "correct": 0,
     "explain": "كأس Hurricane للمشروبات الاستوائية المثلجة.",
@@ -326,8 +326,8 @@
     "question": "ما سر رغوة الإسبريسو مارتيني؟",
     "options": [
       "إسبريسو طازج ساخن + رج قوي",
-      "قهوة باردة قديمة",
-      "سكر زائد",
+      "Old cold coffee",
+      "Too much sugar",
       "ثلج مجروش"
     ],
     "correct": 0,
@@ -351,12 +351,12 @@
   },
   {
     "id": "q26",
-    "question": "ما المكون الناقص في التيكيلا صن رايز: تيكيلا + عصير برتقال + ؟",
+    "question": "ما المكون الناقص في Tequila Sunrise: تيكيلا + عصير برتقال + ؟",
     "options": [
-      "غرينادين",
-      "كولا",
-      "حليب",
-      "تونيك"
+      "Grenadine",
+      "Cola",
+      "Milk",
+      "Tonic water"
     ],
     "correct": 0,
     "explain": "الغرينادين يستقر في القاع ويعطي تدرج الشروق.",
@@ -367,13 +367,13 @@
     "id": "q27",
     "question": "أي مشروب من عائلة Sour؟",
     "options": [
-      "دايكيري",
-      "جين تونيك",
-      "أبيرول سبريتز",
-      "موسكو ميول"
+      "Daiquiri",
+      "Gin & Tonic",
+      "Aperol Spritz",
+      "Moscow Mule"
     ],
     "correct": 0,
-    "explain": "الدايكيري روح + حامض + حلو = عائلة Sour.",
+    "explain": "Daiquiri روح + حامض + حلو = عائلة Sour.",
     "type": "mcq",
     "category": "techniques"
   },
@@ -418,5 +418,222 @@
     "explain": "الأولد فاشن يُقدم في كأسه الخاص مع مكعب ثلج كبير.",
     "type": "mcq",
     "category": "glassware"
+  },
+  {
+    "id": "q31",
+    "question": "رتّب خطوات تحضير Mojito بالترتيب الصحيح.",
+    "options": [
+      "Muddle mint and lime",
+      "Add white rum and sugar syrup",
+      "Add crushed ice",
+      "Top with soda water and stir once",
+      "Add the garnish"
+    ],
+    "correct": 0,
+    "explain": "الترتيب: هرس النعناع والليمون، ثم الروم والشراب، ثم الثلج المجروش، ثم الصودا، ثم التزيين.",
+    "type": "order",
+    "category": "techniques"
+  },
+  {
+    "id": "q32",
+    "question": "رتّب خطوات تحضير Dry Martini بالترتيب الصحيح.",
+    "options": [
+      "Chill the mixing glass and the Martini glass",
+      "Add gin and dry vermouth with ice",
+      "Stir for 30 seconds",
+      "Strain into the chilled glass",
+      "Add the garnish"
+    ],
+    "correct": 0,
+    "explain": "Martini يُحرَّك لا يُرجّ: تبريد، إضافة، تحريك 30 ثانية، تصفية، تزيين.",
+    "type": "order",
+    "category": "techniques"
+  },
+  {
+    "id": "q33",
+    "question": "رتّب خطوات تحضير Whiskey Sour بالترتيب الصحيح.",
+    "options": [
+      "Add bourbon, lemon juice and sugar syrup to the shaker",
+      "Dry shake first if using egg white",
+      "Add ice and shake again",
+      "Strain over a large ice cube",
+      "Add the garnish"
+    ],
+    "correct": 0,
+    "explain": "الرج الجاف أولاً للبياض، ثم الرج بالثلج، ثم التصفية فوق مكعب كبير.",
+    "type": "order",
+    "category": "techniques"
+  },
+  {
+    "id": "q34",
+    "question": "طابق كل مشروب مع كأسه الصحيح.",
+    "options": [],
+    "correct": 0,
+    "explain": "Mojito في Highball، وDry Martini في Martini/Coupe، وOld Fashioned في كأسه الخاص، وPiña Colada في Hurricane.",
+    "type": "match",
+    "category": "glassware",
+    "pairs": [
+      {
+        "left": "Mojito",
+        "options": [
+          "Highball",
+          "Coupe",
+          "Flute",
+          "Hurricane"
+        ],
+        "correct": 0
+      },
+      {
+        "left": "Dry Martini",
+        "options": [
+          "Highball",
+          "Martini / Coupe",
+          "Hurricane",
+          "Old Fashioned"
+        ],
+        "correct": 1
+      },
+      {
+        "left": "Old Fashioned",
+        "options": [
+          "Flute",
+          "Highball",
+          "Old Fashioned",
+          "Coupe"
+        ],
+        "correct": 2
+      },
+      {
+        "left": "Piña Colada",
+        "options": [
+          "Coupe",
+          "Old Fashioned",
+          "Martini / Coupe",
+          "Hurricane"
+        ],
+        "correct": 3
+      }
+    ]
+  },
+  {
+    "id": "q35",
+    "question": "طابق كل أداة مع وظيفتها.",
+    "options": [],
+    "correct": 0,
+    "explain": "Jigger للقياس، Muddler للهرس، Hawthorne Strainer للتصفية، Bar Spoon للتحريك.",
+    "type": "match",
+    "category": "tools",
+    "pairs": [
+      {
+        "left": "Jigger",
+        "options": [
+          "Measuring",
+          "Muddling",
+          "Straining",
+          "Stirring"
+        ],
+        "correct": 0
+      },
+      {
+        "left": "Muddler",
+        "options": [
+          "Measuring",
+          "Muddling",
+          "Straining",
+          "Stirring"
+        ],
+        "correct": 1
+      },
+      {
+        "left": "Hawthorne Strainer",
+        "options": [
+          "Measuring",
+          "Muddling",
+          "Straining",
+          "Stirring"
+        ],
+        "correct": 2
+      },
+      {
+        "left": "Bar Spoon",
+        "options": [
+          "Measuring",
+          "Muddling",
+          "Straining",
+          "Stirring"
+        ],
+        "correct": 3
+      }
+    ]
+  },
+  {
+    "id": "q36",
+    "question": "ما الكمية الصحيحة من White rum في Mojito الكلاسيكي؟",
+    "options": [
+      "30 ml",
+      "50 ml",
+      "80 ml",
+      "15 ml"
+    ],
+    "correct": 1,
+    "explain": "Mojito الكلاسيكي: 50 ml روم أبيض.",
+    "type": "mcq",
+    "category": "amounts"
+  },
+  {
+    "id": "q37",
+    "question": "أي مكون يعطي Negroni مرارته المميزة؟",
+    "options": [
+      "Campari",
+      "Sugar syrup",
+      "Lemon juice",
+      "Soda water"
+    ],
+    "correct": 0,
+    "explain": "الكامباري هو مصدر المرارة في Negroni.",
+    "type": "mcq",
+    "category": "ingredients"
+  },
+  {
+    "id": "q38",
+    "question": "ما الفرق بين Ginger Beer و Ginger Ale؟",
+    "options": [
+      "Ginger Beer أقوى وأكثر حدة",
+      "لا فرق بينهما",
+      "Ginger Ale أقوى",
+      "كلاهما بدون زنجبيل"
+    ],
+    "correct": 0,
+    "explain": "بيرة الزنجبيل حارة وقوية، أما Ginger Ale فأخف وأحلى.",
+    "type": "mcq",
+    "category": "ingredients"
+  },
+  {
+    "id": "q39",
+    "question": "لماذا نستخدم مكعب ثلج كبير في Old Fashioned؟",
+    "options": [
+      "يذوب ببطء فلا يخفف المشروب بسرعة",
+      "ليبدو أجمل فقط",
+      "لأنه أرخص",
+      "لأنه يبرد أسرع"
+    ],
+    "correct": 0,
+    "explain": "المكعب الكبير مساحته أقل فيذوب ببطء ويحافظ على قوة المشروب.",
+    "type": "mcq",
+    "category": "techniques"
+  },
+  {
+    "id": "q40",
+    "question": "ما المكون الناقص في Piña Colada: White rum + Pineapple juice + ؟",
+    "options": [
+      "Coconut cream",
+      "Lemon juice",
+      "Cola",
+      "Tonic water"
+    ],
+    "correct": 0,
+    "explain": "Piña Colada = روم + أناناس + كريمة جوز الهند.",
+    "type": "missing",
+    "category": "ingredients"
   }
 ]

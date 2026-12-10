@@ -1,5 +1,5 @@
 // navigation.js — تنقل بسيط عبر الهاش
-function baGo(view){ location.hash = "#/" + view; }
+function baGo(view){ const h = "#/" + view; if(location.hash === h){ if(window.BAApp) BAApp.render(); } else location.hash = h; }
 function baCurrentView(){ return (location.hash.replace("#/","")||"dashboard").split("?")[0]; }
 function baSetActiveNav(){
   const v = baCurrentView();
